@@ -367,6 +367,17 @@
    "TRANS": 1
   }
  },
+ "argentina-carmen-de-areco-city-law": {
+  "repo": "argentina-carmen-de-areco-city-law",
+  "code": "AR-B-CARMEN-DE-ARECO",
+  "level": "municipality",
+  "layout": "versions.json",
+  "acts": 1,
+  "earliest": "2025-04-18",
+  "latest": "2025-04-18",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
  "argentina-castelli-city-law": {
   "repo": "argentina-castelli-city-law",
   "code": "AR-B-CASTELLI",
@@ -467,6 +478,17 @@
    "EXC": 1
   }
  },
+ "argentina-cordoba-law": {
+  "repo": "argentina-cordoba-law",
+  "code": "AR-X",
+  "level": "province",
+  "layout": "versions.json",
+  "acts": 1,
+  "earliest": "2001-12-10",
+  "latest": "2001-12-10",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
  "argentina-coronel-dorrego-city-law": {
   "repo": "argentina-coronel-dorrego-city-law",
   "code": "AR-B-CORONEL-DORREGO",
@@ -556,6 +578,21 @@
    "SALES": 11
   }
  },
+ "argentina-entre-rios-law": {
+  "repo": "argentina-entre-rios-law",
+  "code": "AR-E",
+  "level": "province",
+  "layout": "versions.json",
+  "acts": 58,
+  "earliest": "2008-11-01",
+  "latest": "2026-11-04",
+  "tax_acts": 2,
+  "tax_tags": {
+   "INH": 1,
+   "GEN": 2,
+   "PROP": 1
+  }
+ },
  "argentina-exaltacion-de-la-cruz-city-law": {
   "repo": "argentina-exaltacion-de-la-cruz-city-law",
   "code": "AR-B-EXALTACION-DE-LA-CRUZ",
@@ -597,6 +634,19 @@
   "tax_tags": {
    "PROP": 2,
    "GEN": 10
+  }
+ },
+ "argentina-formosa-law": {
+  "repo": "argentina-formosa-law",
+  "code": "AR-P",
+  "level": "province",
+  "layout": "versions.json",
+  "acts": 2,
+  "earliest": "2025-09-08",
+  "latest": "2026-11-05",
+  "tax_acts": 1,
+  "tax_tags": {
+   "GEN": 1
   }
  },
  "argentina-general-alvear-city-law": {
@@ -755,6 +805,17 @@
    "PAY": 2
   }
  },
+ "argentina-jujuy-law": {
+  "repo": "argentina-jujuy-law",
+  "code": "AR-Y",
+  "level": "province",
+  "layout": "versions.json",
+  "acts": 1,
+  "earliest": "2023-06-21",
+  "latest": "2023-06-21",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
  "argentina-la-plata-city-law": {
   "repo": "argentina-la-plata-city-law",
   "code": "AR-B-LA-PLATA",
@@ -769,6 +830,17 @@
    "TRANS": 1,
    "GEN": 20
   }
+ },
+ "argentina-la-rioja-law": {
+  "repo": "argentina-la-rioja-law",
+  "code": "AR-F",
+  "level": "province",
+  "layout": "versions.json",
+  "acts": 1,
+  "earliest": "2024-07-19",
+  "latest": "2024-07-19",
+  "tax_acts": 0,
+  "tax_tags": {}
  },
  "argentina-lanus-city-law": {
   "repo": "argentina-lanus-city-law",
@@ -803,16 +875,29 @@
  "argentina-law": {
   "repo": "argentina-law",
   "code": "AR",
-  "level": "country",
+  "level": "national",
   "layout": "versions.json",
-  "acts": 139,
+  "acts": 527,
   "earliest": "1933-10-09",
   "latest": "2028-01-01",
-  "tax_acts": 8,
+  "tax_acts": 22,
   "tax_tags": {
-   "GEN": 7,
-   "CUST": 1
+   "GEN": 14,
+   "CUST": 3,
+   "SSC": 5,
+   "WEALTH": 1
   }
+ },
+ "argentina-lincoln-city-law": {
+  "repo": "argentina-lincoln-city-law",
+  "code": "AR-B-LINCOLN",
+  "level": "municipality",
+  "layout": "versions.json",
+  "acts": 1,
+  "earliest": "2017-01-11",
+  "latest": "2017-01-11",
+  "tax_acts": 0,
+  "tax_tags": {}
  },
  "argentina-loberia-city-law": {
   "repo": "argentina-loberia-city-law",
@@ -927,6 +1012,17 @@
    "CUST": 1
   }
  },
+ "argentina-misiones-law": {
+  "repo": "argentina-misiones-law",
+  "code": "AR-N",
+  "level": "province",
+  "layout": "versions.json",
+  "acts": 1,
+  "earliest": "2022-03-11",
+  "latest": "2022-03-11",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
  "argentina-monte-hermoso-city-law": {
   "repo": "argentina-monte-hermoso-city-law",
   "code": "AR-B-MONTE-HERMOSO",
@@ -958,6 +1054,19 @@
    "PROP": 25,
    "VEH": 1,
    "SALES": 1
+  }
+ },
+ "argentina-necochea-city-law": {
+  "repo": "argentina-necochea-city-law",
+  "code": "AR-B-NECOCHEA",
+  "level": "municipality",
+  "layout": "versions.json",
+  "acts": 2,
+  "earliest": "2025-02-16",
+  "latest": "2026-06-14",
+  "tax_acts": 1,
+  "tax_tags": {
+   "GEN": 1
   }
  },
  "argentina-nueve-de-julio-city-law": {
@@ -1345,6 +1454,17 @@
    "SALES": 1
   }
  },
+ "argentina-santa-fe-law": {
+  "repo": "argentina-santa-fe-law",
+  "code": "AR-S",
+  "level": "province",
+  "layout": "versions.json",
+  "acts": 2,
+  "earliest": "2025-09-11",
+  "latest": "2026-04-06",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
  "argentina-suipacha-city-law": {
   "repo": "argentina-suipacha-city-law",
   "code": "AR-B-SUIPACHA",
@@ -1392,6 +1512,17 @@
    "CUST": 1,
    "GEN": 4
   }
+ },
+ "argentina-tierra-del-fuego-law": {
+  "repo": "argentina-tierra-del-fuego-law",
+  "code": "AR-V",
+  "level": "province",
+  "layout": "versions.json",
+  "acts": 1,
+  "earliest": "1991-05-29",
+  "latest": "1991-05-29",
+  "tax_acts": 0,
+  "tax_tags": {}
  },
  "argentina-tornquist-city-law": {
   "repo": "argentina-tornquist-city-law",
@@ -1443,6 +1574,17 @@
    "SSC": 6,
    "TRANS": 4
   }
+ },
+ "argentina-tucuman-law": {
+  "repo": "argentina-tucuman-law",
+  "code": "AR-T",
+  "level": "province",
+  "layout": "versions.json",
+  "acts": 1,
+  "earliest": "2006-06-07",
+  "latest": "2006-06-07",
+  "tax_acts": 0,
+  "tax_tags": {}
  },
  "argentina-veinticinco-de-mayo-city-law": {
   "repo": "argentina-veinticinco-de-mayo-city-law",
@@ -1540,6 +1682,23 @@
   "level": null,
   "layout": "nonstandard"
  },
+ "australia-tasmania-law": {
+  "repo": "australia-tasmania-law",
+  "code": "AU-TAS",
+  "level": "state",
+  "layout": "nonstandard"
+ },
+ "australia-victoria-law": {
+  "repo": "australia-victoria-law",
+  "code": "AU-VIC",
+  "level": "subdivision",
+  "layout": "versions.json",
+  "acts": 5,
+  "earliest": "1851-07-01",
+  "latest": "2026-11-01",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
  "australia-western-australia-law": {
   "repo": "australia-western-australia-law",
   "code": null,
@@ -1611,8 +1770,8 @@
  },
  "belarus-law": {
   "repo": "belarus-law",
-  "code": null,
-  "level": null,
+  "code": "BY",
+  "level": "country",
   "layout": "nonstandard"
  },
  "belgium-flanders-law": {
@@ -1869,6 +2028,17 @@
   "tax_acts": 0,
   "tax_tags": {}
  },
+ "brazil-apucarana-city-law": {
+  "repo": "brazil-apucarana-city-law",
+  "code": "BR-PR-APUCARANA",
+  "level": "municipality",
+  "layout": "versions.json",
+  "acts": 2,
+  "earliest": "1990-04-05",
+  "latest": "2026-02-10",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
  "brazil-araucaria-city-law": {
   "repo": "brazil-araucaria-city-law",
   "code": "BR-PR-ARAUCARIA",
@@ -1921,6 +2091,39 @@
   "acts": 29,
   "earliest": "1990-04-05",
   "latest": "2026-09-03",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "brazil-belem-city-law": {
+  "repo": "brazil-belem-city-law",
+  "code": "BR-PA-BELEM",
+  "level": "municipality",
+  "layout": "versions.json",
+  "acts": 1,
+  "earliest": "2026-09-09",
+  "latest": "2026-09-09",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "brazil-belford-roxo-city-law": {
+  "repo": "brazil-belford-roxo-city-law",
+  "code": "BR-RJ-BELFORD-ROXO",
+  "level": "municipality",
+  "layout": "versions.json",
+  "acts": 5,
+  "earliest": "2021-08-11",
+  "latest": "2023-07-31",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "brazil-birigui-city-law": {
+  "repo": "brazil-birigui-city-law",
+  "code": "BR-SP-BIRIGUI",
+  "level": "municipality",
+  "layout": "versions.json",
+  "acts": 1,
+  "earliest": "1990-04-05",
+  "latest": "2026-09-15",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -2223,6 +2426,17 @@
    "SSC": 1
   }
  },
+ "brazil-mato-grosso-municipal-law": {
+  "repo": "brazil-mato-grosso-municipal-law",
+  "code": "BR-MT-MUNICIPAL",
+  "level": "municipalities",
+  "layout": "versions.json",
+  "acts": 2,
+  "earliest": "2026-04-20",
+  "latest": "2026-06-12",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
  "brazil-minas-gerais-law": {
   "repo": "brazil-minas-gerais-law",
   "code": "BR-MG",
@@ -2319,6 +2533,17 @@
   "tax_acts": 0,
   "tax_tags": {}
  },
+ "brazil-paulo-afonso-city-law": {
+  "repo": "brazil-paulo-afonso-city-law",
+  "code": "BR-BA-PAULO-AFONSO",
+  "level": "municipality",
+  "layout": "versions.json",
+  "acts": 4,
+  "earliest": "2017-10-17",
+  "latest": "2020-07-12",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
  "brazil-pernambuco-municipal-law": {
   "repo": "brazil-pernambuco-municipal-law",
   "code": "BR-PE-MUNICIPAL",
@@ -2385,6 +2610,17 @@
   "tax_acts": 0,
   "tax_tags": {}
  },
+ "brazil-rondonia-law": {
+  "repo": "brazil-rondonia-law",
+  "code": "BR-RO",
+  "level": "state",
+  "layout": "versions.json",
+  "acts": 1,
+  "earliest": "2026-06-17",
+  "latest": "2026-06-17",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
  "brazil-rondonia-municipal-law": {
   "repo": "brazil-rondonia-municipal-law",
   "code": "BR-RO-MUNICIPAL",
@@ -2393,6 +2629,17 @@
   "acts": 46,
   "earliest": "2026-04-09",
   "latest": "2026-10-28",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "brazil-salvador-city-law": {
+  "repo": "brazil-salvador-city-law",
+  "code": "BR-BA-SALVADOR",
+  "level": "municipality",
+  "layout": "versions.json",
+  "acts": 1,
+  "earliest": "2024-02-22",
+  "latest": "2024-02-22",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -2429,6 +2676,17 @@
   "tax_acts": 0,
   "tax_tags": {}
  },
+ "brazil-santarem-city-law": {
+  "repo": "brazil-santarem-city-law",
+  "code": "BR-PA-SANTAREM",
+  "level": "municipality",
+  "layout": "versions.json",
+  "acts": 2,
+  "earliest": "1990-04-05",
+  "latest": "2025-09-22",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
  "brazil-sao-joao-de-meriti-city-law": {
   "repo": "brazil-sao-joao-de-meriti-city-law",
   "code": "BR-RJ-SAO-JOAO-DE-MERITI",
@@ -2437,6 +2695,17 @@
   "acts": 303,
   "earliest": "2011-05-10",
   "latest": "2026-08-31",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "brazil-sao-lourenco-da-mata-city-law": {
+  "repo": "brazil-sao-lourenco-da-mata-city-law",
+  "code": "BR-PE-SAO-LOURENCO-DA-MATA",
+  "level": "municipality",
+  "layout": "versions.json",
+  "acts": 14,
+  "earliest": "2008-10-02",
+  "latest": "2024-12-19",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -2478,6 +2747,17 @@
    "VAT": 1
   }
  },
+ "brazil-sao-paulo-municipal-law": {
+  "repo": "brazil-sao-paulo-municipal-law",
+  "code": "BR-SP-MUNICIPAL",
+  "level": "municipalities",
+  "layout": "versions.json",
+  "acts": 119,
+  "earliest": "2025-04-04",
+  "latest": "2026-10-02",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
  "brazil-sao-vicente-city-law": {
   "repo": "brazil-sao-vicente-city-law",
   "code": "BR-SP-SAO-VICENTE",
@@ -2500,6 +2780,20 @@
   "tax_acts": 0,
   "tax_tags": {}
  },
+ "brazil-tocantins-law": {
+  "repo": "brazil-tocantins-law",
+  "code": "BR-TO",
+  "level": "state",
+  "layout": "versions.json",
+  "acts": 1066,
+  "earliest": "1990-04-09",
+  "latest": "2026-09-01",
+  "tax_acts": 2,
+  "tax_tags": {
+   "SSC": 1,
+   "GEN": 1
+  }
+ },
  "brazil-toledo-city-law": {
   "repo": "brazil-toledo-city-law",
   "code": "BR-PR-TOLEDO",
@@ -2508,6 +2802,28 @@
   "acts": 444,
   "earliest": "2009-09-16",
   "latest": "2023-12-20",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "brazil-uruguaiana-city-law": {
+  "repo": "brazil-uruguaiana-city-law",
+  "code": "BR-RS-URUGUAIANA",
+  "level": "municipality",
+  "layout": "versions.json",
+  "acts": 204,
+  "earliest": "2017-11-18",
+  "latest": "2024-09-19",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "brazil-vilhena-city-law": {
+  "repo": "brazil-vilhena-city-law",
+  "code": "BR-RO-VILHENA",
+  "level": "municipality",
+  "layout": "versions.json",
+  "acts": 879,
+  "earliest": "2022-08-03",
+  "latest": "2026-10-16",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -2627,6 +2943,28 @@
   "tax_acts": 0,
   "tax_tags": {}
  },
+ "canada-alberta-law": {
+  "repo": "canada-alberta-law",
+  "code": "CA-AB",
+  "level": "country",
+  "layout": "versions.json",
+  "acts": 2,
+  "earliest": "1905-09-01",
+  "latest": "2026-10-29",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "canada-british-columbia-law": {
+  "repo": "canada-british-columbia-law",
+  "code": "CA-BC",
+  "level": "country",
+  "layout": "versions.json",
+  "acts": 2,
+  "earliest": "1992-03-31",
+  "latest": "2026-09-18",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
  "canada-law": {
   "repo": "canada-law",
   "code": null,
@@ -2638,11 +2976,104 @@
   "tax_acts": 0,
   "tax_tags": {}
  },
+ "canada-manitoba-law": {
+  "repo": "canada-manitoba-law",
+  "code": "CA-MB",
+  "level": "country",
+  "layout": "versions.json",
+  "acts": 2,
+  "earliest": "1870-07-15",
+  "latest": "2026-10-26",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "canada-new-brunswick-law": {
+  "repo": "canada-new-brunswick-law",
+  "code": "CA-NB",
+  "level": "country",
+  "layout": "versions.json",
+  "acts": 2,
+  "earliest": "1867-07-01",
+  "latest": "2026-09-03",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
  "canada-newfoundland-and-labrador-law": {
   "repo": "canada-newfoundland-and-labrador-law",
   "code": null,
   "level": null,
   "layout": "nonstandard"
+ },
+ "canada-northwest-territories-law": {
+  "repo": "canada-northwest-territories-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
+ "canada-nova-scotia-law": {
+  "repo": "canada-nova-scotia-law",
+  "code": "CA-NS",
+  "level": "province",
+  "layout": "versions.json",
+  "acts": 3,
+  "earliest": "2026-01-26",
+  "latest": "2026-02-03",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "canada-ontario-law": {
+  "repo": "canada-ontario-law",
+  "code": null,
+  "level": null,
+  "layout": "versions.json",
+  "acts": 1125,
+  "earliest": "1986-07-28",
+  "latest": "2026-09-22",
+  "tax_acts": 49,
+  "tax_tags": {
+   "VEH": 9,
+   "GEN": 30,
+   "PROP": 4,
+   "SSC": 9,
+   "EXC": 3,
+   "INC": 1,
+   "TRANS": 1,
+   "SALES": 1,
+   "INH": 2
+  }
+ },
+ "canada-prince-edward-island-law": {
+  "repo": "canada-prince-edward-island-law",
+  "code": "CA-PE",
+  "level": "country",
+  "layout": "versions.json",
+  "acts": 1,
+  "earliest": "1769-06-28",
+  "latest": "2026-09-18",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "canada-quebec-law": {
+  "repo": "canada-quebec-law",
+  "code": "CA-QC",
+  "level": "country",
+  "layout": "versions.json",
+  "acts": 2,
+  "earliest": "1867-07-01",
+  "latest": "2026-10-29",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "canada-saskatchewan-law": {
+  "repo": "canada-saskatchewan-law",
+  "code": "CA-SK",
+  "level": "country",
+  "layout": "versions.json",
+  "acts": 2,
+  "earliest": "2006-12-06",
+  "latest": "2026-10-30",
+  "tax_acts": 0,
+  "tax_tags": {}
  },
  "cayman-islands-law": {
   "repo": "cayman-islands-law",
@@ -2874,22 +3305,23 @@
   "code": "SV",
   "level": "country",
   "layout": "versions.json",
-  "acts": 951,
+  "acts": 1532,
   "earliest": "1934-11-23",
   "latest": "2026-11-03",
-  "tax_acts": 151,
+  "tax_acts": 304,
   "tax_tags": {
-   "GEN": 120,
-   "VEH": 9,
-   "INH": 2,
-   "INC": 2,
-   "PROP": 36,
+   "GEN": 266,
+   "VEH": 32,
+   "INH": 6,
+   "INC": 4,
+   "PROP": 50,
    "WEALTH": 2,
-   "SSC": 24,
-   "CUST": 10,
-   "TRANS": 1,
+   "SSC": 28,
+   "CUST": 16,
+   "TRANS": 2,
    "EXC": 1,
-   "SALES": 1
+   "SALES": 1,
+   "VAT": 1
   }
  },
  "equatorial-guinea-law": {
@@ -3040,6 +3472,27 @@
   "level": null,
   "layout": "nonstandard"
  },
+ "germany-bavaria-law": {
+  "repo": "germany-bavaria-law",
+  "code": "DE-BY",
+  "level": "country",
+  "layout": "versions.json",
+  "acts": 768,
+  "earliest": "1919-10-01",
+  "latest": "2026-10-27",
+  "tax_acts": 425,
+  "tax_tags": {
+   "GEN": 417,
+   "PAY": 20,
+   "PROP": 3,
+   "VAT": 1,
+   "INC": 1,
+   "VEH": 1,
+   "SSC": 8,
+   "TRANS": 1,
+   "SALES": 3
+  }
+ },
  "germany-brandenburg-law": {
   "repo": "germany-brandenburg-law",
   "code": "DE-BB",
@@ -3107,6 +3560,44 @@
   "code": null,
   "level": null,
   "layout": "nonstandard"
+ },
+ "germany-north-rhine-westphalia-law": {
+  "repo": "germany-north-rhine-westphalia-law",
+  "code": "DE-NW",
+  "level": "country",
+  "layout": "versions.json",
+  "acts": 877,
+  "earliest": "1961-10-26",
+  "latest": "2028-01-01",
+  "tax_acts": 704,
+  "tax_tags": {
+   "SSC": 10,
+   "TRANS": 2,
+   "GEN": 700,
+   "PAY": 31,
+   "VEH": 2,
+   "PROP": 6,
+   "VAT": 1,
+   "CUST": 1,
+   "INC": 1
+  }
+ },
+ "germany-saxony-law": {
+  "repo": "germany-saxony-law",
+  "code": "DE-SN",
+  "level": "country",
+  "layout": "versions.json",
+  "acts": 792,
+  "earliest": "1990-10-27",
+  "latest": "2031-12-31",
+  "tax_acts": 278,
+  "tax_tags": {
+   "GEN": 266,
+   "TRANS": 2,
+   "PROP": 4,
+   "PAY": 20,
+   "VAT": 1
+  }
  },
  "ghana-law": {
   "repo": "ghana-law",
@@ -3305,6 +3796,21 @@
    "GEN": 1
   }
  },
+ "india-maharashtra-law": {
+  "repo": "india-maharashtra-law",
+  "code": "IN-MH",
+  "level": "country",
+  "layout": "versions.json",
+  "acts": 50,
+  "earliest": "2012-06-15",
+  "latest": "2024-06-07",
+  "tax_acts": 5,
+  "tax_tags": {
+   "GEN": 4,
+   "VEH": 1,
+   "EXC": 1
+  }
+ },
  "indonesia-bali-law": {
   "repo": "indonesia-bali-law",
   "code": "ID-BA",
@@ -3317,6 +3823,32 @@
   "tax_tags": {
    "GEN": 30,
    "VEH": 1
+  }
+ },
+ "indonesia-bengkulu-law": {
+  "repo": "indonesia-bengkulu-law",
+  "code": "ID-BE",
+  "level": "country",
+  "layout": "versions.json",
+  "acts": 12,
+  "earliest": "2014-08-14",
+  "latest": "2025-10-23",
+  "tax_acts": 5,
+  "tax_tags": {
+   "GEN": 5
+  }
+ },
+ "indonesia-bojonegoro-regency-law": {
+  "repo": "indonesia-bojonegoro-regency-law",
+  "code": "ID-JI-BOJONEGORO",
+  "level": "country",
+  "layout": "versions.json",
+  "acts": 3,
+  "earliest": "2019-09-06",
+  "latest": "2020-11-20",
+  "tax_acts": 2,
+  "tax_tags": {
+   "GEN": 2
   }
  },
  "indonesia-central-java-law": {
@@ -3469,6 +4001,33 @@
    "GEN": 27
   }
  },
+ "indonesia-north-maluku-law": {
+  "repo": "indonesia-north-maluku-law",
+  "code": "ID-MU",
+  "level": "country",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2010-07-29",
+  "latest": "2023-11-13",
+  "tax_acts": 8,
+  "tax_tags": {
+   "GEN": 8
+  }
+ },
+ "indonesia-north-sulawesi-law": {
+  "repo": "indonesia-north-sulawesi-law",
+  "code": "ID-SA",
+  "level": "country",
+  "layout": "versions.json",
+  "acts": 29,
+  "earliest": "2013-12-23",
+  "latest": "2026-04-23",
+  "tax_acts": 11,
+  "tax_tags": {
+   "GEN": 10,
+   "SSC": 1
+  }
+ },
  "indonesia-padang-city-law": {
   "repo": "indonesia-padang-city-law",
   "code": "ID-SB-PADANG",
@@ -3497,12 +4056,6 @@
    "GEN": 2
   }
  },
- "indonesia-southeast-sulawesi-law": {
-  "repo": "indonesia-southeast-sulawesi-law",
-  "code": null,
-  "level": null,
-  "layout": "nonstandard"
- },
  "indonesia-tulungagung-regency-law": {
   "repo": "indonesia-tulungagung-regency-law",
   "code": "ID-JI-TULUNGAGUNG",
@@ -3517,17 +4070,20 @@
    "VEH": 1
   }
  },
- "indonesia-west-nusa-tenggara-law": {
-  "repo": "indonesia-west-nusa-tenggara-law",
-  "code": null,
-  "level": null,
-  "layout": "nonstandard"
- },
- "indonesia-west-sumatra-law": {
-  "repo": "indonesia-west-sumatra-law",
-  "code": null,
-  "level": null,
-  "layout": "nonstandard"
+ "indonesia-west-sulawesi-law": {
+  "repo": "indonesia-west-sulawesi-law",
+  "code": "ID-SR",
+  "level": "country",
+  "layout": "versions.json",
+  "acts": 87,
+  "earliest": "2005-11-25",
+  "latest": "2026-03-10",
+  "tax_acts": 33,
+  "tax_tags": {
+   "GEN": 33,
+   "TRANS": 1,
+   "SALES": 1
+  }
  },
  "indonesia-yogyakarta-law": {
   "repo": "indonesia-yogyakarta-law",
@@ -3586,13 +4142,18 @@
  "isle-of-man-law": {
   "repo": "isle-of-man-law",
   "code": "IM",
-  "level": "country",
+  "level": "national",
   "layout": "versions.json",
-  "acts": 7,
+  "acts": 154,
   "earliest": "1645-06-25",
-  "latest": "2026-10-30",
-  "tax_acts": 0,
-  "tax_tags": {}
+  "latest": "2026-04-21",
+  "tax_acts": 5,
+  "tax_tags": {
+   "SSC": 1,
+   "PROP": 1,
+   "GEN": 3,
+   "INC": 2
+  }
  },
  "israel-law": {
   "repo": "israel-law",
@@ -3665,6 +4226,12 @@
    "EXC": 2
   }
  },
+ "italy-lombardy-law": {
+  "repo": "italy-lombardy-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
  "italy-marche-law": {
   "repo": "italy-marche-law",
   "code": "IT-57",
@@ -3699,6 +4266,35 @@
    "EXC": 5,
    "TRANS": 1
   }
+ },
+ "italy-sardinia-law": {
+  "repo": "italy-sardinia-law",
+  "code": "IT-88",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 1938,
+  "earliest": "2026-10-30",
+  "latest": "2026-10-30",
+  "tax_acts": 120,
+  "tax_tags": {
+   "SSC": 113,
+   "PAY": 4,
+   "TRANS": 1,
+   "GEN": 4,
+   "CUST": 1,
+   "WEALTH": 1
+  }
+ },
+ "italy-sicily-law": {
+  "repo": "italy-sicily-law",
+  "code": "IT-82",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 1,
+  "earliest": "2026-10-30",
+  "latest": "2026-10-30",
+  "tax_acts": 0,
+  "tax_tags": {}
  },
  "italy-tuscany-law": {
   "repo": "italy-tuscany-law",
@@ -3794,6 +4390,17 @@
    "EXC": 1,
    "INH": 1
   }
+ },
+ "kenya-taita-taveta-law": {
+  "repo": "kenya-taita-taveta-law",
+  "code": "KE-39",
+  "level": "country",
+  "layout": "versions.json",
+  "acts": 4,
+  "earliest": "2024-03-22",
+  "latest": "2024-03-22",
+  "tax_acts": 0,
+  "tax_tags": {}
  },
  "kenya-tana-river-law": {
   "repo": "kenya-tana-river-law",
@@ -3892,12 +4499,22 @@
   "code": "LS",
   "level": "country",
   "layout": "versions.json",
-  "acts": 6,
-  "earliest": "1981-10-01",
-  "latest": "2024-04-02",
-  "tax_acts": 1,
+  "acts": 566,
+  "earliest": "1894-05-29",
+  "latest": "2025-08-01",
+  "tax_acts": 51,
   "tax_tags": {
-   "INH": 1
+   "INH": 1,
+   "GEN": 37,
+   "SSC": 7,
+   "INC": 9,
+   "SALES": 11,
+   "VAT": 6,
+   "EXC": 7,
+   "CUST": 4,
+   "VEH": 2,
+   "PROP": 2,
+   "PAY": 1
   }
  },
  "liberia-law": {
@@ -3999,6 +4616,17 @@
   "acts": 3,
   "earliest": "2013-11-15",
   "latest": "2025-11-30",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "malaysia-sabah-law": {
+  "repo": "malaysia-sabah-law",
+  "code": "MY-12",
+  "level": "country",
+  "layout": "versions.json",
+  "acts": 37,
+  "earliest": "2010-07-01",
+  "latest": "2026-10-01",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -4110,6 +4738,50 @@
    "SSC": 3
   }
  },
+ "mexico-baja-california-sur-law": {
+  "repo": "mexico-baja-california-sur-law",
+  "code": "MX-BCS",
+  "level": "state",
+  "layout": "versions.json",
+  "acts": 136,
+  "earliest": "1975-01-18",
+  "latest": "2027-10-01",
+  "tax_acts": 9,
+  "tax_tags": {
+   "PROP": 3,
+   "GEN": 8,
+   "SSC": 1
+  }
+ },
+ "mexico-campeche-law": {
+  "repo": "mexico-campeche-law",
+  "code": "MX-CAM",
+  "level": "state",
+  "layout": "versions.json",
+  "acts": 143,
+  "earliest": "1917-07-08",
+  "latest": "2026-11-01",
+  "tax_acts": 14,
+  "tax_tags": {
+   "GEN": 13,
+   "PROP": 3,
+   "SSC": 1
+  }
+ },
+ "mexico-chiapas-law": {
+  "repo": "mexico-chiapas-law",
+  "code": "MX-CHP",
+  "level": "state",
+  "layout": "versions.json",
+  "acts": 86,
+  "earliest": "1921-02-06",
+  "latest": "2027-01-01",
+  "tax_acts": 11,
+  "tax_tags": {
+   "PROP": 3,
+   "GEN": 11
+  }
+ },
  "mexico-chihuahua-law": {
   "repo": "mexico-chihuahua-law",
   "code": "MX-CHH",
@@ -4140,6 +4812,65 @@
    "SSC": 13
   }
  },
+ "mexico-colima-law": {
+  "repo": "mexico-colima-law",
+  "code": "MX-COL",
+  "level": "state",
+  "layout": "versions.json",
+  "acts": 102,
+  "earliest": "1917-10-23",
+  "latest": "2026-10-11",
+  "tax_acts": 8,
+  "tax_tags": {
+   "GEN": 7,
+   "PROP": 2,
+   "SSC": 1
+  }
+ },
+ "mexico-durango-law": {
+  "repo": "mexico-durango-law",
+  "code": "MX-DUR",
+  "level": "state",
+  "layout": "versions.json",
+  "acts": 128,
+  "earliest": "1917-11-04",
+  "latest": "2027-01-01",
+  "tax_acts": 28,
+  "tax_tags": {
+   "GEN": 24,
+   "PROP": 13,
+   "TRANS": 1,
+   "CUST": 3,
+   "SSC": 1
+  }
+ },
+ "mexico-guadalajara-city-law": {
+  "repo": "mexico-guadalajara-city-law",
+  "code": "MX-JAL-GUADALAJARA",
+  "level": "municipality",
+  "layout": "versions.json",
+  "acts": 101,
+  "earliest": "2001-02-27",
+  "latest": "2026-09-17",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "mexico-guanajuato-law": {
+  "repo": "mexico-guanajuato-law",
+  "code": "MX-GUA",
+  "level": "state",
+  "layout": "versions.json",
+  "acts": 116,
+  "earliest": "1917-10-21",
+  "latest": "2026-10-16",
+  "tax_acts": 13,
+  "tax_tags": {
+   "GEN": 11,
+   "TRANS": 1,
+   "CUST": 1,
+   "SSC": 1
+  }
+ },
  "mexico-guerrero-law": {
   "repo": "mexico-guerrero-law",
   "code": "MX-GRO",
@@ -4153,6 +4884,35 @@
    "GEN": 48,
    "PROP": 38,
    "CUST": 1
+  }
+ },
+ "mexico-hidalgo-law": {
+  "repo": "mexico-hidalgo-law",
+  "code": "MX-HID",
+  "level": "state",
+  "layout": "versions.json",
+  "acts": 143,
+  "earliest": "1920-10-04",
+  "latest": "2027-01-03",
+  "tax_acts": 35,
+  "tax_tags": {
+   "GEN": 35,
+   "PROP": 20
+  }
+ },
+ "mexico-jalisco-law": {
+  "repo": "mexico-jalisco-law",
+  "code": "MX-JAL",
+  "level": "state",
+  "layout": "versions.json",
+  "acts": 87,
+  "earliest": "1917-07-22",
+  "latest": "2027-03-18",
+  "tax_acts": 9,
+  "tax_tags": {
+   "GEN": 8,
+   "PROP": 3,
+   "SSC": 1
   }
  },
  "mexico-law": {
@@ -4172,6 +4932,17 @@
    "CUST": 1,
    "EXC": 1
   }
+ },
+ "mexico-leon-city-law": {
+  "repo": "mexico-leon-city-law",
+  "code": "MX-GUA-LEON",
+  "level": "municipality",
+  "layout": "versions.json",
+  "acts": 97,
+  "earliest": "1988-08-12",
+  "latest": "2026-01-07",
+  "tax_acts": 0,
+  "tax_tags": {}
  },
  "mexico-mexico-city-law": {
   "repo": "mexico-mexico-city-law",
@@ -4251,6 +5022,46 @@
    "CUST": 1
   }
  },
+ "mexico-oaxaca-law": {
+  "repo": "mexico-oaxaca-law",
+  "code": "MX-OAX",
+  "level": "state",
+  "layout": "versions.json",
+  "acts": 63,
+  "earliest": "1922-04-04",
+  "latest": "2026-08-02",
+  "tax_acts": 18,
+  "tax_tags": {
+   "PROP": 13,
+   "GEN": 18
+  }
+ },
+ "mexico-puebla-city-law": {
+  "repo": "mexico-puebla-city-law",
+  "code": "MX-PUE-PUEBLA",
+  "level": "municipality",
+  "layout": "versions.json",
+  "acts": 2,
+  "earliest": "2021-12-07",
+  "latest": "2024-09-04",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "mexico-puebla-law": {
+  "repo": "mexico-puebla-law",
+  "code": "MX-PUE",
+  "level": "state",
+  "layout": "versions.json",
+  "acts": 56,
+  "earliest": "1917-10-05",
+  "latest": "2026-08-11",
+  "tax_acts": 9,
+  "tax_tags": {
+   "GEN": 8,
+   "PROP": 4,
+   "CUST": 1
+  }
+ },
  "mexico-queretaro-law": {
   "repo": "mexico-queretaro-law",
   "code": "MX-QUE",
@@ -4264,6 +5075,36 @@
    "GEN": 23,
    "PROP": 15,
    "CUST": 2
+  }
+ },
+ "mexico-quintana-roo-law": {
+  "repo": "mexico-quintana-roo-law",
+  "code": "MX-ROO",
+  "level": "state",
+  "layout": "versions.json",
+  "acts": 140,
+  "earliest": "1975-01-12",
+  "latest": "2026-07-23",
+  "tax_acts": 19,
+  "tax_tags": {
+   "GEN": 18,
+   "PROP": 3,
+   "SSC": 1
+  }
+ },
+ "mexico-san-luis-potosi-law": {
+  "repo": "mexico-san-luis-potosi-law",
+  "code": "MX-SLP",
+  "level": "state",
+  "layout": "versions.json",
+  "acts": 79,
+  "earliest": "1918-01-05",
+  "latest": "2026-10-22",
+  "tax_acts": 12,
+  "tax_tags": {
+   "GEN": 11,
+   "PROP": 5,
+   "SSC": 1
   }
  },
  "mexico-sinaloa-law": {
@@ -4280,6 +5121,37 @@
    "PROP": 1,
    "CUST": 2,
    "SSC": 1
+  }
+ },
+ "mexico-sonora-law": {
+  "repo": "mexico-sonora-law",
+  "code": "MX-SON",
+  "level": "state",
+  "layout": "versions.json",
+  "acts": 141,
+  "earliest": "1917-09-18",
+  "latest": "2026-10-13",
+  "tax_acts": 14,
+  "tax_tags": {
+   "GEN": 13,
+   "PROP": 7,
+   "TRANS": 1,
+   "CUST": 1
+  }
+ },
+ "mexico-state-of-mexico-law": {
+  "repo": "mexico-state-of-mexico-law",
+  "code": "MX-MEX",
+  "level": "state",
+  "layout": "versions.json",
+  "acts": 133,
+  "earliest": "1917-11-13",
+  "latest": "2026-10-01",
+  "tax_acts": 9,
+  "tax_tags": {
+   "CUST": 1,
+   "GEN": 8,
+   "PROP": 1
   }
  },
  "mexico-tabasco-law": {
@@ -4326,6 +5198,50 @@
    "PROP": 58,
    "GEN": 63,
    "SSC": 1
+  }
+ },
+ "mexico-veracruz-law": {
+  "repo": "mexico-veracruz-law",
+  "code": "MX-VER",
+  "level": "state",
+  "layout": "versions.json",
+  "acts": 95,
+  "earliest": "1917-09-28",
+  "latest": "2026-08-29",
+  "tax_acts": 7,
+  "tax_tags": {
+   "GEN": 4,
+   "CUST": 1,
+   "SSC": 2
+  }
+ },
+ "mexico-yucatan-law": {
+  "repo": "mexico-yucatan-law",
+  "code": "MX-YUC",
+  "level": "state",
+  "layout": "versions.json",
+  "acts": 104,
+  "earliest": "1917-05-03",
+  "latest": "2027-01-01",
+  "tax_acts": 5,
+  "tax_tags": {
+   "GEN": 5,
+   "PROP": 1
+  }
+ },
+ "mexico-zacatecas-law": {
+  "repo": "mexico-zacatecas-law",
+  "code": "MX-ZAC",
+  "level": "state",
+  "layout": "versions.json",
+  "acts": 99,
+  "earliest": "1944-09-23",
+  "latest": "2026-10-01",
+  "tax_acts": 8,
+  "tax_tags": {
+   "PROP": 2,
+   "GEN": 7,
+   "CUST": 1
   }
  },
  "micronesia-law": {
@@ -4624,6 +5540,19 @@
   "tax_acts": 0,
   "tax_tags": {}
  },
+ "nigeria-niger-law": {
+  "repo": "nigeria-niger-law",
+  "code": "NG-NI",
+  "level": "country",
+  "layout": "versions.json",
+  "acts": 1,
+  "earliest": "2022-06-23",
+  "latest": "2022-06-23",
+  "tax_acts": 1,
+  "tax_tags": {
+   "GEN": 1
+  }
+ },
  "nigeria-osun-law": {
   "repo": "nigeria-osun-law",
   "code": "NG-OS",
@@ -4739,6 +5668,20 @@
   "level": null,
   "layout": "nonstandard"
  },
+ "pakistan-sindh-law": {
+  "repo": "pakistan-sindh-law",
+  "code": "PK-SD",
+  "level": "country",
+  "layout": "versions.json",
+  "acts": 34,
+  "earliest": "2026-07-09",
+  "latest": "2026-10-23",
+  "tax_acts": 3,
+  "tax_tags": {
+   "GEN": 2,
+   "INH": 1
+  }
+ },
  "palau-law": {
   "repo": "palau-law",
   "code": "PW",
@@ -4782,6 +5725,17 @@
    "WEALTH": 2,
    "PAY": 1
   }
+ },
+ "papua-new-guinea-bougainville-law": {
+  "repo": "papua-new-guinea-bougainville-law",
+  "code": "PG-NSB",
+  "level": "autonomous region",
+  "layout": "versions.json",
+  "acts": 3,
+  "earliest": "2004-11-12",
+  "latest": "2014-12-31",
+  "tax_acts": 0,
+  "tax_tags": {}
  },
  "papua-new-guinea-law": {
   "repo": "papua-new-guinea-law",
@@ -5325,7 +6279,7 @@
   "layout": "versions.json",
   "acts": 13,
   "earliest": "2014-11-06",
-  "latest": "2026-10-26",
+  "latest": "2026-11-25",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5336,7 +6290,18 @@
   "layout": "versions.json",
   "acts": 13,
   "earliest": "2014-09-10",
-  "latest": "2026-06-23",
+  "latest": "2026-12-01",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-altai-republic-law": {
+  "repo": "russia-altai-republic-law",
+  "code": "RU-AL",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 12,
+  "earliest": "2015-04-06",
+  "latest": "2026-11-23",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5347,7 +6312,73 @@
   "layout": "versions.json",
   "acts": 13,
   "earliest": "2014-12-02",
-  "latest": "2026-10-01",
+  "latest": "2026-11-30",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-arkhangelsk-law": {
+  "repo": "russia-arkhangelsk-law",
+  "code": "RU-ARK",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 12,
+  "earliest": "2015-02-25",
+  "latest": "2026-11-26",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-astrakhan-law": {
+  "repo": "russia-astrakhan-law",
+  "code": "RU-AST",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 12,
+  "earliest": "2015-09-09",
+  "latest": "2026-11-30",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-bashkortostan-law": {
+  "repo": "russia-bashkortostan-law",
+  "code": "RU-BA",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 12,
+  "earliest": "2015-06-26",
+  "latest": "2026-11-10",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-belgorod-law": {
+  "repo": "russia-belgorod-law",
+  "code": "RU-BEL",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-12-30",
+  "latest": "2026-12-01",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-bryansk-law": {
+  "repo": "russia-bryansk-law",
+  "code": "RU-BRY",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-11-28",
+  "latest": "2026-11-30",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-buryatia-law": {
+  "repo": "russia-buryatia-law",
+  "code": "RU-BU",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-12-18",
+  "latest": "2026-11-24",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5358,7 +6389,40 @@
   "layout": "versions.json",
   "acts": 10,
   "earliest": "2017-03-20",
-  "latest": "2026-09-28",
+  "latest": "2026-11-19",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-chelyabinsk-law": {
+  "repo": "russia-chelyabinsk-law",
+  "code": "RU-CHE",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 12,
+  "earliest": "2015-04-14",
+  "latest": "2026-11-30",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-chukotka-law": {
+  "repo": "russia-chukotka-law",
+  "code": "RU-CHU",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 12,
+  "earliest": "2015-12-21",
+  "latest": "2026-11-25",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-chuvashia-law": {
+  "repo": "russia-chuvashia-law",
+  "code": "RU-CU",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-11-06",
+  "latest": "2026-11-27",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5369,7 +6433,249 @@
   "layout": "versions.json",
   "acts": 11,
   "earliest": "2016-03-14",
-  "latest": "2026-06-30",
+  "latest": "2026-11-12",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-ingushetia-law": {
+  "repo": "russia-ingushetia-law",
+  "code": "RU-IN",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 12,
+  "earliest": "2015-06-01",
+  "latest": "2026-12-01",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-irkutsk-law": {
+  "repo": "russia-irkutsk-law",
+  "code": "RU-IRK",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 12,
+  "earliest": "2015-03-10",
+  "latest": "2026-11-30",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-ivanovo-law": {
+  "repo": "russia-ivanovo-law",
+  "code": "RU-IVA",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-11-25",
+  "latest": "2026-11-30",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-jewish-autonomous-oblast-law": {
+  "repo": "russia-jewish-autonomous-oblast-law",
+  "code": "RU-YEV",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 12,
+  "earliest": "2015-05-07",
+  "latest": "2026-11-30",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-kabardino-balkaria-law": {
+  "repo": "russia-kabardino-balkaria-law",
+  "code": "RU-KB",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 12,
+  "earliest": "2015-02-11",
+  "latest": "2026-12-01",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-kaliningrad-law": {
+  "repo": "russia-kaliningrad-law",
+  "code": "RU-KGD",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-10-10",
+  "latest": "2026-11-25",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-kalmykia-law": {
+  "repo": "russia-kalmykia-law",
+  "code": "RU-KL",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-11-27",
+  "latest": "2026-11-23",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-kaluga-law": {
+  "repo": "russia-kaluga-law",
+  "code": "RU-KLU",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-12-31",
+  "latest": "2026-11-26",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-kamchatka-law": {
+  "repo": "russia-kamchatka-law",
+  "code": "RU-KAM",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-11-14",
+  "latest": "2026-11-30",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-karachay-cherkessia-law": {
+  "repo": "russia-karachay-cherkessia-law",
+  "code": "RU-KC",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 12,
+  "earliest": "2015-06-10",
+  "latest": "2026-11-30",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-karelia-law": {
+  "repo": "russia-karelia-law",
+  "code": "RU-KR",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-09-29",
+  "latest": "2026-11-25",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-kemerovo-law": {
+  "repo": "russia-kemerovo-law",
+  "code": "RU-KEM",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 12,
+  "earliest": "2015-02-12",
+  "latest": "2026-11-30",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-khabarovsk-law": {
+  "repo": "russia-khabarovsk-law",
+  "code": "RU-KHA",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-11-05",
+  "latest": "2026-11-30",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-khakassia-law": {
+  "repo": "russia-khakassia-law",
+  "code": "RU-KK",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 12,
+  "earliest": "2015-03-11",
+  "latest": "2026-11-30",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-khanty-mansi-law": {
+  "repo": "russia-khanty-mansi-law",
+  "code": "RU-KHM",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-11-26",
+  "latest": "2026-11-25",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-kirov-law": {
+  "repo": "russia-kirov-law",
+  "code": "RU-KIR",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-10-31",
+  "latest": "2026-11-25",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-komi-law": {
+  "repo": "russia-komi-law",
+  "code": "RU-KO",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 12,
+  "earliest": "2015-02-24",
+  "latest": "2026-12-01",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-kostroma-law": {
+  "repo": "russia-kostroma-law",
+  "code": "RU-KOS",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-09-25",
+  "latest": "2026-11-30",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-krasnodar-law": {
+  "repo": "russia-krasnodar-law",
+  "code": "RU-KDA",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 12,
+  "earliest": "2015-02-09",
+  "latest": "2026-12-01",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-krasnoyarsk-law": {
+  "repo": "russia-krasnoyarsk-law",
+  "code": "RU-KYA",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 12,
+  "earliest": "2015-10-23",
+  "latest": "2026-12-01",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-kurgan-law": {
+  "repo": "russia-kurgan-law",
+  "code": "RU-KGN",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 12,
+  "earliest": "2015-10-06",
+  "latest": "2026-11-30",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-kursk-law": {
+  "repo": "russia-kursk-law",
+  "code": "RU-KRS",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-11-24",
+  "latest": "2026-11-30",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5381,6 +6687,61 @@
   "acts": 1,
   "earliest": "1993-12-12",
   "latest": "2022-10-05",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-leningrad-oblast-law": {
+  "repo": "russia-leningrad-oblast-law",
+  "code": "RU-LEN",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-10-10",
+  "latest": "2026-12-01",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-lipetsk-law": {
+  "repo": "russia-lipetsk-law",
+  "code": "RU-LIP",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-12-10",
+  "latest": "2026-11-27",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-magadan-law": {
+  "repo": "russia-magadan-law",
+  "code": "RU-MAG",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-12-30",
+  "latest": "2026-12-01",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-mari-el-law": {
+  "repo": "russia-mari-el-law",
+  "code": "RU-ME",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 12,
+  "earliest": "2015-05-06",
+  "latest": "2026-11-12",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-mordovia-law": {
+  "repo": "russia-mordovia-law",
+  "code": "RU-MO",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-11-17",
+  "latest": "2026-11-23",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5405,7 +6766,7 @@
   "layout": "versions.json",
   "acts": 12,
   "earliest": "2015-03-06",
-  "latest": "2026-07-03",
+  "latest": "2026-11-09",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5416,7 +6777,7 @@
   "layout": "versions.json",
   "acts": 12,
   "earliest": "2015-03-17",
-  "latest": "2026-10-23",
+  "latest": "2026-11-30",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5427,7 +6788,7 @@
   "layout": "versions.json",
   "acts": 12,
   "earliest": "2015-04-02",
-  "latest": "2026-10-30",
+  "latest": "2026-11-06",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5438,7 +6799,7 @@
   "layout": "versions.json",
   "acts": 12,
   "earliest": "2015-10-05",
-  "latest": "2026-10-14",
+  "latest": "2026-11-11",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5449,7 +6810,29 @@
   "layout": "versions.json",
   "acts": 12,
   "earliest": "2015-02-11",
-  "latest": "2026-10-28",
+  "latest": "2026-11-30",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-novosibirsk-law": {
+  "repo": "russia-novosibirsk-law",
+  "code": "RU-NVS",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-12-22",
+  "latest": "2026-11-27",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-omsk-law": {
+  "repo": "russia-omsk-law",
+  "code": "RU-OMS",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-12-05",
+  "latest": "2026-11-27",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5460,7 +6843,40 @@
   "layout": "versions.json",
   "acts": 12,
   "earliest": "2015-01-22",
-  "latest": "2026-10-21",
+  "latest": "2026-11-27",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-oryol-law": {
+  "repo": "russia-oryol-law",
+  "code": "RU-ORL",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-10-14",
+  "latest": "2026-11-06",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-penza-law": {
+  "repo": "russia-penza-law",
+  "code": "RU-PNZ",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-10-20",
+  "latest": "2026-11-20",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-perm-law": {
+  "repo": "russia-perm-law",
+  "code": "RU-PER",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-12-15",
+  "latest": "2026-11-27",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5471,7 +6887,7 @@
   "layout": "versions.json",
   "acts": 12,
   "earliest": "2015-02-09",
-  "latest": "2026-10-22",
+  "latest": "2026-11-26",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5482,7 +6898,29 @@
   "layout": "versions.json",
   "acts": 12,
   "earliest": "2015-02-09",
-  "latest": "2026-10-30",
+  "latest": "2026-12-01",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-rostov-law": {
+  "repo": "russia-rostov-law",
+  "code": "RU-ROS",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-11-25",
+  "latest": "2026-11-25",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-ryazan-law": {
+  "repo": "russia-ryazan-law",
+  "code": "RU-RYA",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-10-10",
+  "latest": "2026-11-30",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5493,7 +6931,7 @@
   "layout": "versions.json",
   "acts": 12,
   "earliest": "2015-04-13",
-  "latest": "2026-10-30",
+  "latest": "2026-11-30",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5504,7 +6942,7 @@
   "layout": "versions.json",
   "acts": 12,
   "earliest": "2015-11-30",
-  "latest": "2026-07-08",
+  "latest": "2026-11-30",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5515,7 +6953,18 @@
   "layout": "versions.json",
   "acts": 11,
   "earliest": "2016-01-15",
-  "latest": "2026-10-29",
+  "latest": "2026-11-27",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-samara-law": {
+  "repo": "russia-samara-law",
+  "code": "RU-SAM",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-12-10",
+  "latest": "2026-12-01",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5526,7 +6975,51 @@
   "layout": "versions.json",
   "acts": 12,
   "earliest": "2015-03-06",
-  "latest": "2026-10-21",
+  "latest": "2026-11-27",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-smolensk-law": {
+  "repo": "russia-smolensk-law",
+  "code": "RU-SMO",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-10-01",
+  "latest": "2026-11-26",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-stavropol-law": {
+  "repo": "russia-stavropol-law",
+  "code": "RU-STA",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-10-01",
+  "latest": "2026-11-06",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-sverdlovsk-law": {
+  "repo": "russia-sverdlovsk-law",
+  "code": "RU-SVE",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-10-13",
+  "latest": "2026-11-25",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-tambov-law": {
+  "repo": "russia-tambov-law",
+  "code": "RU-TAM",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-10-02",
+  "latest": "2026-12-01",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5537,7 +7030,7 @@
   "layout": "versions.json",
   "acts": 12,
   "earliest": "2015-06-15",
-  "latest": "2026-10-22",
+  "latest": "2026-12-01",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5548,7 +7041,18 @@
   "layout": "versions.json",
   "acts": 12,
   "earliest": "2015-03-02",
-  "latest": "2026-09-11",
+  "latest": "2026-11-16",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-tula-law": {
+  "repo": "russia-tula-law",
+  "code": "RU-TUL",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-11-25",
+  "latest": "2026-11-30",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5559,7 +7063,40 @@
   "layout": "versions.json",
   "acts": 12,
   "earliest": "2015-04-13",
-  "latest": "2026-10-13",
+  "latest": "2026-12-01",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-tver-law": {
+  "repo": "russia-tver-law",
+  "code": "RU-TVE",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-10-02",
+  "latest": "2026-11-30",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-tyumen-law": {
+  "repo": "russia-tyumen-law",
+  "code": "RU-TYU",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-10-28",
+  "latest": "2026-11-30",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-udmurtia-law": {
+  "repo": "russia-udmurtia-law",
+  "code": "RU-UD",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-11-28",
+  "latest": "2026-11-30",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5570,7 +7107,18 @@
   "layout": "versions.json",
   "acts": 12,
   "earliest": "2015-04-27",
-  "latest": "2026-10-30",
+  "latest": "2026-12-01",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-vladimir-law": {
+  "repo": "russia-vladimir-law",
+  "code": "RU-VLA",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-10-16",
+  "latest": "2026-11-27",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5581,7 +7129,7 @@
   "layout": "versions.json",
   "acts": 12,
   "earliest": "2015-09-07",
-  "latest": "2026-10-26",
+  "latest": "2026-11-30",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5592,7 +7140,18 @@
   "layout": "versions.json",
   "acts": 12,
   "earliest": "2015-03-02",
-  "latest": "2026-07-02",
+  "latest": "2026-11-30",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-voronezh-law": {
+  "repo": "russia-voronezh-law",
+  "code": "RU-VOR",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-12-02",
+  "latest": "2026-11-26",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5604,6 +7163,28 @@
   "acts": 12,
   "earliest": "2015-03-06",
   "latest": "2026-10-27",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-yaroslavl-law": {
+  "repo": "russia-yaroslavl-law",
+  "code": "RU-YAR",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-12-22",
+  "latest": "2026-11-25",
+  "tax_acts": 0,
+  "tax_tags": {}
+ },
+ "russia-zabaykalsky-law": {
+  "repo": "russia-zabaykalsky-law",
+  "code": "RU-ZAB",
+  "level": "region",
+  "layout": "versions.json",
+  "acts": 13,
+  "earliest": "2014-12-03",
+  "latest": "2026-11-27",
   "tax_acts": 0,
   "tax_tags": {}
  },
@@ -5651,11 +7232,19 @@
   "code": "WS",
   "level": "country",
   "layout": "versions.json",
-  "acts": 8,
+  "acts": 228,
   "earliest": "2024-12-31",
-  "latest": "2024-12-31",
-  "tax_acts": 0,
-  "tax_tags": {}
+  "latest": "2026-10-23",
+  "tax_acts": 10,
+  "tax_tags": {
+   "EXC": 2,
+   "GEN": 5,
+   "SSC": 3,
+   "VAT": 1,
+   "SALES": 1,
+   "CUST": 1,
+   "PROP": 1
+  }
  },
  "san-marino-law": {
   "repo": "san-marino-law",
@@ -5862,12 +7451,26 @@
   "layout": "versions.json",
   "acts": 265,
   "earliest": "1984-05-10",
-  "latest": "2026-08-12",
+  "latest": "2026-11-25",
   "tax_acts": 23,
   "tax_tags": {
    "GEN": 22,
    "SSC": 1,
    "TRANS": 1
+  }
+ },
+ "spain-basque-country-law": {
+  "repo": "spain-basque-country-law",
+  "code": "ES-PV",
+  "level": "autonomous community",
+  "layout": "versions.json",
+  "acts": 200,
+  "earliest": "1980-01-11",
+  "latest": "2026-07-07",
+  "tax_acts": 12,
+  "tax_tags": {
+   "GEN": 12,
+   "PAY": 1
   }
  },
  "spain-canary-islands-law": {
@@ -5891,9 +7494,9 @@
   "code": "ES-CB",
   "level": "autonomous community",
   "layout": "versions.json",
-  "acts": 151,
+  "acts": 152,
   "earliest": "1982-01-31",
-  "latest": "2026-10-17",
+  "latest": "2026-11-17",
   "tax_acts": 12,
   "tax_tags": {
    "GEN": 12
@@ -6032,7 +7635,7 @@
   "code": "ES-MC",
   "level": "autonomous community",
   "layout": "versions.json",
-  "acts": 178,
+  "acts": 179,
   "earliest": "1982-07-09",
   "latest": "2026-11-04",
   "tax_acts": 12,
@@ -6060,6 +7663,33 @@
    "EXC": 1
   }
  },
+ "spain-valencia-law": {
+  "repo": "spain-valencia-law",
+  "code": "ES-VC",
+  "level": "autonomous community",
+  "layout": "versions.json",
+  "acts": 263,
+  "earliest": "1982-07-10",
+  "latest": "2026-10-30",
+  "tax_acts": 18,
+  "tax_tags": {
+   "GEN": 18,
+   "INC": 2
+  }
+ },
+ "sri-lanka-central-law": {
+  "repo": "sri-lanka-central-law",
+  "code": "LK-2",
+  "level": "country",
+  "layout": "versions.json",
+  "acts": 5,
+  "earliest": "2014-04-01",
+  "latest": "2018-10-08",
+  "tax_acts": 1,
+  "tax_tags": {
+   "GEN": 1
+  }
+ },
  "sri-lanka-law": {
   "repo": "sri-lanka-law",
   "code": "LK",
@@ -6080,6 +7710,31 @@
    "EXC": 17,
    "CUST": 1
   }
+ },
+ "sri-lanka-northern-law": {
+  "repo": "sri-lanka-northern-law",
+  "code": "LK-4",
+  "level": "country",
+  "layout": "versions.json",
+  "acts": 12,
+  "earliest": "2014-11-27",
+  "latest": "2019-02-20",
+  "tax_acts": 2,
+  "tax_tags": {
+   "GEN": 2,
+   "TRANS": 1
+  }
+ },
+ "sri-lanka-uva-law": {
+  "repo": "sri-lanka-uva-law",
+  "code": "LK-8",
+  "level": "country",
+  "layout": "versions.json",
+  "acts": 27,
+  "earliest": "2010-12-02",
+  "latest": "2016-11-09",
+  "tax_acts": 0,
+  "tax_tags": {}
  },
  "sudan-law": {
   "repo": "sudan-law",
@@ -6114,17 +7769,17 @@
   "code": "CH-AG",
   "level": "canton",
   "layout": "versions.json",
-  "acts": 461,
+  "acts": 567,
   "earliest": "1803-04-20",
   "latest": "2027-08-01",
-  "tax_acts": 208,
+  "tax_acts": 223,
   "tax_tags": {
-   "PROP": 3,
-   "GEN": 176,
-   "PAY": 7,
-   "SSC": 10,
+   "PROP": 4,
+   "GEN": 186,
+   "PAY": 8,
+   "SSC": 13,
    "SALES": 1,
-   "CUST": 1,
+   "CUST": 2,
    "INH": 20
   }
  },
@@ -6133,14 +7788,14 @@
   "code": "CH-AR",
   "level": "canton",
   "layout": "versions.json",
-  "acts": 231,
+  "acts": 258,
   "earliest": "1913-04-27",
   "latest": "2027-01-01",
-  "tax_acts": 137,
+  "tax_acts": 143,
   "tax_tags": {
    "SSC": 3,
-   "GEN": 134,
-   "PAY": 14,
+   "GEN": 140,
+   "PAY": 15,
    "SALES": 2,
    "VEH": 1
   }
@@ -6150,16 +7805,17 @@
   "code": "CH-AI",
   "level": "canton",
   "layout": "versions.json",
-  "acts": 283,
-  "earliest": "1941-03-24",
+  "acts": 406,
+  "earliest": "1937-12-02",
   "latest": "2027-01-01",
-  "tax_acts": 91,
+  "tax_acts": 113,
   "tax_tags": {
-   "GEN": 87,
-   "PAY": 3,
+   "GEN": 101,
+   "PAY": 5,
    "PROP": 1,
    "SSC": 1,
-   "SALES": 1
+   "SALES": 1,
+   "INH": 8
   }
  },
  "switzerland-arlesheim-city-law": {
@@ -6202,25 +7858,47 @@
    "GEN": 6
   }
  },
+ "switzerland-basel-landschaft-law": {
+  "repo": "switzerland-basel-landschaft-law",
+  "code": "CH-BL",
+  "level": "canton",
+  "layout": "versions.json",
+  "acts": 859,
+  "earliest": "1815-11-07",
+  "latest": "2032-07-01",
+  "tax_acts": 453,
+  "tax_tags": {
+   "VAT": 1,
+   "GEN": 445,
+   "INH": 2,
+   "VEH": 7,
+   "PAY": 25,
+   "SSC": 6,
+   "TRANS": 3,
+   "WEALTH": 1,
+   "CUST": 1
+  }
+ },
  "switzerland-basel-stadt-law": {
   "repo": "switzerland-basel-stadt-law",
   "code": "CH-BS",
   "level": "canton",
   "layout": "versions.json",
-  "acts": 643,
-  "earliest": "1876-12-04",
+  "acts": 903,
+  "earliest": "1826-05-13",
   "latest": "2027-08-16",
-  "tax_acts": 329,
+  "tax_acts": 351,
   "tax_tags": {
-   "GEN": 319,
+   "GEN": 335,
    "SSC": 7,
-   "VAT": 1,
-   "VEH": 3,
-   "PAY": 32,
+   "VAT": 2,
+   "VEH": 4,
+   "PAY": 36,
    "SALES": 2,
    "TRANS": 2,
-   "EXC": 3,
-   "PROP": 3
+   "EXC": 6,
+   "PROP": 3,
+   "CUST": 2
   }
  },
  "switzerland-bern-law": {
@@ -6228,20 +7906,21 @@
   "code": "CH-BE",
   "level": "canton",
   "layout": "versions.json",
-  "acts": 502,
-  "earliest": "1837-05-06",
+  "acts": 710,
+  "earliest": "1828-03-26",
   "latest": "2027-03-01",
-  "tax_acts": 201,
+  "tax_acts": 209,
   "tax_tags": {
    "SSC": 4,
-   "GEN": 188,
+   "GEN": 194,
    "INH": 1,
-   "VEH": 3,
+   "VEH": 4,
    "PAY": 13,
    "VAT": 1,
    "TRANS": 4,
    "EXC": 1,
-   "SALES": 1
+   "SALES": 1,
+   "PROP": 2
   }
  },
  "switzerland-birsfelden-city-law": {
@@ -6249,13 +7928,13 @@
   "code": "CH-BL-BIRSFELDEN",
   "level": "municipality",
   "layout": "versions.json",
-  "acts": 68,
+  "acts": 139,
   "earliest": "1989-02-01",
   "latest": "2026-10-20",
-  "tax_acts": 28,
+  "tax_acts": 59,
   "tax_tags": {
-   "GEN": 28,
-   "PAY": 2
+   "GEN": 59,
+   "PAY": 4
   }
  },
  "switzerland-bonaduz-city-law": {
@@ -6291,7 +7970,7 @@
   "layout": "versions.json",
   "acts": 51,
   "earliest": "1992-09-22",
-  "latest": "2025-08-29",
+  "latest": "2026-05-26",
   "tax_acts": 23,
   "tax_tags": {
    "GEN": 23
@@ -6315,22 +7994,55 @@
    "VEH": 1
   }
  },
+ "switzerland-geneva-city-law": {
+  "repo": "switzerland-geneva-city-law",
+  "code": "CH-GE-GENEVE",
+  "level": "municipality",
+  "layout": "versions.json",
+  "acts": 113,
+  "earliest": "1981-02-01",
+  "latest": "2026-10-01",
+  "tax_acts": 1,
+  "tax_tags": {
+   "PROP": 1,
+   "GEN": 1
+  }
+ },
+ "switzerland-geneva-law": {
+  "repo": "switzerland-geneva-law",
+  "code": "CH-GE",
+  "level": "canton",
+  "layout": "versions.json",
+  "acts": 737,
+  "earliest": "1923-01-01",
+  "latest": "2026-10-27",
+  "tax_acts": 38,
+  "tax_tags": {
+   "GEN": 28,
+   "SSC": 9,
+   "INH": 3,
+   "INC": 1,
+   "TRANS": 3,
+   "PROP": 1
+  }
+ },
  "switzerland-glarus-law": {
   "repo": "switzerland-glarus-law",
   "code": "CH-GL",
   "level": "canton",
   "layout": "versions.json",
-  "acts": 319,
-  "earliest": "1835-05-24",
+  "acts": 448,
+  "earliest": "1807-12-07",
   "latest": "2028-01-01",
-  "tax_acts": 199,
+  "tax_acts": 210,
   "tax_tags": {
-   "GEN": 198,
+   "GEN": 207,
    "VEH": 3,
    "PAY": 15,
-   "SSC": 2,
+   "SSC": 3,
    "SALES": 1,
-   "WEALTH": 1
+   "WEALTH": 1,
+   "INH": 1
   }
  },
  "switzerland-graubunden-law": {
@@ -6338,7 +8050,7 @@
   "code": "CH-GR",
   "level": "canton",
   "layout": "versions.json",
-  "acts": 400,
+  "acts": 402,
   "earliest": "1955-10-13",
   "latest": "2027-01-01",
   "tax_acts": 178,
@@ -6366,6 +8078,40 @@
    "GEN": 14
   }
  },
+ "switzerland-ilanz-glion-city-law": {
+  "repo": "switzerland-ilanz-glion-city-law",
+  "code": "CH-GR-ILANZ-GLION",
+  "level": "municipality",
+  "layout": "versions.json",
+  "acts": 62,
+  "earliest": "2013-05-01",
+  "latest": "2027-01-01",
+  "tax_acts": 29,
+  "tax_tags": {
+   "GEN": 28,
+   "PAY": 1,
+   "VEH": 1,
+   "SALES": 1
+  }
+ },
+ "switzerland-jura-law": {
+  "repo": "switzerland-jura-law",
+  "code": "CH-JU",
+  "level": "canton",
+  "layout": "versions.json",
+  "acts": 420,
+  "earliest": "1979-01-01",
+  "latest": "2026-08-01",
+  "tax_acts": 29,
+  "tax_tags": {
+   "GEN": 24,
+   "SSC": 5,
+   "TRANS": 2,
+   "INH": 1,
+   "VEH": 2,
+   "PAY": 1
+  }
+ },
  "switzerland-kloten-city-law": {
   "repo": "switzerland-kloten-city-law",
   "code": "CH-ZH-KLOTEN",
@@ -6382,6 +8128,20 @@
    "VEH": 1
   }
  },
+ "switzerland-lausanne-city-law": {
+  "repo": "switzerland-lausanne-city-law",
+  "code": "CH-VD-LAUSANNE",
+  "level": "municipality",
+  "layout": "versions.json",
+  "acts": 54,
+  "earliest": "1985-06-26",
+  "latest": "2026-07-01",
+  "tax_acts": 5,
+  "tax_tags": {
+   "PROP": 3,
+   "GEN": 4
+  }
+ },
  "switzerland-law": {
   "repo": "switzerland-law",
   "code": null,
@@ -6393,16 +8153,16 @@
   "code": "CH-LU",
   "level": "canton",
   "layout": "versions.json",
-  "acts": 466,
+  "acts": 588,
   "earliest": "1867-11-22",
   "latest": "2031-08-01",
-  "tax_acts": 197,
+  "tax_acts": 200,
   "tax_tags": {
-   "GEN": 184,
+   "GEN": 186,
    "INH": 2,
    "SALES": 1,
    "PAY": 12,
-   "SSC": 13,
+   "SSC": 14,
    "TRANS": 1
   }
  },
@@ -6411,7 +8171,7 @@
   "code": "CH-ZG-MENZINGEN",
   "level": "municipality",
   "layout": "versions.json",
-  "acts": 41,
+  "acts": 42,
   "earliest": "1972-06-29",
   "latest": "2026-08-01",
   "tax_acts": 10,
@@ -6433,17 +8193,34 @@
    "PAY": 1
   }
  },
+ "switzerland-neuchatel-law": {
+  "repo": "switzerland-neuchatel-law",
+  "code": "CH-NE",
+  "level": "canton",
+  "layout": "versions.json",
+  "acts": 328,
+  "earliest": "2008-06-01",
+  "latest": "2026-08-26",
+  "tax_acts": 16,
+  "tax_tags": {
+   "GEN": 10,
+   "SSC": 7,
+   "INH": 1,
+   "TRANS": 1,
+   "VEH": 1
+  }
+ },
  "switzerland-nidau-city-law": {
   "repo": "switzerland-nidau-city-law",
   "code": "CH-BE-NIDAU",
   "level": "municipality",
   "layout": "versions.json",
-  "acts": 39,
+  "acts": 58,
   "earliest": "1969-02-25",
   "latest": "2027-01-01",
-  "tax_acts": 11,
+  "tax_acts": 19,
   "tax_tags": {
-   "GEN": 10,
+   "GEN": 18,
    "PAY": 1
   }
  },
@@ -6452,14 +8229,14 @@
   "code": "CH-NW",
   "level": "canton",
   "layout": "versions.json",
-  "acts": 266,
-  "earliest": "1956-04-29",
+  "acts": 398,
+  "earliest": "1787-04-29",
   "latest": "2027-01-01",
-  "tax_acts": 67,
+  "tax_acts": 77,
   "tax_tags": {
-   "GEN": 60,
-   "SSC": 4,
-   "PAY": 6
+   "GEN": 69,
+   "SSC": 5,
+   "PAY": 7
   }
  },
  "switzerland-oberaegeri-city-law": {
@@ -6493,15 +8270,16 @@
   "code": "CH-OW",
   "level": "canton",
   "layout": "versions.json",
-  "acts": 255,
-  "earliest": "1971-06-09",
+  "acts": 379,
+  "earliest": "1953-01-17",
   "latest": "2027-01-01",
-  "tax_acts": 56,
+  "tax_acts": 70,
   "tax_tags": {
-   "GEN": 52,
+   "GEN": 64,
    "PAY": 7,
    "SSC": 2,
-   "SALES": 1
+   "SALES": 3,
+   "WEALTH": 1
   }
  },
  "switzerland-rapperswil-jona-city-law": {
@@ -6537,18 +8315,19 @@
   "code": "CH-SH",
   "level": "canton",
   "layout": "versions.json",
-  "acts": 282,
-  "earliest": "1939-09-22",
+  "acts": 424,
+  "earliest": "1828-03-26",
   "latest": "2028-01-01",
-  "tax_acts": 167,
+  "tax_acts": 175,
   "tax_tags": {
    "SSC": 3,
-   "GEN": 160,
+   "GEN": 164,
    "INH": 4,
    "VEH": 2,
-   "PAY": 14,
+   "PAY": 18,
    "SALES": 1,
-   "TRANS": 1
+   "TRANS": 1,
+   "CUST": 2
   }
  },
  "switzerland-solothurn-city-law": {
@@ -6570,18 +8349,33 @@
   "code": "CH-SO",
   "level": "canton",
   "layout": "versions.json",
-  "acts": 291,
-  "earliest": "1941-11-23",
+  "acts": 385,
+  "earliest": "1803-10-29",
   "latest": "2028-01-01",
-  "tax_acts": 158,
+  "tax_acts": 167,
   "tax_tags": {
-   "SSC": 2,
-   "GEN": 155,
+   "SSC": 3,
+   "GEN": 161,
    "VEH": 3,
-   "PAY": 5,
+   "PAY": 6,
    "TRANS": 2,
-   "INH": 1,
-   "WEALTH": 1
+   "INH": 2,
+   "WEALTH": 1,
+   "CUST": 1
+  }
+ },
+ "switzerland-st-gallen-city-law": {
+  "repo": "switzerland-st-gallen-city-law",
+  "code": "CH-SG-ST-GALLEN",
+  "level": "municipality",
+  "layout": "versions.json",
+  "acts": 247,
+  "earliest": "1980-02-12",
+  "latest": "2026-10-01",
+  "tax_acts": 46,
+  "tax_tags": {
+   "GEN": 45,
+   "SSC": 1
   }
  },
  "switzerland-st-gallen-law": {
@@ -6617,17 +8411,54 @@
    "GEN": 4
   }
  },
+ "switzerland-thurgau-law": {
+  "repo": "switzerland-thurgau-law",
+  "code": "CH-TG",
+  "level": "canton",
+  "layout": "versions.json",
+  "acts": 596,
+  "earliest": "1826-05-13",
+  "latest": "2029-01-01",
+  "tax_acts": 221,
+  "tax_tags": {
+   "TRANS": 3,
+   "GEN": 192,
+   "INH": 27,
+   "VEH": 2,
+   "PAY": 21,
+   "PROP": 11,
+   "SSC": 5,
+   "CUST": 2
+  }
+ },
+ "switzerland-ticino-law": {
+  "repo": "switzerland-ticino-law",
+  "code": "CH-TI",
+  "level": "canton",
+  "layout": "versions.json",
+  "acts": 439,
+  "earliest": "1988-02-23",
+  "latest": "2026-10-23",
+  "tax_acts": 16,
+  "tax_tags": {
+   "SSC": 5,
+   "CUST": 6,
+   "TRANS": 2,
+   "PROP": 1,
+   "GEN": 5
+  }
+ },
  "switzerland-unteraegeri-city-law": {
   "repo": "switzerland-unteraegeri-city-law",
   "code": "CH-ZG-UNTERAEGERI",
   "level": "municipality",
   "layout": "versions.json",
-  "acts": 49,
+  "acts": 51,
   "earliest": "1997-01-01",
   "latest": "2027-01-01",
-  "tax_acts": 16,
+  "tax_acts": 17,
   "tax_tags": {
-   "GEN": 16,
+   "GEN": 17,
    "EXC": 1
   }
  },
@@ -6636,12 +8467,12 @@
   "code": "CH-UR",
   "level": "canton",
   "layout": "versions.json",
-  "acts": 317,
-  "earliest": "1932-07-15",
+  "acts": 377,
+  "earliest": "1869-05-02",
   "latest": "2026-10-01",
-  "tax_acts": 83,
+  "tax_acts": 87,
   "tax_tags": {
-   "GEN": 82,
+   "GEN": 86,
    "SSC": 7,
    "TRANS": 2,
    "PAY": 4
@@ -6660,6 +8491,26 @@
    "GEN": 35,
    "SSC": 25,
    "TRANS": 1,
+   "PAY": 2,
+   "WEALTH": 1,
+   "EXC": 1
+  }
+ },
+ "switzerland-vaud-law": {
+  "repo": "switzerland-vaud-law",
+  "code": "CH-VD",
+  "level": "canton",
+  "layout": "versions.json",
+  "acts": 594,
+  "earliest": "1831-12-06",
+  "latest": "2029-01-01",
+  "tax_acts": 43,
+  "tax_tags": {
+   "GEN": 29,
+   "SSC": 10,
+   "TRANS": 5,
+   "INH": 3,
+   "VEH": 3,
    "PAY": 2,
    "WEALTH": 1,
    "EXC": 1
@@ -6694,20 +8545,53 @@
    "VEH": 1
   }
  },
+ "switzerland-zug-city-law": {
+  "repo": "switzerland-zug-city-law",
+  "code": "CH-ZG-ZUG",
+  "level": "municipality",
+  "layout": "versions.json",
+  "acts": 80,
+  "earliest": "1968-07-02",
+  "latest": "2026-08-01",
+  "tax_acts": 30,
+  "tax_tags": {
+   "GEN": 30,
+   "PAY": 1
+  }
+ },
  "switzerland-zug-law": {
   "repo": "switzerland-zug-law",
   "code": "CH-ZG",
   "level": "canton",
   "layout": "versions.json",
-  "acts": 323,
-  "earliest": "1912-01-03",
+  "acts": 618,
+  "earliest": "1826-05-13",
   "latest": "2027-01-01",
-  "tax_acts": 170,
+  "tax_acts": 187,
   "tax_tags": {
-   "GEN": 163,
-   "SSC": 3,
+   "GEN": 177,
+   "SSC": 4,
    "VAT": 2,
-   "PAY": 10
+   "PAY": 11,
+   "CUST": 1
+  }
+ },
+ "switzerland-zurich-law": {
+  "repo": "switzerland-zurich-law",
+  "code": "CH-ZH",
+  "level": "canton",
+  "layout": "versions.json",
+  "acts": 589,
+  "earliest": "1866-10-30",
+  "latest": "2026-10-01",
+  "tax_acts": 266,
+  "tax_tags": {
+   "SSC": 7,
+   "GEN": 262,
+   "INH": 2,
+   "PAY": 12,
+   "TRANS": 6,
+   "WEALTH": 1
   }
  },
  "syria-law": {
@@ -6732,11 +8616,21 @@
   "code": "TJ",
   "level": "country",
   "layout": "versions.json",
-  "acts": 1,
-  "earliest": "2003-06-22",
-  "latest": "2003-06-22",
-  "tax_acts": 0,
-  "tax_tags": {}
+  "acts": 19231,
+  "earliest": "1945-06-26",
+  "latest": "2026-02-16",
+  "tax_acts": 336,
+  "tax_tags": {
+   "CUST": 189,
+   "GEN": 124,
+   "VAT": 7,
+   "EXC": 18,
+   "SSC": 13,
+   "PROP": 5,
+   "TRANS": 3,
+   "SALES": 1,
+   "VEH": 1
+  }
  },
  "tanzania-law": {
   "repo": "tanzania-law",
@@ -6835,6 +8729,12 @@
   "repo": "tuvalu-law",
   "code": "TV",
   "level": "country",
+  "layout": "nonstandard"
+ },
+ "uae-abu-dhabi-law": {
+  "repo": "uae-abu-dhabi-law",
+  "code": null,
+  "level": null,
   "layout": "nonstandard"
  },
  "uae-dubai-law": {
@@ -6967,8 +8867,26 @@
   "tax_acts": 0,
   "tax_tags": {}
  },
+ "united-states-california-constitution-law": {
+  "repo": "united-states-california-constitution-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
  "united-states-california-law": {
   "repo": "united-states-california-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
+ "united-states-california-regulations-law": {
+  "repo": "united-states-california-regulations-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
+ "united-states-california-session-laws-law": {
+  "repo": "united-states-california-session-laws-law",
   "code": null,
   "level": null,
   "layout": "nonstandard"
@@ -7010,6 +8928,12 @@
    "EXC": 4
   }
  },
+ "united-states-congress-law": {
+  "repo": "united-states-congress-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
  "united-states-connecticut-law": {
   "repo": "united-states-connecticut-law",
   "code": "CT",
@@ -7046,8 +8970,44 @@
    "PAY": 1
   }
  },
+ "united-states-delaware-regulations-law": {
+  "repo": "united-states-delaware-regulations-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
+ "united-states-delaware-session-laws-law": {
+  "repo": "united-states-delaware-session-laws-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
  "united-states-district-of-columbia-law": {
   "repo": "united-states-district-of-columbia-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
+ "united-states-district-of-columbia-regulations-law": {
+  "repo": "united-states-district-of-columbia-regulations-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
+ "united-states-district-of-columbia-session-laws-law": {
+  "repo": "united-states-district-of-columbia-session-laws-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
+ "united-states-federal-register-law": {
+  "repo": "united-states-federal-register-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
+ "united-states-federal-rules-law": {
+  "repo": "united-states-federal-rules-law",
   "code": null,
   "level": null,
   "layout": "nonstandard"
@@ -7066,6 +9026,18 @@
    "VEH": 1
   }
  },
+ "united-states-florida-regulations-law": {
+  "repo": "united-states-florida-regulations-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
+ "united-states-florida-session-laws-law": {
+  "repo": "united-states-florida-session-laws-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
  "united-states-georgia-law": {
   "repo": "united-states-georgia-law",
   "code": "GA",
@@ -7083,6 +9055,18 @@
  },
  "united-states-guam-law": {
   "repo": "united-states-guam-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
+ "united-states-guam-regulations-law": {
+  "repo": "united-states-guam-regulations-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
+ "united-states-guam-session-laws-law": {
+  "repo": "united-states-guam-session-laws-law",
   "code": null,
   "level": null,
   "layout": "nonstandard"
@@ -7135,8 +9119,26 @@
    "TRANS": 3
   }
  },
+ "united-states-indiana-constitution-law": {
+  "repo": "united-states-indiana-constitution-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
  "united-states-indiana-law": {
   "repo": "united-states-indiana-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
+ "united-states-indiana-regulations-law": {
+  "repo": "united-states-indiana-regulations-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
+ "united-states-indiana-session-laws-law": {
+  "repo": "united-states-indiana-session-laws-law",
   "code": null,
   "level": null,
   "layout": "nonstandard"
@@ -7395,8 +9397,32 @@
    "VEH": 24
   }
  },
+ "united-states-new-jersey-constitution-law": {
+  "repo": "united-states-new-jersey-constitution-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
  "united-states-new-jersey-law": {
   "repo": "united-states-new-jersey-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
+ "united-states-new-jersey-regulations-law": {
+  "repo": "united-states-new-jersey-regulations-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
+ "united-states-new-jersey-session-laws-law": {
+  "repo": "united-states-new-jersey-session-laws-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
+ "united-states-new-mexico-law": {
+  "repo": "united-states-new-mexico-law",
   "code": null,
   "level": null,
   "layout": "nonstandard"
@@ -7453,6 +9479,18 @@
    "INH": 1
   }
  },
+ "united-states-north-carolina-regulations-law": {
+  "repo": "united-states-north-carolina-regulations-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
+ "united-states-north-carolina-session-laws-law": {
+  "repo": "united-states-north-carolina-session-laws-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
  "united-states-north-dakota-law": {
   "repo": "united-states-north-dakota-law",
   "code": "US-ND",
@@ -7474,8 +9512,26 @@
    "INC": 3
   }
  },
+ "united-states-northern-mariana-islands-constitution-law": {
+  "repo": "united-states-northern-mariana-islands-constitution-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
  "united-states-northern-mariana-islands-law": {
   "repo": "united-states-northern-mariana-islands-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
+ "united-states-northern-mariana-islands-regulations-law": {
+  "repo": "united-states-northern-mariana-islands-regulations-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
+ "united-states-northern-mariana-islands-session-laws-law": {
+  "repo": "united-states-northern-mariana-islands-session-laws-law",
   "code": null,
   "level": null,
   "layout": "nonstandard"
@@ -7557,6 +9613,12 @@
    "EXC": 3,
    "PAY": 5
   }
+ },
+ "united-states-puerto-rico-law": {
+  "repo": "united-states-puerto-rico-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
  },
  "united-states-rhode-island-law": {
   "repo": "united-states-rhode-island-law",
@@ -7646,8 +9708,38 @@
    "GEN": 1
   }
  },
+ "united-states-texas-regulations-law": {
+  "repo": "united-states-texas-regulations-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
+ "united-states-texas-session-laws-law": {
+  "repo": "united-states-texas-session-laws-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
+ "united-states-utah-constitution-law": {
+  "repo": "united-states-utah-constitution-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
  "united-states-utah-law": {
   "repo": "united-states-utah-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
+ "united-states-utah-regulations-law": {
+  "repo": "united-states-utah-regulations-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
+ },
+ "united-states-utah-session-laws-law": {
+  "repo": "united-states-utah-session-laws-law",
   "code": null,
   "level": null,
   "layout": "nonstandard"
@@ -7665,6 +9757,12 @@
    "VEH": 1,
    "GEN": 1
   }
+ },
+ "united-states-virgin-islands-law": {
+  "repo": "united-states-virgin-islands-law",
+  "code": null,
+  "level": null,
+  "layout": "nonstandard"
  },
  "united-states-virginia-law": {
   "repo": "united-states-virginia-law",
