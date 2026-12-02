@@ -8,6 +8,18 @@ This repository holds the list of tax laws searched, the detectors, and every fi
 
 Licence: not yet chosen; all rights reserved.
 
+## Related repositories
+
+Three repositories share one set of formal tax models and one source of law.
+
+| Repository | What it holds |
+|---|---|
+| [lean-tax-models](https://github.com/lexifina/lean-tax-models) | Lean 4 models of 202 tax systems and their shared kernel |
+| [tax-calculator-search](https://github.com/lexifina/tax-calculator-search) | official tax calculators run against those models, and the calculator mistakes found |
+| **tax-code-search** (this repository) | drafting faults in the text of tax laws |
+
+The laws searched come from [Global law](https://github.com/lexifina/global-law).
+
 ## Contents
 
 | Folder | What it holds |
@@ -20,10 +32,10 @@ Counts as of 2026-12-02 (UTC), written by the export:
 
 | What | Count |
 |---|---|
-| Issues (`findings/issues.jsonl`) | 5,896 |
+| Issues (`findings/issues.jsonl`) | 5,916 |
 | &nbsp;&nbsp;confirmed | 1,474 |
-| &nbsp;&nbsp;second-checked | 3,864 |
-| &nbsp;&nbsp;raw | 156 |
+| &nbsp;&nbsp;second-checked | 3,876 |
+| &nbsp;&nbsp;raw | 164 |
 | &nbsp;&nbsp;withdrawn | 402 |
 | Jurisdictions with at least one issue | 250 |
 | Law repositories inventoried (`laws/INVENTORY.json`) | 777 |
@@ -33,8 +45,8 @@ Counts as of 2026-12-02 (UTC), written by the export:
 | Repositories whose texts were fetched (`laws/fetched/`) | 434 |
 | Detector candidates (`findings/candidates/`) | 12,129 |
 | Patterns (`findings/patterns.jsonl`) | 2,959 |
-| First rulings (`findings/verdicts/`) | 8,017 |
-| Second-check records (`findings/second_checks/`) | 5,623 |
+| First rulings (`findings/verdicts/`) | 8,037 |
+| Second-check records (`findings/second_checks/`) | 5,640 |
 | Quote checks, latest per issue (`findings/quote_checks.jsonl`) | 5,568 |
 | Money-effect assessments (`findings/effects/assessments.jsonl`) | 1,424 |
 
