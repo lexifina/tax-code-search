@@ -1,5 +1,5 @@
 {
- "built_utc": "2026-11-30T05:47:37Z",
+ "built_utc": "2026-12-02T12:50:27Z",
  "definitions": {
   "known_not_held": "listed in the git-law inventory (INVENTORY.json), no text on disk: a fourth state beside the three above",
   "parsed": "a text detector (xref/defs) ran on the act (detector log line or coverage/li_parsed.tsv)",
@@ -12,28 +12,28 @@
  "totals": {
   "models": 202,
   "regions": 5,
-  "law_index_rows": 3689,
-  "law_index_present": 3634,
-  "corpus_acts": 2971,
-  "gitlaw_acts_listed_not_in_corpus": 48930,
-  "acts_total": 58074,
+  "law_index_rows": 3707,
+  "law_index_present": 3652,
+  "corpus_acts": 37332,
+  "gitlaw_acts_listed_not_in_corpus": 30270,
+  "acts_total": 73857,
   "jurisdictions_with_text_held": 173,
-  "jurisdictions_parsed_before": 83,
+  "jurisdictions_parsed_before": 81,
   "jurisdictions_parsed_law_index": 137,
   "jurisdictions_parsed_after": 162,
   "jurisdictions_models_only": 40,
-  "candidates": 8933,
-  "judged": 1071
+  "candidates": 13893,
+  "judged": 1094
  },
  "by_region": {
   "Europe": {
    "models": 53,
-   "with_text_held": 50,
-   "parsed_before_law_index": 31,
-   "parsed_after": 46,
-   "models_only": 7,
-   "law_index_rows": 2124,
-   "corpus_acts": 1071
+   "with_text_held": 49,
+   "parsed_before_law_index": 29,
+   "parsed_after": 45,
+   "models_only": 8,
+   "law_index_rows": 2142,
+   "corpus_acts": 21109
   },
   "Middle East & North Africa": {
    "models": 20,
@@ -42,16 +42,16 @@
    "parsed_after": 17,
    "models_only": 3,
    "law_index_rows": 151,
-   "corpus_acts": 44
+   "corpus_acts": 327
   },
   "Asia-Pacific": {
    "models": 46,
-   "with_text_held": 35,
+   "with_text_held": 36,
    "parsed_before_law_index": 15,
-   "parsed_after": 31,
-   "models_only": 15,
+   "parsed_after": 32,
+   "models_only": 14,
    "law_index_rows": 472,
-   "corpus_acts": 305
+   "corpus_acts": 3540
   },
   "Americas": {
    "models": 35,
@@ -60,7 +60,7 @@
    "parsed_after": 32,
    "models_only": 3,
    "law_index_rows": 554,
-   "corpus_acts": 1357
+   "corpus_acts": 9651
   },
   "Sub-Saharan Africa": {
    "models": 48,
@@ -69,7 +69,7 @@
    "parsed_after": 36,
    "models_only": 12,
    "law_index_rows": 384,
-   "corpus_acts": 132
+   "corpus_acts": 667
   }
  },
  "parsed_vs_models_only": {
@@ -122,10 +122,10 @@
    "ES",
    "ET",
    "FI",
+   "FJ",
    "FR",
    "GA",
    "GD",
-   "GE",
    "GG",
    "GH",
    "GM",
@@ -248,8 +248,8 @@
    "CY",
    "DM",
    "ER",
-   "FJ",
    "FM",
+   "GE",
    "GN",
    "GQ",
    "GW",
@@ -281,38 +281,37 @@
   ]
  },
  "acts_by_state": {
-  "held_unparsed": 3733,
-  "parsed": 4151,
-  "known_not_held": 48318,
-  "cited_only": 1872,
+  "held_unparsed": 37594,
+  "parsed": 4108,
+  "known_not_held": 30201,
+  "cited_only": 1954,
   "by_source": {
    "corpus": {
-    "held_unparsed": 276,
-    "parsed": 2630
+    "held_unparsed": 34010,
+    "parsed": 3140
    },
    "corpus+cited": {
-    "parsed": 59,
-    "held_unparsed": 6
+    "held_unparsed": 134,
+    "parsed": 48
    },
    "gitlaw": {
-    "known_not_held": 48196,
-    "held_unparsed": 1,
-    "parsed": 603
+    "known_not_held": 30168,
+    "parsed": 67
    },
    "gitlaw+cited": {
-    "known_not_held": 122,
-    "parsed": 8
+    "known_not_held": 33,
+    "parsed": 2
    },
    "law_index": {
-    "held_unparsed": 3215,
-    "parsed": 745
+    "held_unparsed": 3196,
+    "parsed": 741
    },
    "law_index+cited": {
-    "held_unparsed": 235,
-    "parsed": 106
+    "held_unparsed": 254,
+    "parsed": 110
    },
    "cited": {
-    "cited_only": 1872
+    "cited_only": 1954
    }
   }
  },
@@ -347,14 +346,14 @@
   }
  },
  "acts_by_tax_type": {
-  "social_contributions": 7734,
-  "other": 1622,
-  "corporate": 359,
-  "unclassified": 35172,
-  "income_personal": 1793,
-  "property_transfer": 9324,
-  "vat_gst": 837,
-  "inheritance_gift": 1233
+  "social_contributions": 9136,
+  "other": 1914,
+  "unclassified": 44240,
+  "corporate": 398,
+  "property_transfer": 13512,
+  "income_personal": 2155,
+  "vat_gst": 1184,
+  "inheritance_gift": 1318
  },
  "li_conversion": {
   "not_converted": 211,
