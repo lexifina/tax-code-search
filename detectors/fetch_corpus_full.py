@@ -17,6 +17,10 @@ import os, sys, re, json, time, shutil, subprocess
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from draftlib import *
 FLOOR_GB = float(_os.environ.get('TCS_FLOOR_GB', '5'))   # stop when less free disk than this (GB)
+try:
+    STAMP = open(_tcs_expand('~/laws/INV_STAMP')).read().strip()
+except Exception:
+    STAMP = None
 CORPUS = DETDIR + '/corpus'
 TMP = TCS_TMP + '/draft2/clone'
 PRIO = {'INC': 1.0, 'VAT': 1.0, 'SSC': 0.9, 'INH': 0.8, 'WEALTH': 0.6, 'PROP': 0.6, 'TRANS': 0.6, 'SALES': 0.8, 'EXC': 0.5}
@@ -32,7 +36,10 @@ def net(args, **kw):
         time.sleep(w)
     env = dict(os.environ, GIT_TERMINAL_PROMPT='0')
     try:
-        p = subprocess.run(['git', '-c', 'gc.auto=0', '-c', 'credential.helper='] + args, capture_output=True, env=env, timeout=1700, **kw)
+        p = subprocess.run(['git', '-c', 'gc.auto=0', '-c', 'credential.helper='] + args, capture_output=True, env=env, timeout=5400, **kw)
+    except subprocess.TimeoutExpired as e:      # a very large repository: report as failed, do not stop the worker
+        class _F: returncode = 124; stderr = b'timeout'; stdout = b''
+        p = _F()
     finally:
         last[0] = time.time()
     return p
@@ -195,7 +202,7 @@ def main():
     for r in inv:
         repo = r['repo']
         dst = '%s/%s' % (CORPUS, repo)
-        if os.path.exists(dst + '/META.json') and json.load(open(dst + '/META.json')).get('full'):
+        if os.path.exists(dst + '/META.json') and json.load(open(dst + '/META.json')).get('full') and json.load(open(dst + '/META.json')).get('inv_stamp') == STAMP:
             total += json.load(open(dst + '/META.json')).get('bytes', 0)
             continue
         if free_gb() < FLOOR_GB + 1.0:
@@ -251,7 +258,7 @@ def main():
         shutil.move(cl, dst)
         b = du(dst)
         total += b
-        json.dump({'repo': repo, 'full': True, 'code': r.get('code'), 'level': r.get('level'), 'url': url, 'public': True, 'head': head, 'bytes': b, 'selected_bytes': nb,
+        json.dump({'repo': repo, 'full': True, 'inv_stamp': STAMP, 'code': r.get('code'), 'level': r.get('level'), 'url': url, 'public': True, 'head': head, 'bytes': b, 'selected_bytes': nb,
                    'treeclone_bytes': treebytes, 'fetched': time.strftime('%F'), 'latest_version': r.get('latest_version'),
                    'acts': [{'path': s[0], 'tags': s[1], 'title': s[2], 'files': s[3], 'bytes': s[4]} for s in sel]},
                   open(dst + '/META.json', 'w'), ensure_ascii=False)
