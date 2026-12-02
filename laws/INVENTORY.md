@@ -1,9 +1,9 @@
-# gitlaw inventory: tax-relevant laws in the lexifina `<country>-law` repositories
+# Inventory: tax-relevant laws in the lexifina `<country>-law` repositories
 
 Built 2026-12-02 from each repository's `data/versions.json` (or, for the 105 repositories with another layout, the HEAD tree plus the repository's own manifest). Tax relevance is a multilingual keyword match on act titles and folder names; "base" excludes amending acts and treaties. Full lists: `INVENTORY.json`.
 
 - Repositories: 777 (304 national or unlabelled); with at least one tax-relevant act: 434; with a tax-relevant base act: 430.
-- Repositories of countries in the tax model: 186.
+- Repositories of countries covered by the reference tax calculator: 186.
 
 | cc | repo | layout | acts | tax acts (base) | headings | main tax laws held | earliest | latest |
 |---|---|---|---|---|---|---|---|---|

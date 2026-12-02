@@ -2,3 +2,28 @@
 __pycache__/
 *.lock
 *.pid
+# export staging (server only)
+.build/
+# working files a run from a clone creates
+.work/
+unpublished/
+laws/raw/
+laws/shallow/
+laws/git/
+laws/dates/
+laws/inv_taxacts.json
+laws/inv_nonstd*.json
+laws/nonstd*.txt
+laws/cands.json
+laws/INV_STAMP
+detectors/corpus*/
+detectors/cache/
+detectors/candidates/
+detectors/judged*/
+detectors/logs/
+detectors/packs/
+detectors/patterns.jsonl
+detectors/queue*.tsv
+detectors/coverage/*.tsv
+detectors/coverage/*.json
+detectors/coverage/*.jsonl
