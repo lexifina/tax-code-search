@@ -6,7 +6,7 @@ conflicts with the act it must follow. Every issue quotes the law's own words an
 
 This repository holds the list of tax laws searched, the detectors, and every finding with its checks. It is updated once a day.
 
-Licence: not yet chosen; all rights reserved.
+Licence: [CC0 1.0 Universal](LICENSE). The contents are dedicated to the public domain.
 
 ## Related repositories
 
@@ -32,10 +32,10 @@ Counts as of 2026-12-02 (UTC), written by the export:
 
 | What | Count |
 |---|---|
-| Issues (`findings/issues.jsonl`) | 5,916 |
-| &nbsp;&nbsp;confirmed | 1,474 |
-| &nbsp;&nbsp;second-checked | 3,876 |
-| &nbsp;&nbsp;raw | 164 |
+| Issues (`findings/issues.jsonl`) | 5,935 |
+| &nbsp;&nbsp;confirmed | 1,476 |
+| &nbsp;&nbsp;second-checked | 3,892 |
+| &nbsp;&nbsp;raw | 165 |
 | &nbsp;&nbsp;withdrawn | 402 |
 | Jurisdictions with at least one issue | 250 |
 | Law repositories inventoried (`laws/INVENTORY.json`) | 777 |
@@ -45,9 +45,9 @@ Counts as of 2026-12-02 (UTC), written by the export:
 | Repositories whose texts were fetched (`laws/fetched/`) | 434 |
 | Detector candidates (`findings/candidates/`) | 12,129 |
 | Patterns (`findings/patterns.jsonl`) | 2,959 |
-| First rulings (`findings/verdicts/`) | 8,037 |
-| Second-check records (`findings/second_checks/`) | 5,640 |
-| Quote checks, latest per issue (`findings/quote_checks.jsonl`) | 5,568 |
+| First rulings (`findings/verdicts/`) | 8,068 |
+| Second-check records (`findings/second_checks/`) | 5,645 |
+| Quote checks, latest per issue (`findings/quote_checks.jsonl`) | 5,619 |
 | Money-effect assessments (`findings/effects/assessments.jsonl`) | 1,424 |
 
 Candidates per detector: `amend` 14, `bands` 19, `collide` 96, `defs` 663, `lang` 14, `marginal` 769, `numbers` 22, `referred` 2, `repealcite` 612, `search_cliffs` 323, `xref` 9,595.
