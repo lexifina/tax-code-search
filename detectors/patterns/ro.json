@@ -1,0 +1,23 @@
+{
+ "ref": "\\b(?:[Aa]rt\\.|[Aa]rticolul|[Aa]rticolele)\\s*(?P<num>\\d{1,4})(?!\\d)(?:\\^?(?P<suf>\\d))?",
+ "self": [
+  "prezentului (cod|lege|titlu|capitol|articol)",
+  "prezentul articol",
+  "prezentei legi"
+ ],
+ "other_pre": [
+  "(Legea|Ordonan[tț]a|Codul|Hot[aă]r[aâ]rea)\\s+[\\w./ ]{0,30}$"
+ ],
+ "other_post": [
+  "^[^.;]{0,60}\\b(din|al)\\s+(Legea|Ordonan[tț]a|Codul|Hot[aă]r[aâ]rea|Constitu[tț]i|Directiva|Regulamentul|O\\.U\\.G|Tratat)",
+  "^[^.;]{0,25}(din\\s+Legea|Codul\\s+civil|Codul\\s+penal)"
+ ],
+ "stub": "^\\W*(Abrogat|Abrogată)|\\(abrogat\\)|\\(abrogat[ăa]\\)",
+ "sample": {
+  "text": "Conform art. 77 din prezentul cod si art. 5 din Legea nr. 31/1990, precum si art. 9.",
+  "expect": [
+   "77",
+   "9"
+  ]
+ }
+}

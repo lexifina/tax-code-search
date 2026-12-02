@@ -1,0 +1,2386 @@
+{
+"afghanistan-law": [
+"AF",
+"country"
+],
+"aland-law": [
+null,
+null
+],
+"albania-law": [
+"AL",
+"country"
+],
+"algeria-law": [
+"DZ",
+"country"
+],
+"andorra-law": [
+null,
+null
+],
+"angola-law": [
+"AO",
+"country"
+],
+"antigua-and-barbuda-law": [
+"AG",
+"country"
+],
+"argentina-adolfo-alsina-city-law": [
+"AR-B-ADOLFO-ALSINA",
+"municipality"
+],
+"argentina-adolfo-gonzales-chaves-city-law": [
+"AR-B-ADOLFO-GONZALES-CHAVES",
+"municipality"
+],
+"argentina-alberti-city-law": [
+"AR-B-ALBERTI",
+"municipality"
+],
+"argentina-arrecifes-city-law": [
+"AR-B-ARRECIFES",
+"municipality"
+],
+"argentina-avellaneda-city-law": [
+"AR-B-AVELLANEDA",
+"municipality"
+],
+"argentina-bahia-blanca-city-law": [
+"AR-B-BAHIA-BLANCA",
+"municipality"
+],
+"argentina-balcarce-city-law": [
+"AR-B-BALCARCE",
+"municipality"
+],
+"argentina-baradero-city-law": [
+"AR-B-BARADERO",
+"municipality"
+],
+"argentina-benito-juarez-city-law": [
+"AR-B-BENITO-JUAREZ",
+"municipality"
+],
+"argentina-berazategui-city-law": [
+"AR-B-BERAZATEGUI",
+"municipality"
+],
+"argentina-bolivar-city-law": [
+"AR-B-BOLIVAR",
+"municipality"
+],
+"argentina-bragado-city-law": [
+"AR-B-BRAGADO",
+"municipality"
+],
+"argentina-brandsen-city-law": [
+"AR-B-BRANDSEN",
+"municipality"
+],
+"argentina-buenos-aires-city-law": [
+"AR-C",
+"autonomous city"
+],
+"argentina-buenos-aires-law": [
+"AR-B",
+"province"
+],
+"argentina-campana-city-law": [
+"AR-B-CAMPANA",
+"municipality"
+],
+"argentina-capitan-sarmiento-city-law": [
+"AR-B-CAPITAN-SARMIENTO",
+"municipality"
+],
+"argentina-carlos-tejedor-city-law": [
+"AR-B-CARLOS-TEJEDOR",
+"municipality"
+],
+"argentina-castelli-city-law": [
+"AR-B-CASTELLI",
+"municipality"
+],
+"argentina-chacabuco-city-law": [
+"AR-B-CHACABUCO",
+"municipality"
+],
+"argentina-chaco-law": [
+"AR-H",
+"province"
+],
+"argentina-chascomus-city-law": [
+"AR-B-CHASCOMUS",
+"municipality"
+],
+"argentina-chivilcoy-city-law": [
+"AR-B-CHIVILCOY",
+"municipality"
+],
+"argentina-chubut-law": [
+"AR-U",
+"province"
+],
+"argentina-coronel-dorrego-city-law": [
+"AR-B-CORONEL-DORREGO",
+"municipality"
+],
+"argentina-coronel-pringles-city-law": [
+"AR-B-CORONEL-PRINGLES",
+"municipality"
+],
+"argentina-coronel-rosales-city-law": [
+"AR-B-CORONEL-ROSALES",
+"municipality"
+],
+"argentina-coronel-suarez-city-law": [
+"AR-B-CORONEL-SUAREZ",
+"municipality"
+],
+"argentina-daireaux-city-law": [
+"AR-B-DAIREAUX",
+"municipality"
+],
+"argentina-dolores-city-law": [
+"AR-B-DOLORES",
+"municipality"
+],
+"argentina-exaltacion-de-la-cruz-city-law": [
+"AR-B-EXALTACION-DE-LA-CRUZ",
+"municipality"
+],
+"argentina-ezeiza-city-law": [
+"AR-B-EZEIZA",
+"municipality"
+],
+"argentina-florentino-ameghino-city-law": [
+"AR-B-FLORENTINO-AMEGHINO",
+"municipality"
+],
+"argentina-general-alvear-city-law": [
+"AR-B-GENERAL-ALVEAR",
+"municipality"
+],
+"argentina-general-belgrano-city-law": [
+"AR-B-GENERAL-BELGRANO",
+"municipality"
+],
+"argentina-general-guido-city-law": [
+"AR-B-GENERAL-GUIDO",
+"municipality"
+],
+"argentina-general-la-madrid-city-law": [
+"AR-B-GENERAL-LA-MADRID",
+"municipality"
+],
+"argentina-general-lavalle-city-law": [
+"AR-B-GENERAL-LAVALLE",
+"municipality"
+],
+"argentina-general-paz-city-law": [
+"AR-B-GENERAL-PAZ",
+"municipality"
+],
+"argentina-general-viamonte-city-law": [
+"AR-B-GENERAL-VIAMONTE",
+"municipality"
+],
+"argentina-general-villegas-city-law": [
+"AR-B-GENERAL-VILLEGAS",
+"municipality"
+],
+"argentina-guamini-city-law": [
+"AR-B-GUAMINI",
+"municipality"
+],
+"argentina-hipolito-yrigoyen-city-law": [
+"AR-B-HIPOLITO-YRIGOYEN",
+"municipality"
+],
+"argentina-la-plata-city-law": [
+"AR-B-LA-PLATA",
+"municipality"
+],
+"argentina-lanus-city-law": [
+"AR-B-LANUS",
+"municipality"
+],
+"argentina-las-flores-city-law": [
+"AR-B-LAS-FLORES",
+"municipality"
+],
+"argentina-law": [
+"AR",
+"country"
+],
+"argentina-loberia-city-law": [
+"AR-B-LOBERIA",
+"municipality"
+],
+"argentina-lobos-city-law": [
+"AR-B-LOBOS",
+"municipality"
+],
+"argentina-lujan-city-law": [
+"AR-B-LUJAN",
+"municipality"
+],
+"argentina-magdalena-city-law": [
+"AR-B-MAGDALENA",
+"municipality"
+],
+"argentina-mar-chiquita-city-law": [
+"AR-B-MAR-CHIQUITA",
+"municipality"
+],
+"argentina-mar-del-plata-city-law": [
+"AR-B-MAR-DEL-PLATA",
+"municipality"
+],
+"argentina-mercedes-city-law": [
+"AR-B-MERCEDES",
+"municipality"
+],
+"argentina-monte-hermoso-city-law": [
+"AR-B-MONTE-HERMOSO",
+"municipality"
+],
+"argentina-moreno-city-law": [
+"AR-B-MORENO",
+"municipality"
+],
+"argentina-nueve-de-julio-city-law": [
+"AR-B-NUEVE-DE-JULIO",
+"municipality"
+],
+"argentina-patagones-city-law": [
+"AR-B-PATAGONES",
+"municipality"
+],
+"argentina-pellegrini-city-law": [
+"AR-B-PELLEGRINI",
+"municipality"
+],
+"argentina-pergamino-city-law": [
+"AR-B-PERGAMINO",
+"municipality"
+],
+"argentina-pilar-city-law": [
+"AR-B-PILAR",
+"municipality"
+],
+"argentina-pinamar-city-law": [
+"AR-B-PINAMAR",
+"municipality"
+],
+"argentina-puan-city-law": [
+"AR-B-PUAN",
+"municipality"
+],
+"argentina-quilmes-city-law": [
+"AR-B-QUILMES",
+"municipality"
+],
+"argentina-rauch-city-law": [
+"AR-B-RAUCH",
+"municipality"
+],
+"argentina-rio-negro-law": [
+"AR-R",
+"province"
+],
+"argentina-rivadavia-city-law": [
+"AR-B-RIVADAVIA",
+"municipality"
+],
+"argentina-rojas-city-law": [
+"AR-B-ROJAS",
+"municipality"
+],
+"argentina-roque-perez-city-law": [
+"AR-B-ROQUE-PEREZ",
+"municipality"
+],
+"argentina-rosario-city-law": [
+"AR-S-ROSARIO",
+"municipality"
+],
+"argentina-saavedra-city-law": [
+"AR-B-SAAVEDRA",
+"municipality"
+],
+"argentina-saladillo-city-law": [
+"AR-B-SALADILLO",
+"municipality"
+],
+"argentina-salliquelo-city-law": [
+"AR-B-SALLIQUELO",
+"municipality"
+],
+"argentina-salta-law": [
+"AR-A",
+"province"
+],
+"argentina-salto-city-law": [
+"AR-B-SALTO",
+"municipality"
+],
+"argentina-san-andres-de-giles-city-law": [
+"AR-B-SAN-ANDRES-DE-GILES",
+"municipality"
+],
+"argentina-san-juan-law": [
+"AR-J",
+"province"
+],
+"argentina-san-vicente-city-law": [
+"AR-B-SAN-VICENTE",
+"municipality"
+],
+"argentina-santa-cruz-law": [
+"AR-Z",
+"province"
+],
+"argentina-suipacha-city-law": [
+"AR-B-SUIPACHA",
+"municipality"
+],
+"argentina-tandil-city-law": [
+"AR-B-TANDIL",
+"municipality"
+],
+"argentina-tapalque-city-law": [
+"AR-B-TAPALQUE",
+"municipality"
+],
+"argentina-tornquist-city-law": [
+"AR-B-TORNQUIST",
+"municipality"
+],
+"argentina-trenque-lauquen-city-law": [
+"AR-B-TRENQUE-LAUQUEN",
+"municipality"
+],
+"argentina-tres-lomas-city-law": [
+"AR-B-TRES-LOMAS",
+"municipality"
+],
+"argentina-veinticinco-de-mayo-city-law": [
+"AR-B-VEINTICINCO-DE-MAYO",
+"municipality"
+],
+"argentina-vicente-lopez-city-law": [
+"AR-B-VICENTE-LOPEZ",
+"municipality"
+],
+"argentina-villarino-city-law": [
+"AR-B-VILLARINO",
+"municipality"
+],
+"armenia-law": [
+null,
+null
+],
+"australia-australian-capital-territory-law": [
+null,
+null
+],
+"australia-law": [
+null,
+null
+],
+"australia-new-south-wales-law": [
+"AU-NSW",
+"state"
+],
+"australia-northern-territory-law": [
+null,
+null
+],
+"australia-south-australia-law": [
+null,
+null
+],
+"australia-western-australia-law": [
+null,
+null
+],
+"austria-burgenland-law": [
+null,
+null
+],
+"austria-law": [
+null,
+null
+],
+"azerbaijan-law": [
+null,
+null
+],
+"bahamas-law": [
+"BS",
+"country"
+],
+"bahrain-law": [
+"BH",
+"country"
+],
+"bangladesh-law": [
+null,
+null
+],
+"barbados-law": [
+"BB",
+"country"
+],
+"belarus-law": [
+null,
+null
+],
+"belgium-flanders-law": [
+"BE-VLG",
+"region"
+],
+"belgium-german-speaking-community-law": [
+"BE-DG",
+"community"
+],
+"belgium-law": [
+"BE",
+"country"
+],
+"belize-law": [
+null,
+null
+],
+"benin-law": [
+"BJ",
+"country"
+],
+"bermuda-law": [
+null,
+null
+],
+"bhutan-law": [
+"BT",
+"country"
+],
+"bolivia-law": [
+"BO",
+"country"
+],
+"bosnia-and-herzegovina-law": [
+"BA",
+"country"
+],
+"bosnia-bosnian-podrinje-canton-law": [
+"BA-05",
+"canton"
+],
+"bosnia-brcko-law": [
+"BA-BRC",
+"district"
+],
+"bosnia-canton-10-law": [
+"BA-10",
+"canton"
+],
+"bosnia-central-bosnia-canton-law": [
+"BA-06",
+"canton"
+],
+"bosnia-federation-law": [
+"BA-BIH",
+"entity"
+],
+"bosnia-republika-srpska-law": [
+"BA-SRP",
+"entity"
+],
+"bosnia-tuzla-canton-law": [
+"BA-03",
+"canton"
+],
+"bosnia-zenica-doboj-canton-law": [
+"BA-04",
+"canton"
+],
+"botswana-law": [
+"BW",
+"country"
+],
+"brazil-alagoas-law": [
+"BR-AL",
+"state"
+],
+"brazil-almirante-tamandare-city-law": [
+"BR-PR-ALMIRANTE-TAMANDARE",
+"municipality"
+],
+"brazil-amapa-municipal-law": [
+"BR-AP-MUNICIPAL",
+"municipalities"
+],
+"brazil-amazonas-municipal-law": [
+"BR-AM-MUNICIPAL",
+"municipalities"
+],
+"brazil-araucaria-city-law": [
+"BR-PR-ARAUCARIA",
+"municipality"
+],
+"brazil-bahia-law": [
+"BR-BA",
+"state"
+],
+"brazil-bahia-municipal-law": [
+"BR-BA-MUNICIPAL",
+"municipalities"
+],
+"brazil-barra-do-pirai-city-law": [
+"BR-RJ-BARRA-DO-PIRAI",
+"municipality"
+],
+"brazil-barra-mansa-city-law": [
+"BR-RJ-BARRA-MANSA",
+"municipality"
+],
+"brazil-boa-vista-city-law": [
+"BR-RR-BOA-VISTA",
+"municipality"
+],
+"brazil-cabo-de-santo-agostinho-city-law": [
+"BR-PE-CABO-DE-SANTO-AGOSTINHO",
+"municipality"
+],
+"brazil-caceres-city-law": [
+"BR-MT-CACERES",
+"municipality"
+],
+"brazil-cachoeiro-de-itapemirim-city-law": [
+"BR-ES-CACHOEIRO-DE-ITAPEMIRIM",
+"municipality"
+],
+"brazil-cacoal-city-law": [
+"BR-RO-CACOAL",
+"municipality"
+],
+"brazil-campinas-city-law": [
+"BR-SP-CAMPINAS",
+"municipality"
+],
+"brazil-caruaru-city-law": [
+"BR-PE-CARUARU",
+"municipality"
+],
+"brazil-ceara-law": [
+"BR-CE",
+"state"
+],
+"brazil-coronel-fabriciano-city-law": [
+"BR-MG-CORONEL-FABRICIANO",
+"municipality"
+],
+"brazil-divinopolis-city-law": [
+"BR-MG-DIVINOPOLIS",
+"municipality"
+],
+"brazil-espirito-santo-municipal-law": [
+"BR-ES-MUNICIPAL",
+"municipalities"
+],
+"brazil-federal-district-law": [
+"BR-DF",
+"state"
+],
+"brazil-formosa-city-law": [
+"BR-GO-FORMOSA",
+"municipality"
+],
+"brazil-fortaleza-city-law": [
+"BR-CE-FORTALEZA",
+"municipality"
+],
+"brazil-foz-do-iguacu-city-law": [
+"BR-PR-FOZ-DO-IGUACU",
+"municipality"
+],
+"brazil-goias-law": [
+"BR-GO",
+"state"
+],
+"brazil-itabuna-city-law": [
+"BR-BA-ITABUNA",
+"municipality"
+],
+"brazil-jequie-city-law": [
+"BR-BA-JEQUIE",
+"municipality"
+],
+"brazil-joao-pessoa-city-law": [
+"BR-PB-JOAO-PESSOA",
+"municipality"
+],
+"brazil-juazeiro-city-law": [
+"BR-BA-JUAZEIRO",
+"municipality"
+],
+"brazil-lavras-city-law": [
+"BR-MG-LAVRAS",
+"municipality"
+],
+"brazil-law": [
+"BR",
+"country"
+],
+"brazil-maceio-city-law": [
+"BR-AL-MACEIO",
+"municipality"
+],
+"brazil-mato-grosso-do-sul-law": [
+"BR-MS",
+"state"
+],
+"brazil-minas-gerais-law": [
+"BR-MG",
+"state"
+],
+"brazil-minas-gerais-municipal-law": [
+"BR-MG-MUNICIPAL",
+"municipalities"
+],
+"brazil-muriae-city-law": [
+"BR-MG-MURIAE",
+"municipality"
+],
+"brazil-natal-city-law": [
+"BR-RN-NATAL",
+"municipality"
+],
+"brazil-para-law": [
+"BR-PA",
+"state"
+],
+"brazil-parana-law": [
+"BR-PR",
+"state"
+],
+"brazil-parana-municipal-law": [
+"BR-PR-MUNICIPAL",
+"municipalities"
+],
+"brazil-parauapebas-city-law": [
+"BR-PA-PARAUAPEBAS",
+"municipality"
+],
+"brazil-pernambuco-municipal-law": [
+"BR-PE-MUNICIPAL",
+"municipalities"
+],
+"brazil-petropolis-city-law": [
+"BR-RJ-PETROPOLIS",
+"municipality"
+],
+"brazil-porto-velho-city-law": [
+"BR-RO-PORTO-VELHO",
+"municipality"
+],
+"brazil-praia-grande-city-law": [
+"BR-SP-PRAIA-GRANDE",
+"municipality"
+],
+"brazil-rio-de-janeiro-municipal-law": [
+"BR-RJ-MUNICIPAL",
+"municipalities"
+],
+"brazil-rio-grande-do-norte-municipal-law": [
+"BR-RN-MUNICIPAL",
+"municipalities"
+],
+"brazil-rondonia-municipal-law": [
+"BR-RO-MUNICIPAL",
+"municipalities"
+],
+"brazil-santa-catarina-law": [
+"BR-SC",
+"state"
+],
+"brazil-santa-cruz-do-capibaribe-city-law": [
+"BR-PE-SANTA-CRUZ-DO-CAPIBARIBE",
+"municipality"
+],
+"brazil-santa-rita-city-law": [
+"BR-PB-SANTA-RITA",
+"municipality"
+],
+"brazil-sao-joao-de-meriti-city-law": [
+"BR-RJ-SAO-JOAO-DE-MERITI",
+"municipality"
+],
+"brazil-sao-paulo-city-law": [
+"BR-SP-SAO-PAULO",
+"municipality"
+],
+"brazil-sao-paulo-law": [
+"BR-SP",
+"state"
+],
+"brazil-sao-vicente-city-law": [
+"BR-SP-SAO-VICENTE",
+"municipality"
+],
+"brazil-tangara-da-serra-city-law": [
+"BR-MT-TANGARA-DA-SERRA",
+"municipality"
+],
+"brazil-toledo-city-law": [
+"BR-PR-TOLEDO",
+"municipality"
+],
+"brazil-vitoria-da-conquista-city-law": [
+"BR-BA-VITORIA-DA-CONQUISTA",
+"municipality"
+],
+"brazil-volta-redonda-city-law": [
+"BR-RJ-VOLTA-REDONDA",
+"municipality"
+],
+"british-virgin-islands-law": [
+"VG",
+"country"
+],
+"brunei-law": [
+"BN",
+"country"
+],
+"bulgaria-law": [
+"BG",
+"country"
+],
+"burkina-faso-law": [
+"BF",
+"country"
+],
+"burundi-law": [
+"BI",
+"country"
+],
+"cabo-verde-law": [
+"CV",
+"country"
+],
+"cambodia-law": [
+"KH",
+"country"
+],
+"cameroon-law": [
+"CM",
+"country"
+],
+"canada-law": [
+null,
+null
+],
+"canada-newfoundland-and-labrador-law": [
+null,
+null
+],
+"cayman-islands-law": [
+"KY",
+"country"
+],
+"central-african-republic-law": [
+"CF",
+"country"
+],
+"chad-law": [
+"TD",
+"country"
+],
+"chile-law": [
+"CL",
+"country"
+],
+"china-law": [
+null,
+null
+],
+"colombia-law": [
+"CO",
+"country"
+],
+"comoros-law": [
+"KM",
+"country"
+],
+"cook-islands-law": [
+null,
+null
+],
+"costa-rica-law": [
+"CR",
+"country"
+],
+"cote-divoire-law": [
+"CI",
+"country"
+],
+"croatia-law": [
+null,
+null
+],
+"cuba-law": [
+"CU",
+"country"
+],
+"cyprus-law": [
+"CY",
+"country"
+],
+"czechia-law": [
+null,
+null
+],
+"denmark-law": [
+null,
+null
+],
+"djibouti-law": [
+"DJ",
+"country"
+],
+"dominica-law": [
+"DM",
+"country"
+],
+"dominican-republic-law": [
+null,
+null
+],
+"dr-congo-law": [
+"CD",
+"country"
+],
+"ecuador-law": [
+"EC",
+"country"
+],
+"egypt-law": [
+"EG",
+"country"
+],
+"el-salvador-law": [
+"SV",
+"country"
+],
+"equatorial-guinea-law": [
+"GQ",
+"country"
+],
+"eritrea-law": [
+"ER",
+"country"
+],
+"estonia-law": [
+null,
+null
+],
+"eswatini-law": [
+"SZ",
+"country"
+],
+"ethiopia-law": [
+"ET",
+"country"
+],
+"eurasian-economic-union-law": [
+"EA",
+"union"
+],
+"european-union-law": [
+"EU",
+"supranational"
+],
+"faroe-islands-law": [
+null,
+null
+],
+"fiji-law": [
+null,
+null
+],
+"finland-law": [
+null,
+null
+],
+"france-law": [
+null,
+null
+],
+"gabon-law": [
+"GA",
+"country"
+],
+"gambia-law": [
+"GM",
+"country"
+],
+"georgia-law": [
+null,
+null
+],
+"germany-brandenburg-law": [
+"DE-BB",
+"country"
+],
+"germany-bremen-law": [
+"DE-HB",
+"country"
+],
+"germany-hamburg-law": [
+"DE-HH",
+"subdivision"
+],
+"germany-law": [
+null,
+null
+],
+"ghana-law": [
+"GH",
+"country"
+],
+"gibraltar-law": [
+null,
+null
+],
+"global-law": [
+null,
+"world"
+],
+"greece-law": [
+"GR",
+"country"
+],
+"greenland-law": [
+null,
+null
+],
+"grenada-law": [
+"GD",
+"country"
+],
+"guatemala-law": [
+"GT",
+"country"
+],
+"guernsey-law": [
+"GG",
+"country"
+],
+"guinea-bissau-law": [
+"GW",
+"country"
+],
+"guinea-law": [
+"GN",
+"country"
+],
+"guyana-law": [
+"GY",
+"country"
+],
+"haiti-law": [
+"HT",
+"country"
+],
+"honduras-law": [
+"HN",
+"country"
+],
+"hong-kong-law": [
+null,
+null
+],
+"hungary-law": [
+"HU",
+"country"
+],
+"iceland-law": [
+"IS",
+"country"
+],
+"india-law": [
+"IN",
+"country"
+],
+"indonesia-bali-law": [
+"ID-BA",
+"country"
+],
+"indonesia-central-java-law": [
+"ID-JT",
+"country"
+],
+"indonesia-central-kalimantan-law": [
+"ID-KT",
+"country"
+],
+"indonesia-central-papua-law": [
+"ID-PT",
+"country"
+],
+"indonesia-east-kalimantan-law": [
+"ID-KI",
+"country"
+],
+"indonesia-jakarta-law": [
+"ID-JK",
+"country"
+],
+"indonesia-jambi-city-law": [
+"ID-JA-JAMBI",
+"municipality"
+],
+"indonesia-kulon-progo-regency-law": [
+"ID-YO-KULON-PROGO",
+"regency"
+],
+"indonesia-lamongan-regency-law": [
+"ID-JI-LAMONGAN",
+"country"
+],
+"indonesia-law": [
+"ID",
+"country"
+],
+"indonesia-makassar-city-law": [
+"ID-SN-MAKASSAR",
+"municipality"
+],
+"indonesia-maluku-law": [
+"ID-MA",
+"country"
+],
+"indonesia-padang-city-law": [
+"ID-SB-PADANG",
+"municipality"
+],
+"indonesia-semarang-regency-law": [
+"ID-JT-SEMARANG",
+"regency"
+],
+"indonesia-southeast-sulawesi-law": [
+null,
+null
+],
+"indonesia-tulungagung-regency-law": [
+"ID-JI-TULUNGAGUNG",
+"regency"
+],
+"indonesia-west-nusa-tenggara-law": [
+null,
+null
+],
+"indonesia-west-sumatra-law": [
+null,
+null
+],
+"indonesia-yogyakarta-law": [
+"ID-YO",
+"country"
+],
+"iran-law": [
+"IR",
+"country"
+],
+"iraq-law": [
+"IQ",
+"country"
+],
+"ireland-law": [
+null,
+null
+],
+"isle-of-man-law": [
+"IM",
+"country"
+],
+"israel-law": [
+"IL",
+"country"
+],
+"italy-emilia-romagna-law": [
+"IT-45",
+"region"
+],
+"italy-friuli-venezia-giulia-law": [
+"IT-36",
+"region"
+],
+"italy-law": [
+null,
+null
+],
+"italy-lazio-law": [
+"IT-62",
+"region"
+],
+"italy-marche-law": [
+"IT-57",
+"region"
+],
+"italy-piedmont-law": [
+"IT-21",
+"region"
+],
+"italy-tuscany-law": [
+"IT-52",
+"region"
+],
+"jamaica-law": [
+"JM",
+"country"
+],
+"japan-law": [
+null,
+null
+],
+"jersey-law": [
+"JE",
+"country"
+],
+"jordan-law": [
+"JO",
+"country"
+],
+"kazakhstan-law": [
+"KZ",
+"country"
+],
+"kenya-garissa-law": [
+"KE-07",
+"country"
+],
+"kenya-law": [
+"KE",
+"country"
+],
+"kenya-tana-river-law": [
+"KE-40",
+"country"
+],
+"kiribati-law": [
+"KI",
+"country"
+],
+"kosovo-law": [
+null,
+null
+],
+"kuwait-law": [
+"KW",
+"country"
+],
+"kyrgyzstan-law": [
+"KG",
+null
+],
+"laos-law": [
+"LA",
+"country"
+],
+"latvia-law": [
+"LV",
+"country"
+],
+"lebanon-law": [
+"LB",
+"country"
+],
+"lesotho-law": [
+"LS",
+"country"
+],
+"liberia-law": [
+"LR",
+"country"
+],
+"libya-law": [
+"LY",
+"country"
+],
+"liechtenstein-law": [
+"LI",
+"national"
+],
+"lithuania-law": [
+"LT",
+"country"
+],
+"luxembourg-law": [
+null,
+null
+],
+"macau-law": [
+"MO",
+"country"
+],
+"madagascar-law": [
+"MG",
+"country"
+],
+"malawi-law": [
+"MW",
+null
+],
+"malaysia-law": [
+"MY",
+"country"
+],
+"malaysia-sarawak-law": [
+"MY-13",
+"subdivision"
+],
+"maldives-law": [
+"MV",
+"country"
+],
+"mali-law": [
+"ML",
+"country"
+],
+"malta-law": [
+null,
+null
+],
+"marshall-islands-law": [
+"MH",
+"country"
+],
+"mauritania-law": [
+"MR",
+"country"
+],
+"mauritius-law": [
+"MU",
+"country"
+],
+"mexico-aguascalientes-law": [
+"MX-AGU",
+"state"
+],
+"mexico-baja-california-law": [
+"MX-BCN",
+"state"
+],
+"mexico-chihuahua-law": [
+"MX-CHH",
+"state"
+],
+"mexico-coahuila-law": [
+"MX-COA",
+"state"
+],
+"mexico-guerrero-law": [
+"MX-GRO",
+"state"
+],
+"mexico-law": [
+"MX",
+"country"
+],
+"mexico-mexico-city-law": [
+"MX-CMX",
+"federal entity"
+],
+"mexico-michoacan-law": [
+"MX-MIC",
+"state"
+],
+"mexico-morelos-law": [
+"MX-MOR",
+"state"
+],
+"mexico-nayarit-law": [
+"MX-NAY",
+"state"
+],
+"mexico-nuevo-leon-law": [
+"MX-NLE",
+"state"
+],
+"mexico-queretaro-law": [
+"MX-QUE",
+"state"
+],
+"mexico-sinaloa-law": [
+"MX-SIN",
+"state"
+],
+"mexico-tabasco-law": [
+"MX-TAB",
+"state"
+],
+"mexico-tamaulipas-law": [
+"MX-TAM",
+"state"
+],
+"mexico-tlaxcala-law": [
+"MX-TLA",
+"state"
+],
+"micronesia-law": [
+"FM",
+"country"
+],
+"moldova-gagauzia-law": [
+"MD-GA",
+"autonomous territorial unit"
+],
+"moldova-law": [
+"MD",
+"country"
+],
+"monaco-law": [
+null,
+null
+],
+"mongolia-law": [
+null,
+null
+],
+"montenegro-law": [
+"ME",
+"country"
+],
+"morocco-law": [
+"MA",
+"country"
+],
+"mozambique-law": [
+"MZ",
+"country"
+],
+"myanmar-law": [
+"MM",
+"country"
+],
+"namibia-law": [
+"NA",
+"country"
+],
+"nauru-law": [
+null,
+null
+],
+"nepal-law": [
+"NP",
+"country"
+],
+"netherlands-law": [
+"NL",
+"country"
+],
+"new-zealand-law": [
+"NZ",
+"country"
+],
+"nicaragua-law": [
+null,
+null
+],
+"niger-law": [
+"NE",
+"country"
+],
+"nigeria-akwa-ibom-law": [
+"NG-AK",
+"country"
+],
+"nigeria-anambra-law": [
+"NG-AN",
+"country"
+],
+"nigeria-ebonyi-law": [
+"NG-EB",
+"country"
+],
+"nigeria-kogi-law": [
+"NG-KO",
+"country"
+],
+"nigeria-lagos-law": [
+"NG-LA",
+"country"
+],
+"nigeria-law": [
+"NG",
+"country"
+],
+"nigeria-nasarawa-law": [
+"NG-NA",
+"country"
+],
+"nigeria-osun-law": [
+"NG-OS",
+"country"
+],
+"north-korea-law": [
+"KP",
+"country"
+],
+"north-macedonia-law": [
+"MK",
+"country"
+],
+"norway-law": [
+"NO",
+"country"
+],
+"oman-law": [
+"OM",
+"country"
+],
+"pakistan-balochistan-law": [
+"PK-BA",
+"country"
+],
+"pakistan-khyber-pakhtunkhwa-law": [
+"PK-KP",
+"country"
+],
+"pakistan-law": [
+null,
+null
+],
+"palau-law": [
+"PW",
+"country"
+],
+"palestine-law": [
+"PS",
+"country"
+],
+"panama-law": [
+"PA",
+"country"
+],
+"papua-new-guinea-law": [
+"PG",
+"country"
+],
+"paraguay-law": [
+"PY",
+"country"
+],
+"peru-amazonas-law": [
+"PE-AMA",
+"region"
+],
+"peru-ancash-law": [
+"PE-ANC",
+"region"
+],
+"peru-apurimac-law": [
+"PE-APU",
+"region"
+],
+"peru-arequipa-law": [
+"PE-ARE",
+"region"
+],
+"peru-ayacucho-law": [
+"PE-AYA",
+"region"
+],
+"peru-cajamarca-law": [
+"PE-CAJ",
+"region"
+],
+"peru-callao-law": [
+"PE-CAL",
+"region"
+],
+"peru-cusco-law": [
+"PE-CUS",
+"region"
+],
+"peru-huancavelica-law": [
+"PE-HUV",
+"region"
+],
+"peru-huanuco-law": [
+"PE-HUC",
+"region"
+],
+"peru-ica-law": [
+"PE-ICA",
+"region"
+],
+"peru-junin-law": [
+"PE-JUN",
+"region"
+],
+"peru-la-libertad-law": [
+"PE-LAL",
+"region"
+],
+"peru-lambayeque-law": [
+"PE-LAM",
+"region"
+],
+"peru-law": [
+"PE",
+"country"
+],
+"peru-lima-law": [
+"PE-LIM",
+"region"
+],
+"peru-lima-metropolitana-law": [
+"PE-LMA",
+"metropolitan municipality with regional functions"
+],
+"peru-loreto-law": [
+"PE-LOR",
+"region"
+],
+"peru-madre-de-dios-law": [
+"PE-MDD",
+"region"
+],
+"peru-moquegua-law": [
+"PE-MOQ",
+"region"
+],
+"peru-pasco-law": [
+"PE-PAS",
+"region"
+],
+"peru-piura-law": [
+"PE-PIU",
+"region"
+],
+"peru-puno-law": [
+"PE-PUN",
+"region"
+],
+"peru-san-martin-law": [
+"PE-SAM",
+"region"
+],
+"peru-tacna-law": [
+"PE-TAC",
+"region"
+],
+"peru-tumbes-law": [
+"PE-TUM",
+"region"
+],
+"peru-ucayali-law": [
+"PE-UCA",
+"region"
+],
+"philippines-law": [
+"PH",
+"country"
+],
+"poland-law": [
+null,
+null
+],
+"portugal-azores-law": [
+"PT-20",
+"autonomous region"
+],
+"portugal-law": [
+null,
+null
+],
+"portugal-madeira-law": [
+"PT-30",
+"autonomous region"
+],
+"puerto-rico-law": [
+"PR",
+"territory"
+],
+"qatar-law": [
+"QA",
+"country"
+],
+"republic-of-congo-law": [
+"CG",
+"country"
+],
+"romania-law": [
+"RO",
+"country"
+],
+"russia-adygea-law": [
+"RU-AD",
+"region"
+],
+"russia-altai-krai-law": [
+"RU-ALT",
+"region"
+],
+"russia-amur-law": [
+"RU-AMU",
+"region"
+],
+"russia-chechnya-law": [
+"RU-CE",
+"region"
+],
+"russia-dagestan-law": [
+"RU-DA",
+"region"
+],
+"russia-law": [
+"RU",
+"country"
+],
+"russia-moscow-oblast-law": [
+"RU-MOS",
+"region"
+],
+"russia-murmansk-law": [
+"RU-MUR",
+"region"
+],
+"russia-nenets-law": [
+"RU-NEN",
+"region"
+],
+"russia-nizhny-novgorod-law": [
+"RU-NIZ",
+"region"
+],
+"russia-north-ossetia-law": [
+"RU-SE",
+"region"
+],
+"russia-novgorod-law": [
+"RU-NGR",
+"region"
+],
+"russia-orenburg-law": [
+"RU-ORE",
+"region"
+],
+"russia-primorsky-law": [
+"RU-PRI",
+"region"
+],
+"russia-pskov-law": [
+"RU-PSK",
+"region"
+],
+"russia-saint-petersburg-law": [
+"RU-SPE",
+"region"
+],
+"russia-sakha-law": [
+"RU-SA",
+"region"
+],
+"russia-sakhalin-law": [
+"RU-SAK",
+"region"
+],
+"russia-saratov-law": [
+"RU-SAR",
+"region"
+],
+"russia-tatarstan-law": [
+"RU-TA",
+"region"
+],
+"russia-tomsk-law": [
+"RU-TOM",
+"region"
+],
+"russia-tuva-law": [
+"RU-TY",
+"region"
+],
+"russia-ulyanovsk-law": [
+"RU-ULY",
+"region"
+],
+"russia-volgograd-law": [
+"RU-VGG",
+"region"
+],
+"russia-vologda-law": [
+"RU-VLG",
+"region"
+],
+"russia-yamalo-nenets-law": [
+"RU-YAN",
+"region"
+],
+"rwanda-law": [
+"RW",
+"country"
+],
+"saint-kitts-and-nevis-law": [
+"KN",
+"country"
+],
+"saint-lucia-law": [
+"LC",
+"country"
+],
+"saint-vincent-and-the-grenadines-law": [
+"VC",
+"country"
+],
+"samoa-law": [
+"WS",
+"country"
+],
+"san-marino-law": [
+null,
+null
+],
+"sao-tome-and-principe-law": [
+"ST",
+"country"
+],
+"saudi-arabia-law": [
+null,
+null
+],
+"senegal-law": [
+"SN",
+"country"
+],
+"serbia-law": [
+"RS",
+"country"
+],
+"seychelles-law": [
+"SC",
+"country"
+],
+"sierra-leone-law": [
+"SL",
+"country"
+],
+"singapore-law": [
+null,
+null
+],
+"slovakia-law": [
+null,
+null
+],
+"slovenia-law": [
+null,
+null
+],
+"solomon-islands-law": [
+"SB",
+"country"
+],
+"somalia-law": [
+"SO",
+"country"
+],
+"south-africa-law": [
+"ZA",
+"country"
+],
+"south-korea-law": [
+"KR",
+"national"
+],
+"south-sudan-law": [
+"SS",
+"country"
+],
+"spain-andalusia-law": [
+"ES-AN",
+"autonomous community"
+],
+"spain-aragon-law": [
+"ES-AR",
+"autonomous community"
+],
+"spain-asturias-law": [
+"ES-AS",
+"autonomous community"
+],
+"spain-balearic-islands-law": [
+"ES-IB",
+"autonomous community"
+],
+"spain-canary-islands-law": [
+"ES-CN",
+"autonomous community"
+],
+"spain-cantabria-law": [
+"ES-CB",
+"autonomous community"
+],
+"spain-castile-and-leon-law": [
+"ES-CL",
+"autonomous community"
+],
+"spain-castile-la-mancha-law": [
+"ES-CM",
+"autonomous community"
+],
+"spain-catalonia-law": [
+"ES-CT",
+"autonomous community"
+],
+"spain-ceuta-law": [
+"ES-CE",
+"autonomous city"
+],
+"spain-extremadura-law": [
+"ES-EX",
+"autonomous community"
+],
+"spain-galicia-law": [
+"ES-GA",
+"autonomous community"
+],
+"spain-la-rioja-law": [
+"ES-RI",
+"autonomous community"
+],
+"spain-law": [
+null,
+null
+],
+"spain-madrid-law": [
+"ES-MD",
+"autonomous community"
+],
+"spain-melilla-law": [
+"ES-ML",
+"autonomous city"
+],
+"spain-murcia-law": [
+"ES-MC",
+"autonomous community"
+],
+"spain-navarre-law": [
+"ES-NC",
+"autonomous community"
+],
+"sri-lanka-law": [
+"LK",
+"country"
+],
+"sudan-law": [
+"SD",
+"country"
+],
+"suriname-law": [
+"SR",
+"country"
+],
+"sweden-law": [
+null,
+null
+],
+"switzerland-aargau-law": [
+"CH-AG",
+"canton"
+],
+"switzerland-appenzell-ausserrhoden-law": [
+"CH-AR",
+"canton"
+],
+"switzerland-appenzell-innerrhoden-law": [
+"CH-AI",
+"canton"
+],
+"switzerland-arlesheim-city-law": [
+"CH-BL-ARLESHEIM",
+"municipality"
+],
+"switzerland-baar-city-law": [
+"CH-ZG-BAAR",
+"municipality"
+],
+"switzerland-bad-ragaz-city-law": [
+"CH-SG-BAD-RAGAZ",
+"municipality"
+],
+"switzerland-basel-stadt-law": [
+"CH-BS",
+"canton"
+],
+"switzerland-bern-law": [
+"CH-BE",
+"canton"
+],
+"switzerland-birsfelden-city-law": [
+"CH-BL-BIRSFELDEN",
+"municipality"
+],
+"switzerland-bonaduz-city-law": [
+"CH-GR-BONADUZ",
+"municipality"
+],
+"switzerland-ehrendingen-city-law": [
+"CH-AG-EHRENDINGEN",
+"municipality"
+],
+"switzerland-ettingen-city-law": [
+"CH-BL-ETTINGEN",
+"municipality"
+],
+"switzerland-fribourg-law": [
+"CH-FR",
+"canton"
+],
+"switzerland-glarus-law": [
+"CH-GL",
+"canton"
+],
+"switzerland-graubunden-law": [
+"CH-GR",
+"canton"
+],
+"switzerland-huenenberg-city-law": [
+"CH-ZG-HUENENBERG",
+"municipality"
+],
+"switzerland-kloten-city-law": [
+"CH-ZH-KLOTEN",
+"municipality"
+],
+"switzerland-law": [
+null,
+null
+],
+"switzerland-lucerne-law": [
+"CH-LU",
+"canton"
+],
+"switzerland-menzingen-city-law": [
+"CH-ZG-MENZINGEN",
+"municipality"
+],
+"switzerland-muttenz-city-law": [
+"CH-BL-MUTTENZ",
+"municipality"
+],
+"switzerland-nidau-city-law": [
+"CH-BE-NIDAU",
+"municipality"
+],
+"switzerland-nidwalden-law": [
+"CH-NW",
+"canton"
+],
+"switzerland-oberaegeri-city-law": [
+"CH-ZG-OBERAEGERI",
+"municipality"
+],
+"switzerland-oberrieden-city-law": [
+"CH-ZH-OBERRIEDEN",
+"municipality"
+],
+"switzerland-obwalden-law": [
+"CH-OW",
+"canton"
+],
+"switzerland-rapperswil-jona-city-law": [
+"CH-SG-RAPPERSWIL-JONA",
+"municipality"
+],
+"switzerland-rheinfelden-city-law": [
+"CH-AG-RHEINFELDEN",
+"municipality"
+],
+"switzerland-schaffhausen-law": [
+"CH-SH",
+"canton"
+],
+"switzerland-solothurn-city-law": [
+"CH-SO-SOLOTHURN",
+"municipality"
+],
+"switzerland-solothurn-law": [
+"CH-SO",
+"canton"
+],
+"switzerland-st-gallen-law": [
+"CH-SG",
+"canton"
+],
+"switzerland-steinhausen-city-law": [
+"CH-ZG-STEINHAUSEN",
+"municipality"
+],
+"switzerland-unteraegeri-city-law": [
+"CH-ZG-UNTERAEGERI",
+"municipality"
+],
+"switzerland-uri-law": [
+"CH-UR",
+"canton"
+],
+"switzerland-valais-law": [
+"CH-VS",
+"canton"
+],
+"switzerland-weesen-city-law": [
+"CH-SG-WEESEN",
+"municipality"
+],
+"switzerland-winterthur-city-law": [
+"CH-ZH-WINTERTHUR",
+"municipality"
+],
+"switzerland-zug-law": [
+"CH-ZG",
+"canton"
+],
+"syria-law": [
+"SY",
+"country"
+],
+"taiwan-law": [
+null,
+null
+],
+"tajikistan-law": [
+"TJ",
+"country"
+],
+"tanzania-law": [
+"TZ",
+null
+],
+"thailand-law": [
+null,
+null
+],
+"timor-leste-law": [
+"TL",
+"country"
+],
+"togo-law": [
+"TG",
+"country"
+],
+"tonga-law": [
+"TO",
+"country"
+],
+"trinidad-and-tobago-law": [
+null,
+null
+],
+"tunisia-law": [
+"TN",
+"country"
+],
+"turkey-law": [
+null,
+null
+],
+"turkmenistan-law": [
+"TM",
+"country"
+],
+"tuvalu-law": [
+"TV",
+"country"
+],
+"uae-dubai-law": [
+"AE-DU",
+"emirate"
+],
+"uganda-law": [
+"UG",
+"country"
+],
+"ukraine-law": [
+"UA",
+"country"
+],
+"united-arab-emirates-law": [
+"AE",
+"country"
+],
+"united-kingdom-law": [
+null,
+null
+],
+"united-states-alabama-law": [
+"US-AL",
+"state"
+],
+"united-states-alaska-law": [
+"AK",
+"state"
+],
+"united-states-american-samoa-law": [
+"AS",
+"national"
+],
+"united-states-arizona-law": [
+"US-AZ",
+null
+],
+"united-states-arkansas-law": [
+"US-AR",
+"state"
+],
+"united-states-california-law": [
+null,
+null
+],
+"united-states-cfr-law": [
+"US-CFR",
+null
+],
+"united-states-colorado-law": [
+"US-CO",
+"state"
+],
+"united-states-connecticut-law": [
+"CT",
+"state"
+],
+"united-states-delaware-law": [
+"US-DE",
+"state"
+],
+"united-states-district-of-columbia-law": [
+null,
+null
+],
+"united-states-florida-law": [
+"FL",
+"state"
+],
+"united-states-georgia-law": [
+"GA",
+"state"
+],
+"united-states-guam-law": [
+null,
+null
+],
+"united-states-hawaii-law": [
+"US-HI",
+"state"
+],
+"united-states-idaho-law": [
+"ID",
+"state"
+],
+"united-states-illinois-law": [
+"US-IL",
+"state"
+],
+"united-states-indiana-law": [
+null,
+null
+],
+"united-states-iowa-law": [
+"IA",
+"national"
+],
+"united-states-irs-guidance-law": [
+null,
+null
+],
+"united-states-kansas-law": [
+"KS",
+"state"
+],
+"united-states-kentucky-law": [
+"US-KY",
+"state"
+],
+"united-states-law": [
+null,
+null
+],
+"united-states-louisiana-law": [
+"LA",
+"state"
+],
+"united-states-maine-law": [
+"US-ME",
+"state"
+],
+"united-states-maryland-law": [
+"US-MD",
+"state"
+],
+"united-states-massachusetts-law": [
+"MA",
+"national"
+],
+"united-states-michigan-law": [
+"US-MI",
+"state"
+],
+"united-states-minnesota-law": [
+"MN",
+"state"
+],
+"united-states-mississippi-law": [
+"MS",
+"state"
+],
+"united-states-missouri-law": [
+"US-MO",
+"state"
+],
+"united-states-montana-law": [
+"MT",
+"state"
+],
+"united-states-nebraska-law": [
+"NE",
+"state"
+],
+"united-states-nevada-law": [
+"US-NV",
+"state"
+],
+"united-states-new-hampshire-law": [
+"US-NH",
+"state"
+],
+"united-states-new-jersey-law": [
+null,
+null
+],
+"united-states-new-york-city-law": [
+"US-NY-NEW-YORK",
+"municipality"
+],
+"united-states-new-york-law": [
+"US-NY",
+"state"
+],
+"united-states-north-carolina-law": [
+"US-NC",
+"state"
+],
+"united-states-north-dakota-law": [
+"US-ND",
+"state"
+],
+"united-states-northern-mariana-islands-law": [
+null,
+null
+],
+"united-states-ohio-law": [
+"US-OH",
+"state"
+],
+"united-states-oklahoma-law": [
+"OK",
+"state"
+],
+"united-states-oregon-law": [
+"US-OR",
+"state"
+],
+"united-states-pennsylvania-law": [
+"PA",
+"state"
+],
+"united-states-rhode-island-law": [
+"US-RI",
+"state"
+],
+"united-states-south-carolina-law": [
+"SC",
+"state"
+],
+"united-states-south-dakota-law": [
+"SD",
+"state"
+],
+"united-states-tennessee-law": [
+"US-TN",
+"state"
+],
+"united-states-texas-law": [
+"TX",
+"state"
+],
+"united-states-utah-law": [
+null,
+null
+],
+"united-states-vermont-law": [
+"VT",
+"state"
+],
+"united-states-virginia-law": [
+"US-VA",
+"state"
+],
+"united-states-washington-law": [
+"WA",
+"state"
+],
+"united-states-west-virginia-law": [
+"US-WV",
+"state"
+],
+"united-states-wisconsin-law": [
+"US-WI",
+"state"
+],
+"united-states-wyoming-law": [
+"US-WY",
+"state"
+],
+"uruguay-law": [
+"UY",
+"country"
+],
+"uzbekistan-law": [
+"UZ",
+"country"
+],
+"vanuatu-law": [
+"VU",
+"country"
+],
+"vatican-city-law": [
+"VA",
+"country"
+],
+"venezuela-law": [
+"VE",
+"country"
+],
+"vietnam-law": [
+"VN",
+"country"
+],
+"yemen-law": [
+"YE",
+"country"
+],
+"zambia-law": [
+"ZM",
+"country"
+],
+"zimbabwe-law": [
+"ZW",
+"country"
+]
+}

@@ -1,0 +1,33 @@
+{
+ "ref": "§\\s*(?P<num>\\d{1,2})-(?P<suf>\\d{1,3})(?![\\d-])",
+ "self": [
+  "denne loven",
+  "denne forskriften",
+  "denne paragraf",
+  "samme lov",
+  "dette kapittel",
+  "dette kapitlet"
+ ],
+ "other_pre": [
+  "\\b\\w{3,}(loven|lovens|lov|forskriften|forskrift)\\s*$",
+  "\\b(lov|forskrift)\\s+(om|av|\\d)[^.;]{0,70}$",
+  "\\b(i|etter|av)\\s+\\w+loven\\s*$"
+ ],
+ "other_post": [
+  "^[^.;]{0,45}\\b(i|av|etter)\\s+(\\w+loven|\\w+loven|lov\\s|forskrift|forskriften til|EØS|direktiv)"
+ ],
+ "stub": "^\\W*(Opphevet|Opphevd|\\(Opphevet\\))|\\(opphevet\\)|\\(oppheva\\)",
+ "def_re": [
+  "[«\"](?P<term>[^»\"]{3,50})[»\"]\\s*(?:er|betyr|forstås|menes)\\b"
+ ],
+ "sample": {
+  "text": "Etter § 5-1 i denne loven og § 6-10 samt folketrygdloven § 3-1 og § 9-2.",
+  "expect": [
+   "5-1",
+   "6-10",
+   "9-2"
+  ]
+ },
+ "composite_ok": true,
+ "skip_prov": "\\b\\w{3,}loven\\b|\\blov\\s+\\d+\\.\\s|\\b\\w{3,}forskriften\\b"
+}

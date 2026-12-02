@@ -1,0 +1,23 @@
+{
+ "ref": "(?<![\\d.])(?P<num>\\d{1,4})\\.\\s*pant\\w*",
+ "self": [
+  "šā likuma",
+  "šajā likumā",
+  "šā panta",
+  "šo likumu",
+  "šā kodeksa"
+ ],
+ "other_pre": [
+  "(?i:(likuma|likumā|kodeksa|kodeksā|noteikumu|noteikumos|direktīvas|regulas|satversmes)\\s*[\"„“«»][^\"”“»]{3,120}[\"”“»]?\\s*$)",
+  "(?i:(likuma|kodeksa|noteikumu)\\s*$)"
+ ],
+ "other_post": [],
+ "stub": "^\\W*(Izslēgts|izslēgts|Atcelts|\\(Izslēgts)",
+ "sample": {
+  "text": "Saskaņā ar šā likuma 12. pantu un likuma \"Par uzņēmumu ienākuma nodokli\" 5. pantu, kā arī 9. pantu.",
+  "expect": [
+   "12",
+   "9"
+  ]
+ }
+}

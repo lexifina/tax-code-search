@@ -1,0 +1,28 @@
+{
+ "ref": "(?<![\\w/.])(?P<num>\\d{1,4})\\s*(?:\\.|nci|ncı|inci|ıncı|uncu|üncü)\\s*madde",
+ "self": [
+  "\\bbu\\s+Kanun",
+  "\\bbu\\s+madde",
+  "\\bbu\\s+Yönetmeli",
+  "\\bbu\\s+Tebli",
+  "\\byukarıdaki"
+ ],
+ "other_pre": [
+  "(Kanun\\w*|Kanunu\\w*|Yönetmeli\\w*|Anayasa\\w*|Kararname\\w*|Tüzü\\w*|Tebli\\w*|Kodeks\\w*|Sözleşme\\w*)\\s*$",
+  "sayılı\\s+[^\\d.;]{0,70}$",
+  "(?i:(geçici|ek|mükerrer)\\s*$)"
+ ],
+ "other_post": [],
+ "stub": "\\(\\s*Mülga\\b|^\\W*Mülga\\b",
+ "def_re": [
+  "[“\"„](?P<term>[^”\"]{3,50})[”\"]\\s*(?:ifade eder|ifade etmektedir|anlamına gelir|demektir)"
+ ],
+ "sample": {
+  "text": "Bu Kanunun 40 ıncı maddesi ve 193 sayılı Gelir Vergisi Kanununun 41 inci maddesi ile 7 nci madde uygulanır.",
+  "expect": [
+   "40",
+   "7"
+  ]
+ },
+ "skip_prov": "de[ğg]i[şs]tirilmi[şs]tir|eklenmi[şs]tir|ibaresi|yürürlükten kaldırılmı[şs]tır|metinden çıkarılmı[şs]tır|DEĞİŞTİRİLMİŞ|sayılı[^.;]{0,100}Kanun\\w*\\s+(\\d|geçici|ek\\s)"
+}

@@ -1,0 +1,22 @@
+{
+ "ref": "(?<![\\d.])(?P<num>\\d{1,4})(?P<suf>[a-z])?\\.\\s*člen\\w*",
+ "self": [
+  "tega zakona",
+  "tega člena",
+  "tega pravilnika"
+ ],
+ "other_pre": [
+  "(?i:(zakona|zakonika|uredbe|direktive|pravilnika|odloka)\\s*(\\(Uradni list[^)]{0,40}\\))?\\s*$)"
+ ],
+ "other_post": [
+  "(?i:^(?![^.;]{0,30}tega\\s)[^.;]{0,40}(zakona|zakonika|uredbe|direktive|pravilnika)\\s+(?!tega))"
+ ],
+ "stub": "^\\W*(Črtan|črtan|\\(črtan)",
+ "sample": {
+  "text": "Določbe 12. člena tega zakona in 40. člena Zakona o davku, ter 9. člen.",
+  "expect": [
+   "12",
+   "9"
+  ]
+ }
+}

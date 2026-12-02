@@ -1,0 +1,30 @@
+{
+ "ref": "(?:§§?|Art\\.|Artikel)\\s*(?P<num>\\d{1,4})\\s*(?P<suf>[a-z]{1,2})?(?!\\w)",
+ "self": [
+  "dieses Gesetzes",
+  "dieses Gesetz",
+  "dieser Verordnung",
+  "dieses Gesetzbuches",
+  "dieses Titels",
+  "dieses Artikels",
+  "dieses Paragraphen"
+ ],
+ "other_pre": [
+  "(Gesetzes|Gesetz|Verordnung|Gesetzbuches|Gesetzbuch|Abgabenordnung|BGB|StGB|SGB|EStG|UStG|DBG|StHG|ZGB|OR|MWSTG|BV)\\s*$"
+ ],
+ "other_post": [
+  "^\\s*(Abs\\.\\s*\\d+\\s*)?(Bst\\.\\s*[a-z]\\s*)?(Satz\\s*\\d+\\s*)?(des|der|dem)\\s+([A-ZÄÖÜ][\\w-]*\\s+){0,2}[A-ZÄÖÜ][\\w-]*(gesetze|gesetzen|abkommen|gesetz|gesetzes|gesetzbuch|gesetzbuches|ordnung|verordnung|verfassung|vertrag|vertrages|richtlinie)",
+  "^\\s*(Abs\\.\\s*\\d+\\s*)?(Bst\\.\\s*[a-z]\\s*)?(Ziff\\.\\s*\\d+\\s*)?(DBG|StHG|ZGB|OR|BV|StGB|SchKG|MWSTG|VStG|BGG|VwVG|EStG|UStG|AO|BGB|HGB|KStG|GewStG|ErbStG|AStG|SGB|AHVG|IVG|BVG|UVG)\\b",
+  "^[^.;]{0,25}(Verfassung|Staatsvertrag|Richtlinie|Verordnung \\(E)",
+  "^\\s*(Abs\\.\\s*\\d+\\s*)?[A-ZÄÖÜ]{2,9}\\b",
+  "^[^;]{0,60}(BGBl|LGBl)"
+ ],
+ "stub": "^\\W*(aufgehoben|Aufgehoben)|\\(aufgehoben\\)|\\[aufgehoben\\]",
+ "sample": {
+  "text": "Nach § 12a dieses Gesetzes und § 5 des Einkommensteuergesetzes sowie Art. 7 DBG gilt Artikel 9.",
+  "expect": [
+   "12a",
+   "9"
+  ]
+ }
+}

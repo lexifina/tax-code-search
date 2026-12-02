@@ -1,0 +1,156 @@
+{
+"en": [
+"income tax",
+"value added tax",
+"\\bVAT\\b",
+"\\bGST\\b",
+"revenue",
+"customs",
+"excise",
+"social security",
+"national insurance",
+"inland revenue",
+"stamp dut",
+"inheritance",
+"capital gains",
+"tax procedure",
+"tax administration",
+"taxation"
+],
+"fr": [
+"imp[oô]ts?",
+"\\bTVA\\b",
+"taxe sur la valeur",
+"douane",
+"s[ée]curit[ée] sociale",
+"droits de succession",
+"enregistrement"
+],
+"es": [
+"impuesto",
+"\\bIVA\\b",
+"renta",
+"aduana",
+"seguridad social",
+"tributari",
+"sucesi[oó]n"
+],
+"pt": [
+"imposto",
+"\\bIVA\\b",
+"aduaneir",
+"seguran[cç]a social",
+"tribut"
+],
+"de": [
+"steuer",
+"abgaben",
+"umsatzsteuer",
+"sozialversicherung",
+"zoll"
+],
+"it": [
+"imposta",
+"\\bIVA\\b",
+"tribut",
+"dogan",
+"previdenza"
+],
+"nl": [
+"belasting",
+"\\bBTW\\b",
+"douane",
+"sociale zekerheid"
+],
+"sl_hr_sr_bs_mk_sq": [
+"porez",
+"dohod",
+"\\bPDV\\b",
+"carin",
+"doprinos",
+"dan[iě]",
+"tatim",
+"ligji.*tatim",
+"akciz",
+"данок",
+"данок",
+"ДДВ",
+"царин",
+"prihod"
+],
+"fi_sv_da_no": [
+"vero",
+"tulo",
+"arvonlis",
+"tulli",
+"skat",
+"moms",
+"inkomst",
+"skatt",
+"avgift",
+"toll",
+"merverdi"
+],
+"ru_uk_bg_kk": [
+"налог",
+"нал",
+"\\bНДС\\b",
+"таможен",
+"страхов",
+"подоход",
+"данък",
+"ДДС",
+"митн",
+"салық",
+"қосылған"
+],
+"tr_az_ka": [
+"vergi",
+"\\bKDV\\b",
+"gümrük",
+"sosyal güvenlik",
+"gəlir",
+"vergisi"
+],
+"pl_cs_sk_hu_ro_lt_lv_et": [
+"podat",
+"\\bVAT\\b",
+"\\bPTU\\b",
+"cł[oó]",
+"dan[ií]",
+"d[aá]n[ií]",
+"ad[oó]",
+"impozit",
+"\\bTVA\\b",
+"vamal",
+"mokest",
+"nodok",
+"maks",
+"tulumaks",
+"käibemaks",
+"tolli"
+],
+"ar_he_fa": [
+"ضريبة",
+"الجمارك",
+"מס ",
+"מס$",
+"مالیات"
+],
+"asia": [
+"所得税",
+"消費税",
+"法人税",
+"相続税",
+"租税",
+"税法",
+"세법",
+"소득세",
+"부가가치세",
+"thuế",
+"pajak",
+"ภาษี",
+"cukai",
+"buwis"
+]
+}

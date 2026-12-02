@@ -1,0 +1,22 @@
+{
+ "ref": "§§?\\s*(?P<num>\\d{1,4})\\s*(?P<suf>[a-z])?\\b",
+ "self": [
+  "denne lov",
+  "loven\\b"
+ ],
+ "other_pre": [
+  "\\b\\w{3,}(loven|lovens|lov)\\s*§§?\\s*[\\d\\sA-Za-z.,§-]{0,70}$",
+  "\\b\\w{3,}(loven|lovens|lov)\\s*$",
+  "(lov om|lov nr|bekendtgørelse|direktiv|forordning)\\b.{0,60}$",
+  "(ligningsloven|skattekontrolloven|momsloven)\\s*$"
+ ],
+ "other_post": [
+  "^[^.;]{0,30}(i|af) [\\w ]{3,50}(loven|lov om|lov nr)",
+  "^[^.;]{0,20}(forordning|direktiv)",
+  "^(?:(?!§)[^;]){0,45}?\\b(?:i|af)\\s+(?:lov\\s+(?:om|nr)\\b|[\\w-]*loven\\b)"
+ ],
+ "stub": "^\\W*(Ophævet|Ophævet\\.|\\(Ophævet\\))",
+ "def_re": [
+  "(?P<term>[\\wæøå -]{3,40}) forstås"
+ ]
+}

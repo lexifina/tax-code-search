@@ -1,0 +1,27 @@
+{
+ "ref": "§\\s*(?P<num>\\d{1,4})(?P<suf>[a-z])?(?![\\w])",
+ "self": [
+  "tohoto zákona",
+  "tohoto paragrafu",
+  "odst\\.",
+  "tohoto zákoníku"
+ ],
+ "other_pre": [
+  "(?i:(zákona|zákoníku|vyhlášky|nařízení|směrnice|řádu)\\s*(č\\.\\s*)?[\\d/]*\\s*(Sb\\.?)?\\s*$)",
+  "(?i:\\bSb\\.?\\s*,?\\s*$)"
+ ],
+ "other_post": [
+  "(?i:^(?![^.;]{0,50}(tohoto zákon|tohoto paragraf))[^.;]{0,70}(zákona\\s+č\\.|zákoníku|Sb\\.|občanského zákoníku|obchodního zákoníku|správního řádu|daňového řádu|nařízení|směrnice|ústavy|trestního))"
+ ],
+ "stub": "^\\W*[Zz]rušen[oy]?(?![\\w])",
+ "def_re": [
+  "„(?P<term>[^“\"]{3,50})“\\s*(?:se rozumí|je\\b|jsou\\b|znamená)"
+ ],
+ "sample": {
+  "text": "Podle § 12a tohoto zákona a § 40 zákona č. 586/1992 Sb., o daních z příjmů, a § 9.",
+  "expect": [
+   "12a",
+   "9"
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "ref": "\\bPasal\\s+(?P<num>\\d{1,4})(?P<suf>[A-Z])?(?![A-Za-z0-9])",
+ "self": [
+  "Undang-Undang ini",
+  "Pasal ini",
+  "Peraturan ini"
+ ],
+ "other_pre": [
+  "(Undang-Undang|Peraturan)\\s+[\\w./ ]{0,40}$"
+ ],
+ "other_post": [
+  "^\\s*(ayat\\s*\\(\\d+\\)\\s*)?(huruf\\s*\\w\\s*)?(Undang-Undang|Peraturan|Kitab)\\s+(?!ini)"
+ ],
+ "stub": "^\\W*(Dihapus|dihapus|Dicabut)",
+ "sample": {
+  "text": "Berdasarkan Pasal 12A Undang-Undang ini dan Pasal 5 Undang-Undang Nomor 7 Tahun 1983, Pasal 9.",
+  "expect": [
+   "12a",
+   "9"
+  ]
+ }
+}

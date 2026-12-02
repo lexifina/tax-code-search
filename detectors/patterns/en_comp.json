@@ -1,0 +1,23 @@
+{
+ "ref": "\\b(?:[Ss]ections?|§§?)\\s*(?P<num>\\d{1,3})-(?P<suf>\\d{1,6})(?![\\d.\\-])",
+ "self": [
+  "of this (Act|Ordinance|Code|Law)",
+  "this (Act|Ordinance|Code|Law)",
+  "of this (section|Part|Schedule)",
+  "under this section",
+  "subsection"
+ ],
+ "other_pre": [
+  "(Act|Ordinance|Code|Regulations?|Law)\\s*,?\\s*(\\d{4}\\s*)?$",
+  "(Directive|Treaty|Convention)\\s+[\\w/ ]{0,20}$"
+ ],
+ "other_post": [
+  "^\\s*(\\(\\w+\\)\\s*)*(\\(\\w+\\)\\s*)?of\\s+the\\s+[A-Z][\\w\\s,\\'-]{2,60}(Act|Ordinance|Code|Regulations?|Law|Treaty|Constitution)",
+  "^\\s*(\\(\\w+\\)\\s*)*(\\(\\w+\\)\\s*)?(of|in|under)\\s+(the\\s+)?[A-Z][\\w\\s\\'-]{2,60}(Act|Ordinance|Code|Law)\\b(?! of this)",
+  "^[\\s,]*(\\(\\w+\\)\\s*)*[,;]?\\s*(Art\\.|Article|Amendment|Chapter|Title|Division|Part|Schedule)\\s+[IVXLC\\d]",
+  "^[^.;]{0,40}(Constitution|U\\.S\\.C|Statutes|Public Law|Treasury Regulation|Revised Code)"
+ ],
+ "stub": "^\\W*(Repealed|Reserved|Omitted|Transferred|Renumbered)\\b",
+ "quote_re": "[“\"](?P<term>[A-Za-z][^”\"]{2,50})[”\"]",
+ "composite_ok": true
+}

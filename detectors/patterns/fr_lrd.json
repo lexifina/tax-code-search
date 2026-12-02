@@ -1,0 +1,37 @@
+{
+ "ref": "(?<![A-Za-z])(?P<pre>[LRD])\\s?\\.\\s?(?P<num>\\d{1,4})(?:-(?P<sub>\\d{1,3}(?:-\\d{1,3})*))?(?:[-\\s](?P<suf>bis|ter|quater|quinquies|sexies|septies|octies))?(?![\\d\\w])",
+ "self": [
+  "du présent code",
+  "du code général des impôts",
+  "du même code",
+  "présent article",
+  "du présent article",
+  "du présent code",
+  "du même code",
+  "du présent chapitre",
+  "du présent titre",
+  "du présent livre"
+ ],
+ "other_pre": [
+  "(L|R|D|A)\\.?\\s*$",
+  "(annexe|Annexe)\\s+(I|II|III|IV)\\s*,?\\s*$"
+ ],
+ "other_post": [
+  "^[^.;]{0,40}(livre des procédures fiscales|code de commerce|code civil|code de la sécurité|code monétaire|code du travail|code de l|code des|code pénal|code de procédure|du traité|du règlement|de la directive|de la loi n|du décret|de l\\'ordonnance|de l\\'annexe|du code (?!général))",
+  "^\\s*(de la loi|du décret|de l\\'ordonnance|de la directive)",
+  "^[^.;]{0,60}\\b(?:du|de la|de l'|des)\\s+(?:code|livre)\\s+(?:de|du|des|d')\\s*(?!présent)"
+ ],
+ "stub": "^\\W*(Abrogé|Abrogée)\\b|\\(abrogé\\)|\\(Abrogé\\)",
+ "def_re": [
+  "« *(?P<term>[^»]{3,50}?) *» *(?:désigne|s.entend|signifie|:)"
+ ],
+ "sample": {
+  "text": "Les dispositions des articles L. 14, R. 74-1 et D. 16-3 du présent code, de l'article L. 355-2 du code de la sécurité sociale et de l'article R. 37 bis.",
+  "expect": [
+   "l14",
+   "r74-1",
+   "d16-3",
+   "r37bis"
+  ]
+ }
+}

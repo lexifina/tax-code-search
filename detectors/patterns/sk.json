@@ -1,0 +1,27 @@
+{
+ "ref": "§\\s*(?P<num>\\d{1,4})(?P<suf>[a-z])?(?![\\w])",
+ "self": [
+  "tohto zákona",
+  "tohto paragrafu",
+  "ods\\.",
+  "tohto zákonníka"
+ ],
+ "other_pre": [
+  "(?i:(zákona|zákonníka|vyhlášky|nariadenia|smernice|poriadku)\\s*(č\\.\\s*)?[\\d/]*\\s*(Z\\.\\s*z\\.?)?\\s*$)",
+  "(?i:\\bZ\\.\\s*z\\.?\\s*,?\\s*$)"
+ ],
+ "other_post": [
+  "(?i:^(?![^.;]{0,50}(tohto zákon|tohto paragraf))[^.;]{0,70}(zákona\\s+č\\.|zákonníka|Z\\.\\s*z\\.|občianskeho zákonníka|obchodného zákonníka|správneho poriadku|nariadenia|smernice|ústavy|trestného))"
+ ],
+ "stub": "^\\W*[Zz]rušen[oy]?(?![\\w])",
+ "def_re": [
+  "„(?P<term>[^“\"]{3,50})“\\s*(?:sa rozumie|je\\b|sú\\b|znamená)"
+ ],
+ "sample": {
+  "text": "Podľa § 12a tohto zákona a § 40 zákona č. 595/2003 Z. z. o dani z príjmov, a § 9.",
+  "expect": [
+   "12a",
+   "9"
+  ]
+ }
+}

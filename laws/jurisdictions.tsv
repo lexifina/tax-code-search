@@ -1,0 +1,203 @@
+cc	name	region	tax_types	acts_cited	law_index_rows	law_index_present	corpus_acts	gitlaw_acts_listed	detectors_run	parsed_corpus	parsed_law_index	parsed_any	candidates	patterns	judged	faults	model_errors
+AD	Andorra	Europe	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	0	5	5	9	73	bands,defs,marginal,xref	1	0	1	0	0	0	0	0
+AE	United Arab Emirates	Middle East & North Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	9	7	4	3	9	bands,defs,marginal,xref	1	0	1	1	1	1	0	0
+AF	Afghanistan	Asia-Pacific	income_personal,corporate,vat_gst,other	4	0	0	0	0	bands,marginal	0	0	0	0	0	0	0	0
+AG	Antigua and Barbuda	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	21	5	5	0	0	bands,defs,marginal,xref	0	1	1	0	0	0	0	0
+AL	Albania	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	1	12	12	5	75	bands,defs,marginal,xref	0	1	1	7	5	3	0	0
+AM	Armenia	Europe	income_personal,corporate,vat_gst,property_transfer,other	1	0	0	12	0	bands,marginal,xref	1	0	1	79	11	9	0	0
+AO	Angola	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	12	16	16	0	0	bands,defs,marginal,xref	0	1	1	6	4	1	0	0
+AR	Argentina	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	13	13	13	562	3532	bands,collide,defs,marginal,xref	1	1	1	71	29	26	3	1
+AT	Austria	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	0	166	166	16	297	bands,collide,defs,marginal,xref	1	1	1	790	33	13	0	0
+AU	Australia	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	46	73	73	71	458	bands,defs,marginal,xref	1	1	1	2148	32	19	0	0
+AZ	Azerbaijan	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	16	0	0	4	303	bands,marginal,xref	1	0	1	0	0	0	0	0
+BA	Bosnia and Herzegovina	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	1	23	23	3	5	bands,defs,marginal,xref	1	1	1	2	2	0	0	0
+BB	Barbados	Americas	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	18	0	0	3	7	bands,defs,marginal,xref	1	0	1	9	4	3	0	0
+BD	Bangladesh	Asia-Pacific	income_personal,corporate,vat_gst,property_transfer,other	18	15	15	13	29	bands,defs,marginal,xref	1	1	1	6	5	2	2	0
+BE	Belgium	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	2	98	98	0	4	bands,defs,marginal,xref	0	1	1	106	36	30	7	0
+BF	Burkina Faso	Sub-Saharan Africa	corporate,vat_gst,social_contributions,property_transfer,other	3	6	6	0	0	bands,defs,marginal,xref	0	1	1	3	2	1	0	0
+BG	Bulgaria	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	0	80	80	20	1191	bands,defs,marginal,xref	1	1	1	49	25	13	0	0
+BH	Bahrain	Middle East & North Africa	income_personal,corporate,vat_gst,social_contributions,other	32	0	0	0	0	bands,defs,marginal,xref	0	1	1	0	0	0	0	0
+BI	Burundi	Sub-Saharan Africa	corporate,vat_gst,social_contributions,other	8	4	4	0	0	bands,marginal	0	0	0	0	0	0	0	0
+BJ	Benin	Sub-Saharan Africa	corporate,vat_gst,social_contributions,property_transfer,other	2	10	10	0	0	bands,defs,marginal,xref	0	1	1	2	2	2	0	0
+BN	Brunei	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,other	3	3	3	0	0	bands,defs,marginal,xref	0	1	1	0	0	0	0	0
+BO	Bolivia	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	8	10	10	12	1	bands,defs,marginal,xref	1	1	1	3	2	0	0	0
+BR	Brazil	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	9	80	80	104	1182	bands,defs,marginal,xref	1	1	1	5	3	3	1	0
+BS	Bahamas	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	10	2	2	0	0	bands,marginal	0	0	0	11	1	1	0	0
+BT	Bhutan	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	19	6	6	2	7	bands,defs,marginal,xref	1	1	1	1	1	0	0	0
+BW	Botswana	Sub-Saharan Africa	corporate,vat_gst,property_transfer,other	15	10	10	0	0	bands,defs,marginal,xref	0	1	1	0	0	0	0	0
+BY	Belarus	Europe	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	7	2	2	0	0	bands,marginal	0	0	0	2	2	1	0	0
+BZ	Belize	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	9	2	2	20	362	bands,defs,marginal,xref	1	0	1	70	31	23	10	0
+CA	Canada	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	38	48	48	14	6	bands,defs,marginal,xref	1	1	1	12	10	7	1	0
+CD	DR Congo	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contributions,other	7	9	9	0	0	bands,defs,marginal,xref	0	1	1	2	2	0	0	0
+CF	Central African Republic	Sub-Saharan Africa	corporate,vat_gst,social_contributions,property_transfer,other	1	1	1	0	0	bands,defs,marginal,xref	0	1	1	1	1	1	0	0
+CG	Republic of the Congo	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contributions,other	12	19	19	0	0	bands,defs,marginal,xref	0	1	1	7	6	5	3	0
+CH	Switzerland	Europe	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	0	42	42	359	2570	bands,defs,marginal,xref	1	1	1	231	83	55	8	3
+CI	Cote d'Ivoire	Sub-Saharan Africa	corporate,vat_gst,social_contributions,property_transfer,other	3	19	18	0	0	bands,defs,marginal,xref	0	1	1	2	2	1	0	0
+CL	Chile	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	6	15	15	16	29	bands,collide,defs,marginal,xref	1	1	1	78	22	16	5	0
+CM	Cameroon	Sub-Saharan Africa	corporate,vat_gst,social_contributions,property_transfer,other	6	21	21	0	0	bands,defs,marginal,xref	0	1	1	0	0	0	0	0
+CN	China	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	8	23	23	0	0	bands,marginal,xref	0	1	1	0	0	0	0	0
+CNHK	Hong Kong SAR	Asia-Pacific		0	0	0	0	0	marginal	0	0	0	0	0	0	0	0
+CNMO	Macao SAR	Asia-Pacific		0	0	0	0	4	marginal	0	0	0	0	0	0	0	0
+CO	Colombia	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	32	19	19	1	269	bands,defs,marginal,xref	1	1	1	38	14	9	0	1
+CR	Costa Rica	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	30	0	0	0	0	bands,defs,marginal,xref	0	1	1	38	14	10	3	0
+CU	Cuba	Americas	income_personal,corporate,vat_gst,social_contributions,other	8	5	5	0	0	bands,defs,marginal,xref	0	1	1	1	1	1	0	0
+CV	Cabo Verde	Sub-Saharan Africa	corporate,vat_gst,social_contributions,property_transfer,other	4	8	8	0	0	bands,marginal	0	0	0	1	1	1	0	1
+CY	Cyprus	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	45	1	1	0	2	bands,marginal	0	0	0	20	12	7	0	0
+CZ	Czechia	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	15	49	49	15	0	bands,defs,marginal,xref	1	1	1	125	34	13	0	0
+DE	Germany	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	0	99	99	64	2927	bands,collide,marginal,xref	1	1	1	32	20	10	0	0
+DJ	Djibouti	Middle East & North Africa	corporate,vat_gst,social_contributions,property_transfer	7	15	15	0	0	bands,defs,marginal,xref	0	1	1	0	0	0	0	0
+DK	Denmark	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	0	96	95	20	51	bands,collide,defs,marginal,xref	1	1	1	35	18	13	0	0
+DM	Dominica	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	13	4	4	0	0	bands,marginal	0	0	0	0	0	0	0	0
+DO	Dominican Republic	Americas	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	12	3	3	0	0	bands,defs,marginal,xref	0	1	1	3	3	1	0	0
+DZ	Algeria	Middle East & North Africa	corporate,vat_gst,social_contributions,property_transfer,other	4	16	16	3	5	bands,defs,marginal,xref	1	1	1	33	6	2	0	0
+EC	Ecuador	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	1	5	5	0	0	bands,defs,marginal,xref	0	1	1	2	2	2	0	0
+EE	Estonia	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	2	18	18	0	0	bands,marginal,xref	0	1	1	25	11	8	0	0
+EG	Egypt	Middle East & North Africa	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	38	19	19	0	0	bands,defs,marginal,xref	0	1	1	14	4	3	0	0
+ER	Eritrea	Sub-Saharan Africa	corporate,vat_gst,social_contributions	1	0	0	0	0	bands,marginal	0	0	0	0	0	0	0	0
+ES	Spain	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	26	62	62	110	1178	bands,collide,defs,marginal,xref	1	1	1	148	71	53	8	0
+ET	Ethiopia	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	17	15	3	12	6	bands,defs,marginal,xref	1	0	1	4	3	1	1	0
+FI	Finland	Europe	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	2	54	54	20	340	bands,collide,defs,marginal,xref	1	1	1	108	9	7	1	0
+FJ	Fiji	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	32	11	11	20	107	bands,defs,marginal,xref	0	0	0	10	3	2	0	0
+FM	Micronesia	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,other	4	2	2	0	29	bands,marginal	0	0	0	1	1	0	0	0
+FR	France	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	7	132	132	8	12	bands,collide,defs,marginal,xref	0	1	1	137	34	12	0	0
+GA	Gabon	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	4	7	7	2	1	bands,defs,marginal,xref	1	1	1	6	4	2	2	0
+GD	Grenada	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	25	3	3	0	0	bands,defs,marginal,xref	0	1	1	13	4	3	2	0
+GE	Georgia	Europe	corporate,vat_gst,social_contributions,property_transfer,other	9	0	0	4	0	bands,marginal,xref	1	0	1	6	1	1	0	0
+GG	Guernsey	Europe		2	0	0	1	1	bands,defs,marginal,xref	1	0	1	0	0	0	0	0
+GH	Ghana	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	39	39	37	6	30	bands,defs,marginal,xref	1	1	1	24	7	3	2	0
+GM	Gambia	Sub-Saharan Africa	corporate,vat_gst,social_contributions,property_transfer,other	11	0	0	0	0	bands,defs,marginal,xref	0	1	1	19	4	3	0	0
+GN	Guinea	Sub-Saharan Africa	corporate,vat_gst,social_contributions,property_transfer,other	3	2	2	0	0	bands,marginal	0	0	0	1	1	0	0	0
+GQ	Equatorial Guinea	Sub-Saharan Africa	corporate,vat_gst,social_contributions,property_transfer,other	3	1	1	0	0	bands,marginal	0	0	0	0	0	0	0	0
+GR	Greece	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	1	52	52	12	59	bands,defs,marginal,xref	1	1	1	79	19	13	0	0
+GT	Guatemala	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	0	0	0	0	0	bands,defs,marginal,xref	0	1	1	0	0	0	0	0
+GW	Guinea-Bissau	Sub-Saharan Africa	corporate,vat_gst,social_contributions,other	6	0	0	0	0	bands,marginal	0	0	0	1	1	0	0	0
+GY	Guyana	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	21	0	0	0	0	bands,defs,marginal,xref	0	1	1	3	2	1	0	0
+HN	Honduras	Americas	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	2	5	5	20	1	bands,defs,marginal,xref	1	1	1	21	6	4	0	0
+HR	Croatia	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	0	66	66	20	2022	bands,collide,defs,marginal,xref	1	1	1	57	21	12	1	0
+HT	Haiti	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	0	1	1	8	1	bands,defs,marginal,xref	1	1	1	2	1	1	0	0
+HU	Hungary	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	1	56	56	0	0	bands,marginal,xref	0	1	1	9	6	5	0	0
+ID	Indonesia	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	2	8	7	29	312	bands,defs,marginal,xref	1	1	1	4	4	3	0	0
+IE	Ireland	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	54	78	78	20	26	bands,defs,marginal,xref	1	1	1	158	53	27	3	1
+IL	Israel	Middle East & North Africa	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	24	39	39	0	0	bands,defs,marginal,xref	0	1	1	5	5	1	0	0
+IM	Isle of Man	Europe		3	0	0	0	0	bands,marginal	0	0	0	0	0	0	0	0
+IN	India	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	45	32	19	1	2	bands,defs,marginal,xref	1	1	1	6	4	3	1	0
+IQ	Iraq	Middle East & North Africa	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	28	0	0	0	0	bands,defs,marginal,xref	0	1	1	0	0	0	0	0
+IR	Iran	Middle East & North Africa	income_personal,corporate,vat_gst,social_contributions,other	9	3	3	0	0	bands,marginal	0	0	0	0	0	0	0	0
+IS	Iceland	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	1	42	42	0	0	bands,defs,marginal,xref	0	1	1	13	11	2	0	0
+IT	Italy	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	2	75	75	118	366	bands,collide,defs,marginal,xref	1	1	1	325	87	60	8	0
+JE	Jersey	Europe		1	0	0	0	0	bands,marginal	0	0	0	0	0	0	0	0
+JM	Jamaica	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	13	4	4	0	0	bands,defs,marginal,xref	0	1	1	0	0	0	0	0
+JO	Jordan	Middle East & North Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	26	3	3	0	0	bands,marginal,xref	0	1	1	0	0	0	0	0
+JP	Japan	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	20	114	114	20	0	bands,defs,marginal,xref	1	1	1	55	29	20	0	0
+KE	Kenya	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	29	9	4	3	1	bands,defs,marginal,xref	1	1	1	57	11	11	9	0
+KG	Kyrgyzstan	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,other	10	2	2	20	202	bands,marginal	0	0	0	1	1	1	0	0
+KH	Cambodia	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	8	3	3	0	0	bands,marginal	0	0	0	2	2	0	0	0
+KI	Kiribati	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,other	12	0	0	0	0	bands,defs,marginal,xref	0	1	1	0	0	0	0	0
+KM	Comoros	Sub-Saharan Africa	corporate,vat_gst,social_contributions,property_transfer,other	3	0	0	0	0	bands,defs,marginal,xref	0	1	1	3	1	1	0	0
+KN	Saint Kitts and Nevis	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	13	5	5	0	0	bands,defs,marginal,xref	0	1	1	2	2	1	0	0
+KP	North Korea	Asia-Pacific	income_personal,corporate,vat_gst,other	1	0	0	0	0	bands,marginal	0	0	0	0	0	0	0	0
+KR	South Korea	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	11	9	9	0	13	bands,defs,marginal,xref	0	1	1	64	28	20	8	0
+KW	Kuwait	Middle East & North Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	25	4	4	0	0	bands,marginal,xref	0	1	1	6	3	2	0	0
+KZ	Kazakhstan	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	12	3	3	0	0	bands,marginal,xref	0	1	1	15	5	2	1	0
+LA	Laos	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,other	5	0	0	1	1	bands,defs,marginal,xref	1	0	1	15	2	1	1	0
+LB	Lebanon	Middle East & North Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	66	0	0	0	0	bands,marginal,xref	0	1	1	2	2	2	0	0
+LC	Saint Lucia	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	13	5	5	0	0	bands,defs,marginal,xref	0	1	1	0	0	0	0	0
+LI	Liechtenstein	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	0	8	8	0	0	bands,marginal,xref	0	1	1	1	1	1	0	0
+LK	Sri Lanka	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	24	27	27	20	135	bands,defs,marginal,xref	1	0	1	119	19	5	1	0
+LR	Liberia	Sub-Saharan Africa	corporate,vat_gst,social_contributions,property_transfer,other	13	2	2	0	0	bands,marginal	0	0	0	0	0	0	0	0
+LS	Lesotho	Sub-Saharan Africa	income_personal,corporate,vat_gst,other	14	6	6	0	1	bands,defs,marginal,xref	0	1	1	1	1	1	0	0
+LT	Lithuania	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	0	13	13	0	0	bands,marginal	0	0	0	8	7	3	0	0
+LU	Luxembourg	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	3	33	33	0	0	bands,defs,marginal,xref	0	1	1	35	15	14	1	1
+LV	Latvia	Europe	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	3	36	36	0	0	bands,marginal,xref	0	1	1	37	7	6	0	0
+LY	Libya	Middle East & North Africa	income_personal,corporate,social_contributions,property_transfer,other	24	4	4	0	0	bands,marginal	0	0	0	0	0	0	0	0
+MA	Morocco	Middle East & North Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	1	2	1	14	31	bands,defs,marginal,xref	1	0	1	25	8	4	1	0
+MC	Monaco	Europe	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	5	2	2	0	0	bands,defs,marginal,xref	0	1	1	5	4	3	2	0
+MD	Moldova	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	4	4	4	8	9	bands,marginal	0	0	0	2	2	2	0	0
+ME	Montenegro	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	3	17	17	20	1305	bands,defs,marginal,xref	1	1	1	9	4	4	1	0
+MG	Madagascar	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	6	9	9	20	1	bands,defs,marginal,xref	1	1	1	5	4	1	0	0
+MH	Marshall Islands	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,other	16	0	0	0	0	bands,marginal	0	0	0	1	1	0	0	0
+MK	North Macedonia	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	5	19	19	20	1170	bands,defs,marginal,xref	1	1	1	0	0	0	0	0
+ML	Mali	Sub-Saharan Africa	corporate,vat_gst,social_contributions,property_transfer,other	9	10	10	0	0	bands,defs,marginal,xref	0	1	1	3	3	2	0	1
+MM	Myanmar	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	30	3	3	0	0	bands,marginal	0	0	0	1	1	0	0	0
+MN	Mongolia	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	17	3	3	32	41	bands,defs,marginal,xref	1	0	1	2	2	1	0	0
+MR	Mauritania	Sub-Saharan Africa	corporate,vat_gst,social_contributions,property_transfer,other	4	9	9	0	0	bands,defs,marginal,xref	0	1	1	2	2	0	0	0
+MT	Malta	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	9	37	37	21	379	bands,collide,defs,marginal,xref	1	0	1	18	15	10	2	0
+MU	Mauritius	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	43	9	9	0	0	bands,defs,marginal,xref	0	1	1	22	11	9	1	0
+MV	Maldives	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,other	26	0	0	0	0	bands,defs,marginal,xref	0	1	1	8	2	1	0	0
+MW	Malawi	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	20	2	2	3	3	bands,defs,marginal,xref	1	0	1	0	0	0	0	0
+MX	Mexico	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	0	4	4	117	510	bands,defs,marginal,xref	1	1	1	105	49	16	2	0
+MY	Malaysia	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	46	20	20	4	3	bands,defs,marginal,xref	1	1	1	49	21	14	2	0
+MZ	Mozambique	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	14	3	3	0	0	bands,defs,marginal,xref	0	1	1	0	0	0	0	0
+NA	Namibia	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	53	12	12	11	3	bands,defs,marginal,xref	1	1	1	20	11	7	3	0
+NE	Niger	Sub-Saharan Africa	corporate,vat_gst,social_contributions,property_transfer,other	1	2	2	0	0	bands,marginal	0	0	0	6	3	3	0	1
+NG	Nigeria	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	42	6	6	2	4	bands,defs,marginal,xref	1	1	1	11	3	2	1	0
+NI	Nicaragua	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	7	5	5	0	0	bands,defs,marginal,xref	0	1	1	1	1	1	0	0
+NL	Netherlands	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	0	77	77	20	3851	bands,defs,marginal,xref	1	1	1	112	36	24	0	0
+NO	Norway	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	0	33	33	15	155	bands,defs,marginal,xref	1	1	1	24	9	8	0	0
+NP	Nepal	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,other	23	5	5	9	14	bands,defs,marginal,xref	1	0	1	6	4	2	0	0
+NR	Nauru	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,other	18	0	0	8	51	bands,defs,marginal,xref	1	0	1	0	0	0	0	0
+NZ	New Zealand	Asia-Pacific	income_personal,corporate,vat_gst,other	25	11	11	0	2	bands,collide,defs,marginal,xref	0	1	1	389	18	8	0	0
+OM	Oman	Middle East & North Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	21	16	16	0	12	bands,marginal,xref	0	1	1	2	1	1	0	0
+PA	Panama	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	17	15	15	40	473	bands,defs,marginal,xref	1	1	1	49	11	6	1	0
+PE	Peru	Americas	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	15	12	12	85	193	bands,defs,marginal,xref	1	1	1	5	5	2	0	0
+PG	Papua New Guinea	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,other	19	4	4	0	0	bands,defs,marginal,xref	0	1	1	7	2	2	0	0
+PH	Philippines	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	9	2	2	20	2080	bands,defs,marginal,xref	1	0	1	60	8	6	0	0
+PK	Pakistan	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	36	13	13	28	69	bands,defs,marginal,xref	1	1	1	776	41	30	7	0
+PL	Poland	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	5	53	53	20	657	bands,collide,marginal,xref	1	1	1	250	55	29	0	0
+PS	Palestine	Middle East & North Africa	income_personal,corporate,vat_gst,property_transfer,other	26	7	7	0	0	bands,marginal,xref	0	1	1	0	0	0	0	0
+PT	Portugal	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	22	107	107	8	11230	bands,collide,defs,marginal,xref	1	1	1	57	25	12	0	0
+PW	Palau	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,other	4	0	0	0	0	bands,marginal	0	0	0	3	2	2	0	0
+PY	Paraguay	Americas	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	8	2	2	1	3	bands,defs,marginal,xref	1	1	1	5	5	1	0	0
+QA	Qatar	Middle East & North Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	16	6	6	20	227	bands,marginal,xref	1	1	1	13	4	4	0	0
+RO	Romania	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	7	42	42	20	1444	bands,defs,marginal,xref	1	1	1	37	20	10	0	0
+RS	Serbia	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	1	9	9	0	0	bands,defs,marginal,xref	0	1	1	14	9	8	1	0
+RU	Russia	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	8	14	14	10	12	bands,defs,marginal,xref	1	1	1	1	1	1	0	0
+RW	Rwanda	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contributions,other	18	6	6	0	0	bands,marginal	0	0	0	0	0	0	0	0
+SA	Saudi Arabia	Middle East & North Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	21	7	6	0	0	bands,marginal	0	0	0	1	1	0	0	0
+SB	Solomon Islands	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	20	1	1	0	0	bands,defs,marginal,xref	0	1	1	0	0	0	0	0
+SC	Seychelles	Sub-Saharan Africa	corporate,vat_gst,social_contributions,other	20	9	9	20	101	bands,defs,marginal,xref	1	0	1	2	1	1	1	0
+SD	Sudan	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contributions,other	31	21	21	0	0	bands,defs,marginal,xref	0	1	1	0	0	0	0	0
+SE	Sweden	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	0	93	93	20	620	bands,collide,defs,marginal,xref	1	1	1	10	9	5	0	0
+SG	Singapore	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	21	13	13	0	0	bands,defs,marginal,xref	0	1	1	14	5	5	0	0
+SI	Slovenia	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	0	42	42	0	0	bands,marginal,xref	0	1	1	146	45	32	0	0
+SK	Slovakia	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	1	42	42	0	0	bands,defs,marginal,xref	0	1	1	15	12	7	0	0
+SL	Sierra Leone	Sub-Saharan Africa	corporate,vat_gst,social_contributions,property_transfer,other	31	11	11	0	0	bands,defs,marginal,xref	0	1	1	8	3	3	3	0
+SM	San Marino	Europe	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	15	2	2	6	24	bands,marginal,xref	1	0	1	12	5	1	0	0
+SN	Senegal	Sub-Saharan Africa	corporate,vat_gst,social_contributions,property_transfer,other	8	14	12	0	0	bands,defs,marginal,xref	0	1	1	6	6	4	1	0
+SO	Somalia	Sub-Saharan Africa	corporate,vat_gst,social_contributions	7	0	0	0	0	bands,marginal	0	0	0	4	4	5	4	0
+SR	Suriname	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	2	7	7	0	0	bands,marginal,xref	0	1	1	3	3	2	0	0
+SS	South Sudan	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contributions,other	16	0	0	0	0	bands,marginal	0	0	0	0	0	0	0	0
+ST	Sao Tome and Principe	Sub-Saharan Africa	corporate,vat_gst,social_contributions	6	0	0	0	0	bands,marginal	0	0	0	0	0	0	0	0
+SV	El Salvador	Americas	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	0	4	4	20	151	bands,defs,marginal,xref	1	1	1	15	9	5	2	2
+SY	Syria	Middle East & North Africa	income_personal,corporate,vat_gst,social_contributions,other	19	0	0	0	0	bands,defs,marginal,xref	0	1	1	0	0	0	0	0
+SZ	Eswatini	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	17	4	4	0	0	bands,defs,marginal,xref	0	1	1	9	2	2	1	0
+TD	Chad	Sub-Saharan Africa	corporate,vat_gst,social_contributions,property_transfer,other	2	3	3	0	0	bands,defs,marginal,xref	0	1	1	8	2	1	1	0
+TG	Togo	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	2	5	5	0	0	bands,defs,marginal,xref	0	1	1	4	3	0	0	0
+TH	Thailand	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	35	9	9	1	0	bands,marginal,xref	0	0	0	3	3	3	0	0
+TJ	Tajikistan	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	9	8	8	0	0	bands,marginal	0	0	0	0	0	0	0	0
+TL	Timor-Leste	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,other	7	1	1	0	0	bands,defs,marginal,xref	0	1	1	0	0	0	0	0
+TM	Turkmenistan	Asia-Pacific	income_personal,corporate,vat_gst,other	1	0	0	0	0	bands,marginal,xref	0	1	1	0	0	0	0	0
+TN	Tunisia	Middle East & North Africa	corporate,vat_gst,social_contributions,property_transfer,other	13	3	2	4	7	bands,defs,marginal,xref	1	1	1	25	6	3	3	0
+TO	Tonga	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,other	21	4	4	0	0	bands,marginal	0	0	0	1	1	1	0	0
+TR	Turkiye	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	21	8	8	20	805	bands,defs,marginal,xref	1	1	1	16	10	7	0	0
+TT	Trinidad and Tobago	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	29	10	9	20	29	bands,defs,marginal,xref	1	1	1	120	26	18	6	0
+TV	Tuvalu	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,other	7	0	0	0	0	bands,defs,marginal,xref	0	1	1	0	0	0	0	0
+TW	Taiwan	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	6	18	18	0	0	bands,defs,marginal,xref	0	1	1	10	5	4	0	1
+TZ	Tanzania	Sub-Saharan Africa	corporate,vat_gst,social_contributions,property_transfer,other	25	3	1	20	8	bands,defs,marginal,xref	1	0	1	84	14	6	0	0
+UA	Ukraine	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	8	15	15	0	0	bands,marginal,xref	0	1	1	1	1	1	0	0
+UG	Uganda	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	15	8	6	7	2	bands,defs,marginal,xref	1	0	1	19	6	0	0	0
+UK	United Kingdom	Europe	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	47	105	105	3	464	bands,collide,defs,marginal,xref	0	1	1	6	6	1	0	0
+US	United States	Americas	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	10	237	237	274	2200	bands,defs,marginal,xref	1	1	1	337	96	59	14	0
+UY	Uruguay	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	7	23	23	20	220	bands,defs,marginal,xref	1	1	1	53	16	6	2	1
+UZ	Uzbekistan	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	2	0	0	0	0	bands,marginal,xref	0	1	1	0	0	0	0	0
+VA	Vatican City	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	0	0	0	0	0	bands,marginal	0	0	0	0	0	0	0	0
+VC	Saint Vincent and the Grenadines	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	10	1	1	0	0	bands,marginal	0	0	0	0	0	0	0	0
+VE	Venezuela	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	0	0	0	20	12	bands,defs,marginal,xref	1	0	1	3	2	0	0	0
+VN	Vietnam	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	57	19	19	6	27	bands,defs,marginal,xref	1	1	1	6	1	1	0	0
+VU	Vanuatu	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,other	6	2	2	0	0	bands,marginal	0	0	0	0	0	0	0	0
+WS	Samoa	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	26	5	5	0	0	bands,defs,marginal,xref	0	1	1	0	0	0	0	0
+XK	Kosovo	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	7	5	5	20	59	bands,defs,marginal,xref	1	0	1	0	0	0	0	0
+YE	Yemen	Middle East & North Africa	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	17	0	0	0	0	bands,marginal,xref	0	1	1	0	0	0	0	0
+ZA	South Africa	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	37	11	11	6	25	bands,defs,marginal,xref	1	1	1	3	1	0	0	0
+ZM	Zambia	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contributions,inheritance_gift,property_transfer,other	100	19	13	0	0	bands,defs,marginal,xref	0	1	1	1	1	0	0	0
+ZW	Zimbabwe	Sub-Saharan Africa	corporate,vat_gst,social_contributions,property_transfer,other	20	4	3	20	2	bands,defs,marginal,xref	1	0	1	4	2	1	0	0

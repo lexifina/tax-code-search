@@ -1,0 +1,23 @@
+{
+ "ref": "\\b(?:artikel|artikelen|art\\.)\\s+(?P<num>\\d{1,4})(?P<suf>[a-z])?(?![\\w]|:\\d)",
+ "self": [
+  "van deze wet",
+  "van dit (besluit|artikel|hoofdstuk|wetboek)",
+  "dit artikel",
+  "deze wet"
+ ],
+ "other_pre": [
+  "(?i:(wet|wetboek|besluit|verordening|richtlijn|regeling)\\s*,?\\s*(\\d{4}\\s*)?$)"
+ ],
+ "other_post": [
+  "(?i:^(?![^.;]{0,40}(deze wet|dit besluit|dit artikel))(?:\\s*,?\\s*(?:eerste|tweede|derde|vierde|vijfde|zesde)?\\s*lid)?(?:\\s*,?\\s*(?:onderdeel|onder|aanhef en onderdeel)\\s+[\\w ,]{1,30}?)?\\s*,?\\s*(?:van|in)\\s+(?:de|het|dat|die)\\s+[^.;]{0,50}(wet|wetboek|besluit|verdrag|richtlijn|verordening|regeling|grondwet))"
+ ],
+ "stub": "^\\W*(\\[?vervallen|\\[?Vervallen|\\[?Gereserveerd)",
+ "sample": {
+  "text": "Het bepaalde in artikel 12a van deze wet en artikel 40 van de Algemene wet inzake rijksbelastingen, artikel 9.",
+  "expect": [
+   "12a",
+   "9"
+  ]
+ }
+}

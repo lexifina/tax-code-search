@@ -1,0 +1,27 @@
+{
+ "ref": "(?<![\\w.])(?P<num>\\d{1,2})\\s*kap\\.\\s*(?P<suf>\\d{1,3})(?=\\s*[a-z]?\\s*§)",
+ "self": [
+  "denna lag",
+  "i detta kapitel",
+  "i denna balk"
+ ],
+ "other_pre": [
+  "\\b\\w{3,}(lagen|balken|lag|förordningen|förordning)\\s*(\\(\\d{4}:\\d+\\))?\\s*$",
+  "(lagen|lag|förordningen|förordning)\\s*\\(\\d{4}:\\d+\\)\\s*$"
+ ],
+ "other_post": [
+  "^\\s*(?:[a-z]\\s*)?§[^.;]{0,70}\\b(\\w+lagen|\\w+balken|\\w+formen|\\w+förordningen|\\w+ordningen|\\w+boken|lagen\\s+\\(|lagen om|lagen\\s+\\d|den lagen|EU)\\b"
+ ],
+ "stub": "^\\W*(Upphävd|Har upphävts)|\\(Upphävd\\)",
+ "def_re": [
+  "\\bMed\\s+(?P<term>[\\wåäö -]{3,40}?)\\s+avses\\b"
+ ],
+ "sample": {
+  "text": "Enligt 6 kap. 6 § denna lag och 12 kap. 3 § inkomstskattelagen.",
+  "expect": [
+   "6-6"
+  ]
+ },
+ "composite_ok": true,
+ "skip_prov": "\\blagen\\s*\\(\\d{4}:\\d+\\)|\\w+balken|regeringsformen|\\blagen om\\b|\\bförordningen\\s*\\(\\d{4}:\\d+\\)"
+}

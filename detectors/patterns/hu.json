@@ -1,0 +1,23 @@
+{
+ "ref": "(?<![\\d/:.])(?P<num>\\d{1,4})(?:/(?P<suf>[A-Z]))?\\.\\s*§",
+ "self": [
+  "e törvény",
+  "jelen törvény",
+  "e §",
+  "ezen törvény",
+  "e rendelet"
+ ],
+ "other_pre": [
+  "(?i:(törvény|rendelet|tv\\.?|Ptk\\.?|Art\\.?|Szja tv\\.?|Áfa tv\\.?|Tao\\.?)\\s*(\\d{4}\\.?\\s*évi\\s*[IVXLC]+\\.?\\s*(törvény)?)?\\s*$)",
+  "(?i:\\bévi\\s+[IVXLC]+\\.\\s*törvény\\s*$)"
+ ],
+ "other_post": [],
+ "stub": "^\\W*(\\[?Hatályát vesztette|\\[?Hatályon kívül|\\[?Elhagyva)",
+ "sample": {
+  "text": "E törvény 12/A. §-a szerint, a számviteli törvény 5. §-a és a 9. §.",
+  "expect": [
+   "12a",
+   "9"
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "ref": "\\bnen(?:i|it|in|et)\\s+(?P<num>\\d{1,4})(?P<suf>[a-z])?(?![\\w])",
+ "self": [
+  "këtij ligji",
+  "këtij kodi",
+  "këtij neni",
+  "kësaj ligje"
+ ],
+ "other_pre": [
+  "(?i:(ligjit|kodit|vendimit|rregullores|kushtetutës|direktivës)\\s*(nr\\.?\\s*[\\d/]+)?\\s*$)"
+ ],
+ "other_post": [
+  "(?i:^(?![^.;]{0,40}(këtij|kësaj))[^.;]{0,60}(ligjit|kodit|vendimit|rregullores|kushtetutës|direktivës)\\s+(nr\\.|për|të\\s+republikës|e\\s))"
+ ],
+ "stub": "^\\W*(Shfuqizuar|shfuqizuar|\\(shfuqizuar)",
+ "sample": {
+  "text": "Sipas nenit 12a të këtij ligji dhe nenit 40 të Ligjit nr. 8438, neni 9.",
+  "expect": [
+   "12a",
+   "9"
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "ref": "artigos?\\s+(?P<num>\\d{1,4})\\s*\\.?\\s*[ºo°]?(?:\\s*-\\s*(?P<suf>[A-Z]))?",
+ "self": [
+  "do presente (código|lei|decreto|diploma)",
+  "deste (código|diploma)",
+  "da presente lei",
+  "desta lei"
+ ],
+ "other_pre": [
+  "(Lei|Decreto|Código|Regulamento|Diretiva|Directiva)\\s+[\\w./ -]{0,30}$"
+ ],
+ "other_post": [
+  "^[^.;]{0,30}(do|da|dos)\\s+(CIRS|CIRC|CIVA|IRC|IRS|IVA|CPPT|LGT|RGIT|EBF|CIMT|CIMI|CIEC|Código\\s+(?!do presente)|Regulamento|Decreto|Lei\\s+n|Tratado|Constituição|Estatuto|Diretiva|Directiva)"
+ ],
+ "stub": "^\\W*(Revogado|Revogada)\\b|\\(revogado\\)|\\(Revogado\\)",
+ "def_re": [
+  "entende-se por (?P<term>[\\wáàâãéêíóôõúç -]{3,40})"
+ ],
+ "sample": {
+  "text": "Nos termos do artigo 12.º-A do presente código e do artigo 40.º do CIRS.",
+  "expect": [
+   "12a"
+  ]
+ }
+}

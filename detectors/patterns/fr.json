@@ -1,0 +1,30 @@
+{
+ "ref": "articles?\\s+(?P<num>\\d{1,4})(?:\\s+(?P<suf>bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies|[A-Z]{1,2})\\b)?",
+ "self": [
+  "du présent code",
+  "du code général des impôts",
+  "du même code",
+  "présent article",
+  "du présent article"
+ ],
+ "other_pre": [
+  "(annexe|Annexe)\\s+(I|II|III|IV)\\s*,?\\s*$",
+  "(L|R|D|A)\\.?\\s*$"
+ ],
+ "other_post": [
+  "^[^.;]{0,40}(livre des procédures fiscales|code de commerce|code civil|code de la sécurité|code monétaire|code du travail|code de l|code des|code pénal|code de procédure|du traité|du règlement|de la directive|de la loi n|du décret|de l\\'ordonnance|de l\\'annexe|du code (?!général))",
+  "^\\s*(de la loi|du décret|de l\\'ordonnance|de la directive)"
+ ],
+ "stub": "^\\W*(Abrogé|Abrogée)\\b|\\(abrogé\\)|\\(Abrogé\\)",
+ "def_re": [
+  "« *(?P<term>[^»]{3,50}?) *» *(?:désigne|s.entend|signifie|:)"
+ ],
+ "sample": {
+  "text": "Les dispositions des articles 156 et article 200 A du code général des impôts et de l'article 157 bis.",
+  "expect": [
+   "156",
+   "200a",
+   "157bis"
+  ]
+ }
+}

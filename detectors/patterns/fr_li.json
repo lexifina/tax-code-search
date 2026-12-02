@@ -1,0 +1,25 @@
+{
+ "ref": "articles?\\s+(?P<num>\\d{1,4})(?:\\s*(?P<suf>bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies|(?<=\\s)[A-Z]{1,2})\\b)?",
+ "self": [
+  "du présent code",
+  "du code général des impôts",
+  "du même code",
+  "présent article",
+  "du présent article"
+ ],
+ "other_pre": [
+  "(annexe|Annexe)\\s+(I|II|III|IV)\\s*,?\\s*$",
+  "(L|R|D|A)\\.?\\s*$",
+  "(?:arr[êe]t[ée]|loi|d[ée]cret|ordonnance)\\s+(?:royal\\s+|du\\s+)?[\\w\\s.-]{0,40}$"
+ ],
+ "other_post": [
+  "^[^.;]{0,40}(livre des procédures fiscales|code de commerce|code civil|code de la sécurité|code monétaire|code du travail|code de l|code des|code pénal|code de procédure|du traité|du règlement|de la directive|de la loi n|du décret|de l\\'ordonnance|de l\\'annexe|du code (?!général))",
+  "^\\s*(de la loi|du décret|de l\\'ordonnance|de la directive)",
+  "^(?:(?!\\barticles?\\b)[^.;]){0,70}?(?:de l[’']arr[êe]t[ée]|de la loi (?:du|de|sp[ée]ciale|ordinaire)|de l[’']ordonnance|du d[ée]cret|du r[èe]glement|du trait[ée]|de la directive|du code (?!pr[ée]sent))",
+  "^(?:(?!\\barticles?\\b)[^.;]){0,60}?(?:de la convention|de la loi pr[ée]cit[ée]e|de l[’']arr[êe]t[ée] pr[ée]cit[ée]|de la m[êe]me loi du)"
+ ],
+ "stub": "^\\W*(Abrogé|Abrogée)\\b|\\(abrogé\\)|\\(Abrogé\\)",
+ "def_re": [
+  "« *(?P<term>[^»]{3,50}?) *» *(?:désigne|s.entend|signifie|:)"
+ ]
+}

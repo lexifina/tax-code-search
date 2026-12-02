@@ -1,0 +1,32 @@
+{
+ "ref": "(?<![\\wčćžšđ])(?:članc?a?k?a?|članak|člank\\w*|čl\\.|član\\w*)\\s+(?P<num>\\d{1,4})\\.?(?P<suf>[a-z])?\\b",
+ "self": [
+  "ovoga Zakona",
+  "ovog Zakona",
+  "ovog zakona",
+  "ovoga zakona",
+  "ovog člana",
+  "ovoga članka",
+  "ovog članka",
+  "ovog zakonika"
+ ],
+ "other_pre": [
+  "(Zakona|zakona|Zakonika|zakonika|Direktive|direktive|Uredbe|uredbe)\\s+(o|br|broj)\\b.{0,40}$",
+  "\\b(Zakona|zakona)\\s*$"
+ ],
+ "other_post": [
+  "^[^.;]{0,50}(Zakona o|zakona o|Direktiv|Uredb|Ugovora|Zakonika o|zakonika o|Zakona br|zakona br|\\(.?Narodne novine)",
+  "^[^.;]{0,25}(Sl\\.|\"Službeni)"
+ ],
+ "stub": "^\\W*(brisan|Brisan|Prestao|prestao)\\b|\\(brisan\\)",
+ "def_re": [
+  "„(?P<term>[^“\"]{3,50})“ *(?:je|su|znači|znače|označava|označavaju)"
+ ],
+ "sample": {
+  "text": "Iznos iz članka 12. ovoga Zakona i članka 40a. ovog Zakona.",
+  "expect": [
+   "12",
+   "40a"
+  ]
+ }
+}

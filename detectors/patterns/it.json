@@ -1,0 +1,23 @@
+{
+ "ref": "\\b(?:[Aa]rtt?\\.|[Aa]rticol[oi])\\s*(?P<num>\\d{1,4})(?:[\\s-]*(?P<suf>bis|ter|quater|quinquies|sexies|septies|octies|novies|decies|[a-z])(?![a-z]))?",
+ "self": [
+  "del presente (decreto|codice|testo unico|titolo|capo|articolo)",
+  "presente articolo",
+  "della presente legge"
+ ],
+ "other_pre": [
+  "(decreto|legge|D\\.Lgs\\.|d\\.lgs\\.|D\\.P\\.R\\.|d\\.P\\.R\\.)\\s+[\\w./ ]{0,30}$"
+ ],
+ "other_post": [
+  "^[^.;]{0,60}\\b(del|della|dello|dei|delle|alla)\\s+(citata\\s+|predetta\\s+)?(decreto|legge|codice|d\\.lgs|d\\.p\\.r|regio|testo unico|TUIR|c\\.c|costituzione|direttiva|regolamento|Trattato)",
+  "^[^.;]{0,30}(c\\.c\\.|c\\.p\\.|c\\.p\\.c\\.|TUIR|d\\.lgs|D\\.Lgs|D\\.P\\.R|L\\. n)"
+ ],
+ "stub": "^\\W*(\\(?[Aa]brogat[oa]|\\[?[Aa]brogat[oa])",
+ "sample": {
+  "text": "Ai sensi dell'art. 12-bis del presente decreto e dell'art. 5 del codice civile, nonche art. 9.",
+  "expect": [
+   "12bis",
+   "9"
+  ]
+ }
+}

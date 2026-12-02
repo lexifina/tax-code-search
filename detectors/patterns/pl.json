@@ -1,0 +1,21 @@
+{
+ "ref": "\\b[Aa]rt\\.\\s*(?P<num>\\d{1,4})(?P<suf>[a-z])?(?![a-z0-9])",
+ "self": [
+  "niniejszej ustawy",
+  "tej ustawy",
+  "niniejszego kodeksu",
+  "niniejszego rozporz"
+ ],
+ "other_pre": [],
+ "other_post": [
+  "^(?![^;]{0,60}(niniejszej|tej) ustawy)(?:[^.;]|(?<=ust)\\.|(?<=pkt)\\.|(?<=lit)\\.|(?<=poz)\\.|(?<=nr)\\.){0,60}(ustawy|ustawie|kodeksu|rozporządzenia|dyrektywy|Konstytucji|Ordynacji|ustawą|traktatu)"
+ ],
+ "stub": "^\\W*(uchylony|uchylona|uchylone)|\\(uchylony\\)|\\(uchylon",
+ "sample": {
+  "text": "Na podstawie art. 21a niniejszej ustawy oraz art. 5 ustawy z dnia 6 marca 2018 r., art. 9.",
+  "expect": [
+   "21a",
+   "9"
+  ]
+ }
+}

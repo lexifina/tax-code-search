@@ -1,0 +1,27 @@
+{
+ "ref": "\\b(?:[Ss]ections?|ss?\\.|[Aa]rticles?|[Rr]egulations?)\\s+(?P<num>\\d{1,4})\\s*(?P<suf>[A-Z]{1,2})?(?![a-z])",
+ "self": [
+  "of this (Act|Ordinance|Code|Law)",
+  "this (Act|Ordinance|Code|Law)",
+  "of this (section|Part|Schedule)",
+  "under this section",
+  "subsection"
+ ],
+ "other_pre": [
+  "(Act|Ordinance|Code|Regulations?|Law)\\s*,?\\s*(\\d{4}\\s*)?$",
+  "(Directive|Treaty|Convention)\\s+[\\w/ ]{0,20}$",
+  "\\bAct\\s+No\\.?\\s*\\d+\\s+of\\s+\\d{4}\\s*,\\s*$",
+  "\\b(?:Act|Ordinance)\\s+\\d{4}\\s*,\\s*$"
+ ],
+ "other_post": [
+  "^\\s*(\\(\\w+\\)\\s*)*(\\(\\w+\\)\\s*)?of\\s+the\\s+[A-Z][\\w\\s,\\'-]{2,60}(Act|Ordinance|Code|Regulations?|Law|Treaty|Constitution)",
+  "^\\s*(\\(\\w+\\)\\s*)*(\\(\\w+\\)\\s*)?(of|in|under)\\s+(the\\s+)?[A-Z][\\w\\s\\'-]{2,60}(Act|Ordinance|Code|Law)\\b(?! of this)",
+  "^[\\s,]*(\\(\\w+\\)\\s*)*[,;]?\\s*(Art\\.|Article|Amendment|Chapter|Title|Division|Part|Schedule)\\s+[IVXLC\\d]",
+  "^[^.;]{0,40}(Constitution|U\\.S\\.C|Statutes|Public Law|Treasury Regulation|Revised Code)"
+ ],
+ "stub": "^\\W*(\\[?Repealed|Repealed|Omitted|\\[Omitted|Deleted|Revoked|Expired)\\b|\\(repealed\\)|\\[repealed\\]",
+ "def_re": [
+  "[“\"](?P<term>[A-Za-z][^”\"]{2,50})[”\"]\\s*(?:,\\s*)?(?:means|includes|has the meaning|refers to|shall mean|means and includes)"
+ ],
+ "quote_re": "[“\"](?P<term>[A-Za-z][^”\"]{2,50})[”\"]"
+}

@@ -1,0 +1,279 @@
+[
+ {
+  "rule": "da-external-act-genitive",
+  "detector": "xref",
+  "regex": "\\w+lovens?\\s+§",
+  "from": "R002 ranks 18,48 (DK)"
+ },
+ {
+  "rule": "da-i-external-act",
+  "detector": "xref",
+  "regex": "§\\s*\\d+\\s*[A-Za-z]?\\s+i\\s+\\w+loven\\b",
+  "from": "R002 ranks 39,49 (DK)"
+ },
+ {
+  "rule": "es-external-constitution",
+  "detector": "xref",
+  "regex": "de la Constituci[oó]n",
+  "from": "R002 rank 23 (ES)"
+ },
+ {
+  "rule": "es-dotted-subnumber-external-law",
+  "detector": "xref",
+  "regex": "art[ií]culos?\\s+\\d+\\.\\d+.{0,40}de la Ley",
+  "from": "R002 rank 29 (ES)"
+ },
+ {
+  "rule": "editorial-renumbering-note",
+  "detector": "xref",
+  "regex": "originally added as|formerly article|formerly section|re-?numbered (from|as)|originally article",
+  "from": "R002 rank 56 (MT)"
+ },
+ {
+  "rule": "splitter-gap-cap-acts",
+  "detector": "xref",
+  "kind": "absent-gap",
+  "regex": "cap/\\d+[a-z]?\\s*$",
+  "from": "R002 ranks 32,33,50,56,60 (MT) and 53 (BZ): cap/ acts split by the corpus splitter; fix1: BZ excluded (Belize cap/ acts are fully split and held; Cap. 51 s. 102 is a judged fault)",
+  "jurisdiction_not": [
+   "BZ"
+  ]
+ },
+ {
+  "rule": "defs-hereinafter-shorthand",
+  "detector": "defs",
+  "kind": "quoted-undefined",
+  "regex": "hereinafter",
+  "from": "R002 rank 40 (MT)"
+ },
+ {
+  "rule": "defs-same-meaning-as",
+  "detector": "defs",
+  "kind": "quoted-undefined",
+  "regex": "(has|have|bear|bears) the same meaning",
+  "from": "R002 rank 55 (MT)"
+ },
+ {
+  "rule": "at-editorial-amendment-note",
+  "detector": "xref",
+  "regex": "\\(Anm\\.:|aufgehoben durch Art\\.|BGBl\\. I Nr",
+  "from": "hand check of Austrian acts: editorial notes naming the amending act's articles"
+ },
+ {
+  "rule": "amending-act-text",
+  "regex": "principal (enactment|Act)\\b|hereby (amended|repealed)|is amended (by|as follows)|principal Ordinance",
+  "from": "hand check: PH RA 7716, LK 2003/007 are amending acts; their references point at the amended act"
+ },
+ {
+  "rule": "at-external-abbrev-list",
+  "detector": "xref",
+  "regex": "§\\s*\\d+[^.;]{0,80}\\b(KFG|ASVG|BAO|EStG|UStG|KStG|GmbHG|AktG|StGB|ABGB|UGB|AVG|FinStrG|GebG|BStMG)\\b",
+  "from": "hand check of Austrian acts: a list of paragraphs naming another statute by its abbreviation"
+ },
+ {
+  "rule": "defs-toc-or-heading",
+  "detector": "defs",
+  "regex": "\\.{6,}|# \\d+-\\d+[a-z]?\\s*[“\"]",
+  "from": "hand check: table-of-contents leaders and numbered headings quoting a term (AU)"
+ },
+ {
+  "rule": "es-external-law-after-article",
+  "detector": "xref",
+  "regex": "art[ií]culos?\\s+\\d+[\\w.ºª, ]{0,40}\\s+(de la Ley|del texto refundido|de la Constituci|del Real Decreto|de la Directiva|del Reglamento|del C[oó]digo)",
+  "from": "draft4 29 Nov 2026: judged artefact reasons in judged/xref.jsonl, judged/defs.jsonl; no judged fault matches"
+ },
+ {
+  "rule": "es-amending-clause",
+  "detector": "xref",
+  "regex": "Se (adiciona|a[ñn]ade|modifica|da nueva redacci[oó]n)|«Art[ií]culo",
+  "from": "draft4 29 Nov 2026: judged artefact reasons in judged/xref.jsonl, judged/defs.jsonl; no judged fault matches"
+ },
+ {
+  "rule": "pt-external-act",
+  "detector": "xref",
+  "regex": "artigos?\\s+\\d+\\.?\\s*[ºo°]?(-[A-Z])?(\\s*,?\\s*n\\.?[ºo°]\\s*\\d+)?\\s+d[ao]s?\\s+(Lei|Decreto|C[oó]digo|Regulamento|Diretiva|Directiva|Constitui)",
+  "from": "draft4 29 Nov 2026: judged artefact reasons in judged/xref.jsonl, judged/defs.jsonl; no judged fault matches"
+ },
+ {
+  "rule": "hr-me-external-act",
+  "detector": "xref",
+  "regex": "(?:[čc]lan(?:om|a|u|ak)?)\\s+\\d+\\w*[^.;]{0,60}\\b(Uredb\\w+|Direktiv\\w+|uredbe|regulative|tog zakona|tog zakonika|Zakona o|zakona o)",
+  "from": "draft4 29 Nov 2026: judged artefact reasons in judged/xref.jsonl, judged/defs.jsonl; no judged fault matches"
+ },
+ {
+  "rule": "ru-kz-external-code",
+  "detector": "xref",
+  "regex": "(Социального|Гражданского|Трудового|Таможенного|Бюджетного|Предпринимательского|Уголовного|Административного|Земельного|Водного|Экологического) кодекса",
+  "from": "draft4 29 Nov 2026: judged artefact reasons in judged/xref.jsonl, judged/defs.jsonl; no judged fault matches"
+ },
+ {
+  "rule": "fi-external-act-coordination",
+  "detector": "xref",
+  "regex": "[a-zäö]+(lain|laissa)\\s+\\d+\\s*[a-z]?\\s*§[^.]{0,80}\\b(tai|ja)\\s+\\d+",
+  "from": "draft4 29 Nov 2026: judged artefact reasons in judged/xref.jsonl, judged/defs.jsonl; no judged fault matches"
+ },
+ {
+  "rule": "defs-compound-definition",
+  "detector": "defs",
+  "regex": "[”\"]\\s+and\\s+[“\"][^”\"]+[”\"]\\s+(mean|means|have|has)\\b",
+  "from": "draft4 29 Nov 2026: judged artefact reasons in judged/xref.jsonl, judged/defs.jsonl; no judged fault matches"
+ },
+ {
+  "rule": "defs-fi-adessive-heading",
+  "detector": "defs",
+  "regex": "(defined-unused|quoted-undefined): \"[^\"]*(lla|llä)\"",
+  "from": "draft4 29 Nov 2026: judged artefact reasons in judged/xref.jsonl, judged/defs.jsonl; no judged fault matches"
+ },
+ {
+  "rule": "defs-es-entendera-por",
+  "detector": "defs",
+  "regex": "se entender[aá]\\s+por",
+  "from": "draft4 29 Nov 2026: judged artefact reasons in judged/xref.jsonl, judged/defs.jsonl; no judged fault matches"
+ },
+ {
+  "rule": "defs-inline-cross-definition",
+  "detector": "defs",
+  "regex": "assigned to it in|has the meaning (given|assigned)|having the meaning",
+  "from": "draft4 29 Nov 2026: judged artefact reasons in judged/xref.jsonl, judged/defs.jsonl; no judged fault matches"
+ },
+ {
+  "rule": "li-ref-other-act-pl",
+  "detector": "xref",
+  "regex": "(art\\.|§)\\s*\\d+\\w*[^;]{0,80}?\\s(?-i:tej ustawy|kodeksu|ustawy z dnia|ustawy o\\b|ustawie o\\b|ustawy [–-] |rozporządzenia|dyrektywy|Kodeksu|kodeksie|Kodeks[a-z]*\\b|\\(Dz\\.\\s*U\\.)",
+  "from": "cov2 29 Nov 2026: a reference that names another Polish act or code (hand checks of the converted Dz.U. texts)"
+ },
+ {
+  "rule": "li-ref-other-act-bg",
+  "detector": "xref",
+  "regex": "чл\\.\\s*\\d+\\w*[^;]{0,90}?\\s(от|на)\\s+(?-i:Закона|Кодекса|Наредба|Регламент|Директива|Конституция|Договора)",
+  "from": "cov2: a reference that names another Bulgarian act"
+ },
+ {
+  "rule": "li-ref-other-act-cs-sk",
+  "detector": "xref",
+  "regex": "§\\s*\\d+\\w*[^;]{0,60}?\\s(zákona\\s+č\\.|zákoníku|zákonníka|zákona\\s+o\\b|zákon[ua]\\s+č\\.)",
+  "from": "cov2: a reference that names another Czech or Slovak act by number"
+ },
+ {
+  "rule": "li-ref-other-act-fr",
+  "detector": "xref",
+  "regex": "articles?\\s+\\d+[\\w°§,.\\s]{0,70}?\\s(du\\s+(?:Code|Livre|Traité|décret|règlement|Règlement|Traite)\\b|de la loi\\b|de l.arrêté|de l.ordonnance|de la directive|du règlement|des lois\\b|de l.accord|de la convention|du Traité)|arrêté (?:royal|ministériel)?\\s*du\\s+\\d+[\\w\\s]{0,30}\\d{4}[^;]{0,60}d.exécution des articles?",
+  "from": "cov2: a reference that names another French or Belgian text"
+ },
+ {
+  "rule": "li-ref-other-act-nl",
+  "detector": "xref",
+  "regex": "artikel\\s+\\d+\\w*[^;]{0,60}?\\s(?-i:van de Wet|van de Algemene|van het Burgerlijk|van de Invorderingswet|van de Awb|van Verordening|van het Besluit|van de Richtlijn|van het Verdrag|van Boek)|\\bluidd?en?\\b",
+  "from": "cov2: a reference naming another Dutch act, or a deliberate reference to the wording that applied on a past date (zoals dit artikel luidde)"
+ },
+ {
+  "rule": "li-ref-other-act-en",
+  "detector": "xref",
+  "regex": "(sections?|articles?)s?\\s+\\d+\\w*[^;]{0,40}?\\s+of\\s+the\\s+(said|principal|former|repealed)\\s+(Act|Ordinance|enactment|Code|Law)\\b",
+  "from": "cov2: a reference that names another act (section N of the said Act)"
+ },
+ {
+  "rule": "li-history-note-en",
+  "detector": "xref",
+  "regex": "\\b(omitted|inserted|substituted|added|amended|repealed|deleted|ins\\.|subs\\.)\\s+(by|vide)\\s+(the\\s+)?(Finance|Taxation|Income|Act\\b|Ordinance|Ord\\.|Order|S\\.R\\.O|Gazette|L\\.N|Legal Notice|Legislative|Amendment)|Date of commencement[ ]*:|\\bReadings?\\s+Date|amendment of (the )?[A-Z][\\w ]+ Act\\b|Legislative history|\\d{4}\\)?\\s*\\(Sections?\\s+\\d|\\[(Amended|Inserted|Substituted) by",
+  "from": "cov2: amendment-history notes and tables in converted texts (footnotes, commencement tables)"
+ },
+ {
+  "rule": "li-history-note-be-ee-pl",
+  "detector": "xref",
+  "regex": "<(?:AR|KB|L|W|DEC|ARR|ORD|DECRET|D|Abrog\\w+)\\s*(?:par\\s+)?(?:AR|L|W|DEC|ARR|KB|ORD)?\\s*\\d{4}-\\d\\d-\\d\\d|En vigueur\\s*:|balance history link|\\bzm\\.\\s*Dz\\.\\s*U\\.|\\(zm\\.:|\\(uchylon[ey]\\s+(?:przez|w)",
+  "from": "cov2: Justel amendment annotations (<AR 2004-01-21/33 ... En vigueur>), Riigi Teataja interface text, Polish amendment annotations"
+ },
+ {
+  "rule": "li-toc-footnote-ch",
+  "detector": "xref",
+  "regex": "§\\s*\\d+[a-z]?\\s*\\*\\s+(?:[a-z]\\)|\\d\\s)|\\b(?:DE|FR|IT)\\s+§\\s*\\d+[a-z]?\\s*\\*|\\bDE\\s+\\d+\\.[IVX]+\\.|§\\s*\\d+[a-z]?(\\s+Abs\\.\\s*\\d+)?\\s+(aufgehoben|eingefügt|geändert)\\s*-\\s*\\d\\d\\.\\d\\d\\.\\d{4}",
+  "from": "cov2: tables of contents, footnote markers and change tables of the Swiss cantonal tax-law collections (§ 21 * c) Berufsunkostenpauschalen § 22 ...; § 150 aufgehoben - 18.03.2008)"
+ },
+ {
+  "rule": "li-history-note-pt-redacao",
+  "detector": "xref",
+  "regex": "\\((Redação|Aditad[ao]|Revogad[ao]|Alterad[ao]|Introduzid[ao])\\s+(d[ao]|pel[ao])\\s+(Lei|Decreto|DL|Portaria)",
+  "from": "cov2: Portuguese amendment annotations (Redação da Lei n.º ...)"
+ },
+ {
+  "rule": "li-defs-amending-clause-bg-en",
+  "detector": "defs",
+  "regex": "се (създава|изменя|допълва|отменя)|(?:Inserted|Substituted|Added|Omitted) by the (Finance|Taxation)|\\bw\\.e\\.f\\.|\\bvide\\s+(Finance|Act|Ordinance)",
+  "from": "cov2: a definition quoted inside an amending clause or a history footnote of a converted text"
+ },
+ {
+  "rule": "nl-vreemdelingenwet-art8",
+  "detector": "xref",
+  "regex": "in de zin van artikel 8, onder a tot en met",
+  "from": "R223 29 Nov: NL AKW art. 5b cites art. 8 of the Vreemdelingenwet 2000 (ranks 1426-1430: one provision in 5 version folders); same wording in the other NL social-insurance acts"
+ },
+ {
+  "rule": "commencement-clause-spent",
+  "detector": "xref",
+  "regex": "^\\s*(Art\\.\\s*\\d+\\w*\\.\\s*)?(Ustawa|Niniejsza ustawa|Deze wet|La présente loi|Le présent arrêté|Dieses Gesetz|This Act)\\s+(wchodzi w życie|treedt in werking|entre en vigueur|tritt .{0,40}in Kraft|comes into (force|operation))",
+  "from": "R223: PL ryczałt art. 58 (rank 1431), a spent commencement clause"
+ },
+ {
+  "rule": "quoted-amending-text",
+  "detector": "xref",
+  "regex": "(″|«|<<|„)\\s*(\\d+\\.\\s*)?(Art\\.|Article|Artikel|Art|Օրենսգրքի|Članak|Artículo)\\s*\\d*",
+  "from": "R223: BE rank 1435, IT-36 rank 1194, AM ranks 1464/1495: the target sits in text the act writes into another act"
+ },
+ {
+  "rule": "amending-same-code",
+  "detector": "xref",
+  "regex": "van hetzelfde Wetboek|du même Code|de la même loi|van dezelfde wet|by the (substitution|deletion|insertion) (in|of) (sub)?section",
+  "from": "R223: BE rank 1477, NA rank 1214"
+ },
+ {
+  "rule": "de-ref-other-act",
+  "detector": "xref",
+  "regex": "(Art\\.|Artikel|§§?)\\s*\\d+\\w*(\\s+(Abs\\.|Absatz)\\s*\\d+\\w*)?(\\s+(Bst\\.|Buchstabe|lit\\.|Ziff\\.)\\s*\\w+)?\\s+(des|der)\\s+(Gesetzes|Dekrets|Verordnung|Übergangsbestimmungen|[A-ZÄÖÜ][\\wäöüß-]*(gesetzes|-Gesetzes|verordnung|abkommens))\\b|\\bArt\\.\\s*\\d+\\w*[^.;]{0,40}\\b(StGB|ZGB|OR|KVG|TEG|Strafgesetzbuch)\\b",
+  "from": "R223: LI rank 1440, CH ranks 1180/1198/1207/1208/1192/1175"
+ },
+ {
+  "rule": "en-ref-other-act-chapter",
+  "detector": "xref",
+  "regex": "\\bof (that|the said) Act\\b|\\bsections? \\d+\\w*( and \\d+\\w*)? of chapter \\d+\\w*|\\bsection \\d+\\w* of the [A-Z][A-Za-z’' ()]+ (Amendment )?Act,? \\d{4}",
+  "from": "R223: BB rank 815, MA ranks 1005/1300/1008, NA rank 1213"
+ },
+ {
+  "rule": "it-conjunction-or-preposition",
+  "detector": "xref",
+  "regex": "\\bart(icol[io]|\\.)\\s*\\d+\\s+(e'?|a)\\s+[a-zà-ù]",
+  "from": "R223: IT ranks 1196/1202/1203/1204/1197: 'articoli 6 e 7', 'art. 18 e del', 'art. 12 e' corrisposta', 'art. 12 a fare' read as 6e, 18e, 12e, 12a"
+ },
+ {
+  "rule": "ff-and-list-suffix",
+  "detector": "xref",
+  "regex": "§§?\\s*\\d+\\s*ff\\b|\\bArt\\.\\s*\\d+\\s+[a-z]\\)\\s",
+  "from": "R223: CH ranks 1209/1211 ('§§ 4 ff.', '§§ 58ff'), 1212 ('Art. 9 d)')"
+ },
+ {
+  "rule": "range-reference",
+  "detector": "xref",
+  "regex": "§§\\s*\\d+[-\\d]*\\s+(til|bis|to|à|tot)\\s+\\d+[-\\d]*",
+  "from": "R223: NO rank 1365: a range is not absent when part of it is in force"
+ },
+ {
+  "rule": "am-law-on-other-act",
+  "detector": "xref",
+  "regex": "«[^»]{3,80}»\\s*(Հայաստանի Հանրապետության )?օրենքի|սույն օրենքի",
+  "from": "R223: AM ranks 1463/1495: 'of this law' inside the Tax Code, or a «title» law, is another act"
+ },
+ {
+  "rule": "defs-quoted-undefined-noise",
+  "detector": "defs",
+  "kind": "quoted-undefined",
+  "regex": "align=\"|\\(here(in)?after \"|for the definition of \"|\"x x x|Subs\\. by .{0,40} for “|\" as used in (RCW|section|§)|^# Sec\\. [\\d-]+\\.[^\"]*\"[^\"]+\": ",
+  "from": "R223: quoted-undefined went 0 for 16 (ranks 1141-1143, 1299, 1302, 786, 805, 760, 807, 809, 770, 813, 1085); these are the forms that recur"
+ },
+ {
+  "rule": "defs-in-amending-act",
+  "detector": "defs",
+  "kind": "defined-unused",
+  "regex": "of the expression \"[^\"]+\" of the following|is amended by the insertion",
+  "from": "R223: LK rank 1310: a definition an amending act inserts into the principal act"
+ }
+]

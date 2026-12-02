@@ -1,0 +1,21 @@
+{
+ "ref": "§§?\\s*(?P<num>\\d{1,4})(?![\\d])",
+ "self": [
+  "käesoleva seaduse",
+  "käesoleva paragrahvi",
+  "käesoleva seadustiku",
+  "käesoleva lõike"
+ ],
+ "other_pre": [
+  "(?i:\\w{4,}(seaduse|seadustiku|määruse|direktiivi|korra|põhiseaduse)\\s*$)"
+ ],
+ "other_post": [],
+ "stub": "^\\W*(Kehtetu|kehtetu|\\[Kehtetu|\\(Kehtetu)",
+ "sample": {
+  "text": "Käesoleva seaduse § 12 ja tulumaksuseaduse § 40 ning § 9.",
+  "expect": [
+   "12",
+   "9"
+  ]
+ }
+}

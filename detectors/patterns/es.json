@@ -1,0 +1,31 @@
+{
+ "ref": "art(?:ículos?|\\.|s\\.)\\s*(?P<num>\\d{1,4})(?:\\s*(?:\\.º|º|°))?(?:\\s+(?P<suf>bis|ter|quáter|quater|quinquies|sexies))?",
+ "self": [
+  "de esta ley",
+  "de la presente ley",
+  "presente ley",
+  "de este decreto",
+  "del presente decreto",
+  "de este código",
+  "de esta norma"
+ ],
+ "other_pre": [
+  "(Ley|Decreto|Código|Reglamento|Directiva|Convenio)\\s+[\\w./ -]{0,40}$"
+ ],
+ "other_post": [
+  "^[^.;]{0,40}(de la Ley \\d|del Código|del Real Decreto|del Decreto|del Reglamento|de la Directiva|del Tratado|de la Ley N|de la Ley Nº|de la ley \\d|del Estatuto|del Convenio|de la Constitución)"
+ ],
+ "stub": "^\\W*(Derogado|Derogada|Suprimido|Suprimida|Sin contenido)\\b|\\(derogado\\)|\\(Derogado\\)",
+ "skip_prov": "Se modifica|Se a[ñn]ade|Se suprime|Se da nueva redacci|Se deroga|Se introduce|queda(n)? redactad|se a[ñn]ade",
+ "def_re": [
+  "se entenderá por (?P<term>[\\wáéíóúñ -]{3,40})",
+  "[“\"](?P<term>[^”\"]{3,40})[”\"]\\s+(?:es|son|significa|se entiende)"
+ ],
+ "sample": {
+  "text": "Conforme al artículo 12 de esta ley y los artículos 40 bis de la presente ley.",
+  "expect": [
+   "12",
+   "40bis"
+  ]
+ }
+}

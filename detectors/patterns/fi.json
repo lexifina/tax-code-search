@@ -1,0 +1,29 @@
+{
+ "ref": "(?P<num>\\d{1,4})\\s*(?P<suf>[a-z])?\\s*§",
+ "self": [
+  "tämän lain",
+  "tässä laissa",
+  "tämän pykälän",
+  "edellä \\d"
+ ],
+ "other_pre": [
+  "(laki|lain|lakia|lailla|laissa|asetuksen|asetuksessa|direktiivin|säännöksen|määräyksen|luvun)\\s*(\\([^)]*\\))?[\\s\\d,a-z–-]*(ja|tai|sekä)?\\s*$",
+  "\\b\\w{4,}(lain|lakia|laissa|asetuksen)\\s*(\\([^)]*\\))?[\\s\\d,a-z–-]*(ja|tai|sekä)?\\s*$",
+  "\\d{1,4}\\s*/\\s*\\d{2,4}\\)?\\s*$"
+ ],
+ "other_post": [
+  "^\\s*(?::\\w+)?\\s*(mukaan|nojalla)?\\s*(Euroopan|direktiiv|asetuks)",
+  "^\\s*:?\\w*\\s+(\\w+\\s+){0,3}(laki|lain|lailla|laissa)\\s"
+ ],
+ "stub": "^\\W*(kumottu|Kumottu)\\b|\\(kumottu\\)",
+ "def_re": [
+  "(?P<term>[\\wäöå-]{4,40}) tarkoitetaan"
+ ],
+ "sample": {
+  "text": "Tämän lain 12 a §:ssä tarkoitettu tulo ja 99 §:n mukainen vähennys.",
+  "expect": [
+   "12a",
+   "99"
+  ]
+ }
+}

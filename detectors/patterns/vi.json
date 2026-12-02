@@ -1,0 +1,23 @@
+{
+ "ref": "\\bĐiều\\s+(?P<num>\\d{1,4})(?P<suf>[a-z])?(?![\\w])",
+ "self": [
+  "của Luật này",
+  "Điều này",
+  "Nghị định này",
+  "Thông tư này"
+ ],
+ "other_pre": [
+  "(?i:(Luật|Nghị định|Thông tư|Bộ luật)\\s*(số)?\\s*[\\w/.-]{0,30}\\s*$)"
+ ],
+ "other_post": [
+  "(?i:^(?![^.;]{0,40}này)[^.;]{0,50}(?:của\\s+)?(?:Luật|Bộ luật|Nghị định|Thông tư|Hiến pháp|Pháp lệnh)\\s+(?!này))"
+ ],
+ "stub": "^\\W*(Đã bị bãi bỏ|Bãi bỏ|\\(Bãi bỏ|đã được bãi bỏ)",
+ "sample": {
+  "text": "Theo Điều 12 của Luật này và Điều 40 của Luật Thuế thu nhập cá nhân, Điều 9.",
+  "expect": [
+   "12",
+   "9"
+  ]
+ }
+}
