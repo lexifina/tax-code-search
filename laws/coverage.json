@@ -1,5 +1,5 @@
 {
- "built_utc": "2026-12-02T12:50:27Z",
+ "built_utc": "2026-12-02T22:03:57Z",
  "definitions": {
   "known_not_held": "listed in the git-law inventory (INVENTORY.json), no text on disk: a fourth state beside the three above",
   "parsed": "a text detector (xref/defs) ran on the act (detector log line or coverage/li_parsed.tsv)",
@@ -12,28 +12,28 @@
  "totals": {
   "models": 202,
   "regions": 5,
-  "law_index_rows": 3707,
-  "law_index_present": 3652,
-  "corpus_acts": 37332,
-  "gitlaw_acts_listed_not_in_corpus": 30270,
-  "acts_total": 73857,
-  "jurisdictions_with_text_held": 173,
-  "jurisdictions_parsed_before": 81,
+  "law_index_rows": 3711,
+  "law_index_present": 3656,
+  "corpus_acts": 58019,
+  "gitlaw_acts_listed_not_in_corpus": 16428,
+  "acts_total": 80718,
+  "jurisdictions_with_text_held": 176,
+  "jurisdictions_parsed_before": 94,
   "jurisdictions_parsed_law_index": 137,
-  "jurisdictions_parsed_after": 162,
-  "jurisdictions_models_only": 40,
-  "candidates": 13893,
-  "judged": 1094
+  "jurisdictions_parsed_after": 167,
+  "jurisdictions_models_only": 35,
+  "candidates": 20609,
+  "judged": 2874
  },
  "by_region": {
   "Europe": {
    "models": 53,
-   "with_text_held": 49,
-   "parsed_before_law_index": 29,
-   "parsed_after": 45,
-   "models_only": 8,
+   "with_text_held": 50,
+   "parsed_before_law_index": 34,
+   "parsed_after": 47,
+   "models_only": 6,
    "law_index_rows": 2142,
-   "corpus_acts": 21109
+   "corpus_acts": 37963
   },
   "Middle East & North Africa": {
    "models": 20,
@@ -46,30 +46,30 @@
   },
   "Asia-Pacific": {
    "models": 46,
-   "with_text_held": 36,
-   "parsed_before_law_index": 15,
-   "parsed_after": 32,
-   "models_only": 14,
+   "with_text_held": 37,
+   "parsed_before_law_index": 20,
+   "parsed_after": 34,
+   "models_only": 12,
    "law_index_rows": 472,
-   "corpus_acts": 3540
+   "corpus_acts": 4301
   },
   "Americas": {
    "models": 35,
-   "with_text_held": 32,
-   "parsed_before_law_index": 19,
+   "with_text_held": 33,
+   "parsed_before_law_index": 20,
    "parsed_after": 32,
    "models_only": 3,
    "law_index_rows": 554,
-   "corpus_acts": 9651
+   "corpus_acts": 11769
   },
   "Sub-Saharan Africa": {
    "models": 48,
    "with_text_held": 41,
-   "parsed_before_law_index": 13,
-   "parsed_after": 36,
-   "models_only": 12,
-   "law_index_rows": 384,
-   "corpus_acts": 667
+   "parsed_before_law_index": 15,
+   "parsed_after": 37,
+   "models_only": 11,
+   "law_index_rows": 388,
+   "corpus_acts": 781
   }
  },
  "parsed_vs_models_only": {
@@ -139,6 +139,7 @@
    "ID",
    "IE",
    "IL",
+   "IM",
    "IN",
    "IQ",
    "IS",
@@ -147,6 +148,7 @@
    "JO",
    "JP",
    "KE",
+   "KG",
    "KI",
    "KM",
    "KN",
@@ -163,6 +165,7 @@
    "LV",
    "MA",
    "MC",
+   "MD",
    "ME",
    "MG",
    "MK",
@@ -198,6 +201,7 @@
    "RO",
    "RS",
    "RU",
+   "RW",
    "SB",
    "SC",
    "SD",
@@ -214,6 +218,7 @@
    "SZ",
    "TD",
    "TG",
+   "TJ",
    "TL",
    "TM",
    "TN",
@@ -253,27 +258,22 @@
    "GN",
    "GQ",
    "GW",
-   "IM",
    "IR",
    "JE",
-   "KG",
    "KH",
    "KP",
    "LR",
    "LT",
    "LY",
-   "MD",
    "MH",
    "MM",
    "NE",
    "PW",
-   "RW",
    "SA",
    "SO",
    "SS",
    "ST",
    "TH",
-   "TJ",
    "TO",
    "VA",
    "VC",
@@ -281,44 +281,45 @@
   ]
  },
  "acts_by_state": {
-  "held_unparsed": 37594,
-  "parsed": 4108,
-  "known_not_held": 30201,
-  "cited_only": 1954,
+  "parsed": 18094,
+  "held_unparsed": 33146,
+  "decision": 11080,
+  "known_not_held": 16428,
+  "cited_only": 1970,
   "by_source": {
    "corpus": {
-    "held_unparsed": 34010,
-    "parsed": 3140
+    "parsed": 17092,
+    "held_unparsed": 29633,
+    "decision": 11076
    },
    "corpus+cited": {
-    "held_unparsed": 134,
-    "parsed": 48
+    "held_unparsed": 63,
+    "parsed": 151,
+    "decision": 4
    },
    "gitlaw": {
-    "known_not_held": 30168,
-    "parsed": 67
+    "known_not_held": 16415
    },
    "gitlaw+cited": {
-    "known_not_held": 33,
-    "parsed": 2
+    "known_not_held": 13
    },
    "law_index": {
-    "held_unparsed": 3196,
-    "parsed": 741
+    "held_unparsed": 3192,
+    "parsed": 739
    },
    "law_index+cited": {
-    "held_unparsed": 254,
-    "parsed": 110
+    "held_unparsed": 258,
+    "parsed": 112
    },
    "cited": {
-    "cited_only": 1954
+    "cited_only": 1970
    }
   }
  },
  "shares_by_tax_type": {
   "income_personal": {
-   "models": 167,
-   "share": 0.827
+   "models": 168,
+   "share": 0.832
   },
   "corporate": {
    "models": 197,
@@ -337,8 +338,8 @@
    "share": 0.129
   },
   "property_transfer": {
-   "models": 162,
-   "share": 0.802
+   "models": 164,
+   "share": 0.812
   },
   "other": {
    "models": 193,
@@ -346,14 +347,14 @@
   }
  },
  "acts_by_tax_type": {
-  "social_contributions": 9136,
-  "other": 1914,
-  "unclassified": 44240,
-  "corporate": 398,
-  "property_transfer": 13512,
-  "income_personal": 2155,
-  "vat_gst": 1184,
-  "inheritance_gift": 1318
+  "social_contributions": 10272,
+  "property_transfer": 15049,
+  "other": 2111,
+  "unclassified": 47845,
+  "corporate": 420,
+  "income_personal": 2332,
+  "vat_gst": 1216,
+  "inheritance_gift": 1473
  },
  "li_conversion": {
   "not_converted": 211,

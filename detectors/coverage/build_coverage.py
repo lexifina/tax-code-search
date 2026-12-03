@@ -239,13 +239,19 @@ def main():
         det = ran.get(x['key']) or ran.get((x['repo'], x['key'][1]))      # fix1: detector logs name a null-code repo by its repo name
         x['detectors'] = ','.join(sorted(det)) if det else ''
         x['state'] = 'parsed' if det else 'held_unparsed'
-        x['reason'] = '' if det else 'text held in corpus/git-law; no detector log line (act skipped: <15 provisions, amending, blobs missing, no pattern file or not reached)'
+        x['reason'] = '' if det else 'text held in corpus/git-law; no detector log line (act skipped: <8 provisions, amending, blobs missing, no pattern file or not reached)'
         if x['source'] == 'gitlaw' and not det:
             if (x['repo'], x['local'].split(':', 1)[1]) in held_git:
                 x['reason'] = 'blobs held in the git-law clone; no detector log line'
             else:
                 x['state'] = 'known_not_held'
                 x['reason'] = 'listed in the git-law inventory (INVENTORY.json); no text of it on disk (blobless clone, text not fetched)'
+    # 2 Dec 2026: the inventory's tax keyword match also lists court and arbitration decisions (Portugal: 10,783 under
+    # jurisprudencia/). They are not laws: own state 'decision', kept in acts.tsv, left out of the law counts.
+    for x in acts:
+        _p = x['local'].split(':', 1)[1] if x['source'] == 'gitlaw' else x['local'].split('/', 2)[2]
+        if re.match(r'(jurisprudencia|jurisprudence|case-law|caselaw|judgments|court-decisions)/', _p, re.I):
+            x['state'] = 'decision'; x['kind'] = 'decision'; x['reason'] = 'court or arbitration decision, not a law'
     # --- LAW_INDEX documents (conversion records from li_convert.py)
     li_docs = []
     for fn in sorted(glob.glob(COV + '/li_docs.*.jsonl')):

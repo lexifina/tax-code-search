@@ -36,8 +36,11 @@ def git(repo, *args, inp=None, timeout=90):
     if repo.startswith(('corpus:', 'corpus_li:')):
         return b''      # the corpus holds the current text only (depth-1 clone): no history
     env = dict(os.environ, GIT_NO_LAZY_FETCH='1', GIT_TERMINAL_PROMPT='0', GIT_ALLOW_PROTOCOL='none')  # second guard: with no transport allowed, a missing blob can never be fetched
-    p = subprocess.run(['git', '-c', 'gc.auto=0', '-c', 'maintenance.auto=false', '-c', 'fetch.negotiationAlgorithm=noop', '--git-dir=%s/git/%s.git' % (GITLAW, repo)] + list(args), input=inp, capture_output=True,
-                       timeout=timeout, env=env)
+    try:
+        p = subprocess.run(['git', '-c', 'gc.auto=0', '-c', 'maintenance.auto=false', '-c', 'fetch.negotiationAlgorithm=noop', '--git-dir=%s/git/%s.git' % (GITLAW, repo)] + list(args), input=inp, capture_output=True,
+                           timeout=timeout, env=env)
+    except subprocess.TimeoutExpired:      # 2 Dec 2026: one slow history query must not stop a whole detector run
+        sys.stderr.write('GIT TIMEOUT %s %s\n' % (repo, ' '.join(str(a) for a in args)[:200])); return b''
     return p.stdout
 
 
@@ -235,7 +238,12 @@ JURIS = {
 def acts_for(repo, maxacts=10, minprov=15, budget_s=240):
     if repo.startswith('corpus:'):
         m = json.load(open('%s/corpus/%s/META.json' % (DETDIR, repo[7:])))
-        return [(a['path'], a['title'], a['files']) for a in sorted(m['acts'], key=lambda a: -a['files']) if a['files'] >= 5][:maxacts]
+        own = set()      # 2 Dec 2026: acts the history clone of the same repository already reads
+        cf = '%s/_acts_%s.json' % (CACHE, repo[7:])
+        if repo[7:] in JURIS and os.path.exists(cf):
+            try: own = {x[0] for x in json.load(open(cf))}
+            except Exception: own = set()
+        return [(a['path'], a['title'], a['files']) for a in sorted(m['acts'], key=lambda a: -a['files']) if a['files'] >= 5 and a['path'] not in own][:maxacts]
     return _acts_for(repo, maxacts, minprov, budget_s)
 
 
@@ -429,8 +437,7 @@ def add_corpus_juris(verbose=True):
     for k, (cc, lang) in corpus_juris().items():
         base = k[7:]
         cf = '%s/_acts_%s.json' % (CACHE, base)
-        if base in JURIS and os.path.exists(cf) and json.load(open(cf)):
-            continue
+        # 2 Dec 2026: no longer skipped when the history clone has a list; acts_for() leaves that list's acts to the clone
         if os.path.exists('%s/%s.json' % (PATTERNS, lang)):
             JURIS[k] = (cc, lang)
         else:

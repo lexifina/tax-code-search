@@ -175,7 +175,7 @@ def run(repos, maxacts, out):
     for repo, cc, lang, path, title in work(repos, maxacts):
         if True:
             provs, st = load_act(repo, path)
-            if st['n_files'] < 15 or st['n_missing'] > 0.05 * st['n_files']:
+            if st['n_files'] < int(__import__('os').environ.get('XREF_MIN_FILES', '8')) or st['n_missing'] > 0.05 * st['n_files']:
                 rep.append((cc, path, 'skipped: %d files, %d blobs missing' % (st['n_files'], st['n_missing'])))
                 continue
             if AMEND.search(title or ''):
