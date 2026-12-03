@@ -1,5 +1,5 @@
 {
- "built_utc": "2026-12-02T22:03:57Z",
+ "built_utc": "2026-12-03T16:19:19Z",
  "definitions": {
   "known_not_held": "listed in the git-law inventory (INVENTORY.json), no text on disk: a fourth state beside the three above",
   "parsed": "a text detector (xref/defs) ran on the act (detector log line or coverage/li_parsed.tsv)",
@@ -14,62 +14,62 @@
   "regions": 5,
   "law_index_rows": 3711,
   "law_index_present": 3656,
-  "corpus_acts": 58019,
-  "gitlaw_acts_listed_not_in_corpus": 16428,
-  "acts_total": 80718,
-  "jurisdictions_with_text_held": 176,
+  "corpus_acts": 57663,
+  "gitlaw_acts_listed_not_in_corpus": 320,
+  "acts_total": 65419,
+  "jurisdictions_with_text_held": 175,
   "jurisdictions_parsed_before": 94,
-  "jurisdictions_parsed_law_index": 137,
-  "jurisdictions_parsed_after": 167,
-  "jurisdictions_models_only": 35,
-  "candidates": 20609,
-  "judged": 2874
+  "jurisdictions_parsed_law_index": 167,
+  "jurisdictions_parsed_after": 183,
+  "jurisdictions_models_only": 19,
+  "candidates": 26915,
+  "judged": 3912
  },
  "by_region": {
   "Europe": {
    "models": 53,
-   "with_text_held": 50,
-   "parsed_before_law_index": 34,
-   "parsed_after": 47,
-   "models_only": 6,
+   "with_text_held": 49,
+   "parsed_before_law_index": 33,
+   "parsed_after": 48,
+   "models_only": 5,
    "law_index_rows": 2142,
-   "corpus_acts": 37963
+   "corpus_acts": 37950
   },
   "Middle East & North Africa": {
    "models": 20,
    "with_text_held": 15,
    "parsed_before_law_index": 5,
-   "parsed_after": 17,
-   "models_only": 3,
+   "parsed_after": 19,
+   "models_only": 1,
    "law_index_rows": 151,
-   "corpus_acts": 327
+   "corpus_acts": 313
   },
   "Asia-Pacific": {
    "models": 46,
    "with_text_held": 37,
-   "parsed_before_law_index": 20,
-   "parsed_after": 34,
-   "models_only": 12,
+   "parsed_before_law_index": 21,
+   "parsed_after": 39,
+   "models_only": 7,
    "law_index_rows": 472,
-   "corpus_acts": 4301
+   "corpus_acts": 4258
   },
   "Americas": {
    "models": 35,
    "with_text_held": 33,
    "parsed_before_law_index": 20,
-   "parsed_after": 32,
-   "models_only": 3,
+   "parsed_after": 34,
+   "models_only": 1,
    "law_index_rows": 554,
-   "corpus_acts": 11769
+   "corpus_acts": 11520
   },
   "Sub-Saharan Africa": {
    "models": 48,
    "with_text_held": 41,
    "parsed_before_law_index": 15,
-   "parsed_after": 37,
-   "models_only": 11,
+   "parsed_after": 43,
+   "models_only": 5,
    "law_index_rows": 388,
-   "corpus_acts": 781
+   "corpus_acts": 756
   }
  },
  "parsed_vs_models_only": {
@@ -78,7 +78,6 @@
    "AE",
    "AG",
    "AL",
-   "AM",
    "AO",
    "AR",
    "AT",
@@ -91,12 +90,14 @@
    "BF",
    "BG",
    "BH",
+   "BI",
    "BJ",
    "BN",
    "BO",
    "BR",
    "BT",
    "BW",
+   "BY",
    "BZ",
    "CA",
    "CD",
@@ -110,10 +111,12 @@
    "CO",
    "CR",
    "CU",
+   "CV",
    "CZ",
    "DE",
    "DJ",
    "DK",
+   "DM",
    "DO",
    "DZ",
    "EC",
@@ -123,12 +126,15 @@
    "ET",
    "FI",
    "FJ",
+   "FM",
    "FR",
    "GA",
    "GD",
    "GG",
    "GH",
    "GM",
+   "GN",
+   "GQ",
    "GR",
    "GT",
    "GY",
@@ -142,6 +148,7 @@
    "IM",
    "IN",
    "IQ",
+   "IR",
    "IS",
    "IT",
    "JM",
@@ -152,6 +159,7 @@
    "KI",
    "KM",
    "KN",
+   "KP",
    "KR",
    "KW",
    "KZ",
@@ -160,7 +168,9 @@
    "LC",
    "LI",
    "LK",
+   "LR",
    "LS",
+   "LT",
    "LU",
    "LV",
    "MA",
@@ -168,6 +178,7 @@
    "MD",
    "ME",
    "MG",
+   "MH",
    "MK",
    "ML",
    "MN",
@@ -180,6 +191,7 @@
    "MY",
    "MZ",
    "NA",
+   "NE",
    "NG",
    "NI",
    "NL",
@@ -202,6 +214,7 @@
    "RS",
    "RU",
    "RW",
+   "SA",
    "SB",
    "SC",
    "SD",
@@ -218,10 +231,12 @@
    "SZ",
    "TD",
    "TG",
+   "TH",
    "TJ",
    "TL",
    "TM",
    "TN",
+   "TO",
    "TR",
    "TT",
    "TV",
@@ -233,6 +248,7 @@
    "US",
    "UY",
    "UZ",
+   "VC",
    "VE",
    "VN",
    "WS",
@@ -244,75 +260,64 @@
   ],
   "models_only": [
    "AF",
-   "BI",
+   "AM",
    "BS",
-   "BY",
    "CNHK",
    "CNMO",
-   "CV",
    "CY",
-   "DM",
    "ER",
-   "FM",
    "GE",
-   "GN",
-   "GQ",
    "GW",
-   "IR",
    "JE",
    "KH",
-   "KP",
-   "LR",
-   "LT",
    "LY",
-   "MH",
    "MM",
-   "NE",
    "PW",
-   "SA",
    "SO",
    "SS",
    "ST",
-   "TH",
-   "TO",
    "VA",
-   "VC",
    "VU"
   ]
  },
  "acts_by_state": {
-  "parsed": 18094,
-  "held_unparsed": 33146,
+  "parsed": 44405,
+  "held_unparsed": 5090,
+  "not_law": 2383,
+  "known_not_held": 353,
   "decision": 11080,
-  "known_not_held": 16428,
-  "cited_only": 1970,
+  "cited_only": 2108,
   "by_source": {
    "corpus": {
-    "parsed": 17092,
-    "held_unparsed": 29633,
-    "decision": 11076
+    "parsed": 42306,
+    "held_unparsed": 3652,
+    "not_law": 409,
+    "known_not_held": 33,
+    "decision": 11077
    },
    "corpus+cited": {
-    "held_unparsed": 63,
-    "parsed": 151,
-    "decision": 4
+    "parsed": 172,
+    "held_unparsed": 11,
+    "decision": 3
    },
    "gitlaw": {
-    "known_not_held": 16415
+    "known_not_held": 313
    },
    "gitlaw+cited": {
-    "known_not_held": 13
+    "known_not_held": 7
    },
    "law_index": {
-    "held_unparsed": 3192,
-    "parsed": 739
+    "held_unparsed": 1341,
+    "parsed": 1793,
+    "not_law": 1882
    },
    "law_index+cited": {
-    "held_unparsed": 258,
-    "parsed": 112
+    "held_unparsed": 86,
+    "parsed": 134,
+    "not_law": 92
    },
    "cited": {
-    "cited_only": 1970
+    "cited_only": 2108
    }
   }
  },
@@ -347,23 +352,23 @@
   }
  },
  "acts_by_tax_type": {
-  "social_contributions": 10272,
-  "property_transfer": 15049,
-  "other": 2111,
-  "unclassified": 47845,
-  "corporate": 420,
-  "income_personal": 2332,
-  "vat_gst": 1216,
-  "inheritance_gift": 1473
+  "social_contributions": 8548,
+  "property_transfer": 10585,
+  "other": 1236,
+  "unclassified": 40702,
+  "corporate": 349,
+  "income_personal": 1920,
+  "vat_gst": 834,
+  "inheritance_gift": 1245
  },
  "li_conversion": {
-  "not_converted": 211,
-  "split": 1290,
-  "not_tax": 787,
-  "unsplit": 986,
-  "no_text": 474,
+  "not_converted": 184,
+  "split": 2317,
+  "not_tax": 819,
+  "unsplit": 959,
+  "no_text": 490,
   "missing": 55,
-  "guidance": 175,
+  "guidance": 181,
   "data": 323
  },
  "notes": "cited-act detection is a regex over the Lean sources (comments and doc-strings); tax types come from module names and keyword counts; see build_coverage.py"

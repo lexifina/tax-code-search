@@ -739,7 +739,7 @@ def compare_value(rec, held):
     v = rec['value']
     if not PARAM_NAME.search(rec['name']) or INPUT_NAME.search(rec['name']):
         return 'skip-value-no-comment', {}
-    if re.search(r'(?i)(to \d{1,2}\s+\w+\s+20\d\d|until|before 20\d\d|tax year 20\d\d|from 20\d\d|for 20\d\d|V\d|old|prior|pre-)', st_text):
+    if re.search(r'(?i)(to \d{1,2}\s+\w+\s+20\d\d|until|before 20\d\d|tax year 20\d\d|from 20\d\d|\bfor 20\d\d|\bV\d|old|prior|pre-)', st_text):
         return 'skip-value-no-comment', {}
     is_rate = bool(RATE_NAME.search(rec['name'])) or bool(re.search(r'(?i)(%|per ?cent|basis points?|hundredths|tenths)', st_text))
     if not is_rate and abs(v) < 100:

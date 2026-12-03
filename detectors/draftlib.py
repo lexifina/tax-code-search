@@ -49,7 +49,7 @@ def inventory():
 
 
 # --- provision ids -----------------------------------------------------------------------------------------
-_PREFIX = re.compile(r'^(pykala|paragraf|madde|artigo|artikel|clanak|clanok|clan(?![a-z])|article|section|paragraph|par(?![a-z])|art(?![a-z])|sec(?![a-z])|zuil|schedule|sch(?![a-z])|a(?=\d)|s(?=[-_]?\d))[-_ ]?', re.I)
+_PREFIX = re.compile(r'^(pykala|paragraf|madde|art[ií]culo|artigo|artikel|clanak|clanok|clan(?![a-z])|article|section|paragraph|par(?![a-z])|art(?![a-z])|sec(?![a-z])|zuil|schedule|sch(?![a-z])|a(?=\d)|s(?=[-_]?\d))[-_ ]?', re.I)
 
 
 def norm_tokens(tokens):
@@ -243,7 +243,7 @@ def acts_for(repo, maxacts=10, minprov=15, budget_s=240):
         if repo[7:] in JURIS and os.path.exists(cf):
             try: own = {x[0] for x in json.load(open(cf))}
             except Exception: own = set()
-        return [(a['path'], a['title'], a['files']) for a in sorted(m['acts'], key=lambda a: -a['files']) if a['files'] >= 5 and a['path'] not in own][:maxacts]
+        return [(a['path'], a['title'], a['files']) for a in sorted(m['acts'], key=lambda a: -a['files']) if a['files'] >= int(os.environ.get('DRAFT_MIN_FILES', '1')) and a['path'] not in own and not re.search(r'(^|/)(jurisprudencia|jurisprudence|case-law|caselaw|judgments|court-decisions)/', a['path'], re.I)][:maxacts]
     return _acts_for(repo, maxacts, minprov, budget_s)
 
 
@@ -340,6 +340,39 @@ def load_corpus_act(repo, path, maxbytes=1000000):
             n += 1
             with open(os.path.join(base, sd, fn), encoding='utf-8', errors='replace') as fh:
                 provs.setdefault(pid, {'id': pid, 'file': sd + '/' + fn, 'blob': '', 'text': fh.read(maxbytes)})
+    # 3 Dec 2026 (coverage push, switch DRAFT_SPLIT_WHOLE=1): a law held as ONE whole-text file (text.md, texto.md, tekst.md ...)
+    # has no provision files; split that file at its article markers (li_convert.split_provisions: 5+ markers of one style)
+    if n == 0 and os.environ.get('DRAFT_SPLIT_WHOLE', '1') == '1' and os.path.isdir(base):
+        whole = [f for f in os.listdir(base) if f.endswith('.md') and f.lower() != 'readme.md' and not prov_id(f)]
+        if whole:
+            fn = max(whole, key=lambda f: os.path.getsize(os.path.join(base, f)))
+            try:
+                sys.path.insert(0, DETDIR + '/coverage')
+                import li_convert as _lc
+                with open(os.path.join(base, fn), encoding='utf-8', errors='replace') as fh:
+                    t = re.sub(r'(?m)^[ \t]+', '', fh.read(3000000))
+                _style, _ps = _lc.split_provisions(t)
+            except Exception:
+                _ps = []
+            for pid, body in _ps:
+                provs.setdefault(pid, {'id': pid, 'file': 'art-%s.md' % pid, 'blob': '', 'text': '# %s\n%s' % (pid, body[:maxbytes])})
+            if not _ps:      # 3 Dec 2026: no article markers (policy rules, short decisions): the whole text is one provision
+                with open(os.path.join(base, fn), encoding='utf-8', errors='replace') as fh:
+                    provs['1'] = {'id': '1', 'file': 'art-1.md', 'blob': '', 'text': '# 1\n' + fh.read(maxbytes)}
+            n = len(provs)
+    # 3 Dec 2026: UK/US layouts README.md + section/ (+ schedule/): provisions in a section|article|paragraph subfolder
+    if n == 0 and os.environ.get('DRAFT_SPLIT_WHOLE', '1') == '1' and os.path.isdir(base):
+        for sd in sorted(os.listdir(base)):
+            if not re.fullmatch(r'(sections?|articles?|art|paragraphs?|regulations?|rules?|clauses?)', sd, re.I) or not os.path.isdir(os.path.join(base, sd)):
+                continue
+            for fn in sorted(os.listdir(os.path.join(base, sd))):
+                pid = prov_id(fn) if fn.endswith('.md') else None
+                if not pid and fn.endswith('.md') and re.match(r'^\d+[a-z]{0,2}\.md$', fn): pid = fn[:-3]
+                if not pid:
+                    continue
+                with open(os.path.join(base, sd, fn), encoding='utf-8', errors='replace') as fh:
+                    provs.setdefault(pid, {'id': pid, 'file': 'art-%s.md' % pid, 'blob': '', 'text': fh.read(maxbytes)})
+            n = len(provs)
     try:
         lang = open(root + '/LANG').read().strip()
     except OSError:
@@ -492,4 +525,5 @@ def heading_remap(provs):
             coll += 1
             continue
         out[i] = dict(p, id=i)
-    return out if (len(out) >= 3 and coll <= 0.1 * len(provs)) else provs
+    # 3 Dec 2026: DRAFT_REMAP_COLL=1 keeps the first numbering when an annexed instrument repeats the numbers (Hamburg Verordnung + Satzung)
+    return out if (len(out) >= 3 and (coll <= 0.1 * len(provs) or os.environ.get('DRAFT_REMAP_COLL', '1') == '1')) else provs

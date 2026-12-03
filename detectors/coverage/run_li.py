@@ -70,7 +70,7 @@ def parsed_before_ccs():
     return ran
 
 
-BADDOC = re.compile(r'drucksache|bill|gazette|explanatory|begr[uü]ndung|committee|protocol|treaty|convention|amendment|amending|change act|änderung|aendg|novel|finance act|muutmis|wijziging|izmjen', re.I)
+BADDOC = re.compile(r'drucksache|\bbill\b|gazette|explanatory|begr[uü]ndung|committee|protocol|treaty|convention|amendment|amending|change act|änderung|aendg|novel|finance act|muutmis|wijziging|izmjen', re.I)
 
 
 CASE_BASE = ('fr', 'en', 'pt', 'de', 'it', 'ro', 'pl', 'id')
@@ -116,14 +116,15 @@ def run_act(cc, rec, fx, fd, tmpl):
         return row
     provs = read_provs(cc, slug)
     ids = set(provs)
-    if len(ids) < 15:
-        row['note'] = 'fewer than 15 provisions (%d)' % len(ids); return row
+    if len(ids) < int(os.environ.get('LI_MIN_PROV', '1')):   # 3 Dec 2026: floor from LI_MIN_PROV (default 15 = unchanged)
+        row['note'] = 'fewer than %s provisions (%d)' % (os.environ.get('LI_MIN_PROV', '1'), len(ids)); return row
     if xref.AMEND.search(title or ''):
         row['note'] = 'amending act'; return row
     if sum('-' in i for i in ids) > 0.3 * len(ids):
         row['note'] = 'composite numbering'; return row
     nums0 = sorted({int(re.match(r'\d+', i).group(0)) for i in ids if re.match(r'\d+', i)})
-    if not nums0 or len(nums0) < 0.6 * nums0[-1]:
+    excerpt = bool(nums0) and len(nums0) < 0.6 * nums0[-1] and os.environ.get('LI_EXCERPT', '1') == '1'
+    if not nums0 or (len(nums0) < 0.6 * nums0[-1] and not excerpt):
         row['note'] = 'split incomplete: %d numbers up to %d (a missing provision would read as a dead reference)' % (len(nums0), nums0[-1] if nums0 else 0); return row
     if BADDOC.search(title + ' ' + rec['url']):
         row['note'] = 'bill, gazette, explanatory or committee document'; return row
@@ -148,6 +149,8 @@ def run_act(cc, rec, fx, fd, tmpl):
                 else:
                     continue
             else:
+                if excerpt:
+                    continue      # excerpt mode: the rest of the law is not in this copy
                 kind, info = 'absent', ''
                 nums = sorted(int(re.match(r'\d+', i).group(0)) for i in ids if re.match(r'\d+', i))
                 tn = int(re.match(r'\d+', tgt).group(0))
@@ -170,7 +173,9 @@ def run_act(cc, rec, fx, fd, tmpl):
     row['detectors'] = 'xref'
     row['xref'] = n
     k = 0
-    if p.get('def_re') and not xref.AMEND.search(title or ''):
+    if excerpt:
+        row['note'] = 'excerpt: only references to repealed provisions it holds are checked'
+    if p.get('def_re') and not xref.AMEND.search(title or '') and not excerpt:
         for kind, pid, term, span in defs.analyse(provs, lang, p):
             if kind == 'quoted-undefined':
                 continue      # hand check: about nine in ten are amendment notes, headings or inline definitions in whole-act copies

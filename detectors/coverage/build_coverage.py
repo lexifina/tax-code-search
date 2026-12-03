@@ -60,7 +60,7 @@ KWRX = {k: re.compile(v, re.I) for k, v in KW.items()}
 MODRX = {k: re.compile(v) for k, v in MOD.items()}
 
 CITE1 = re.compile(r"\b((?:[A-Z][\w'’.&-]*\s+(?:(?:and|of|on|for|the|in)\s+)?){1,6}(?:Act|Code|Law|Ordinance|Decree|Proclamation|Statute|Regulations?)(?:\s+(?:No\.?\s*)?\d{1,5}(?:[/-]\d{2,4})?)?(?:,?\s+(?:of\s+)?(?:19|20)\d\d)?)")
-CITE2 = re.compile(r"\b(Law|Act|Decree|Decree-Law|Ordinance|Proclamation|Statute|Code|Ley|Loi|Lei|Legge|Gesetz|Zakon|Dekret|Kanun|Undang-Undang|Nomos)\s+(?:No\.?\s*|n[ºo.°]?\s*|Nr\.?\s*|N°\s*)?(\d{1,5}(?:[/-]\d{2,4})?)")
+CITE2 = re.compile(r"\b(Law|Act|Decree|Decree-Law|Ordinance|Proclamation|Statute|Code|Ley|Loi|Lei|Legge|Gesetz|Zakon|Dekret|Kanun|Undang-Undang|Nomos)\s+(?:No\.?\s*|n[ºo.°]?\s*|Nr\.?\s*|N°\s*)?(\d{1,5})(?:\s*\((?:I|II|III|IV|V)\))?(?:\s*[/-]\s*(\d{2,4})|,?\s+of\s+((?:19|20)\d\d)|,\s+((?:19|20)\d\d)\b|\s+(?:B\.?\s?E\.?\s*)?(25\d\d)\b)?")
 GENERIC = {'this act', 'the act', 'this law', 'the law', 'this code', 'the code', 'tax act', 'tax code', 'the income tax act', 'act', 'law', 'code'}
 LEADJUNK = re.compile(r'^(?:(?:The|This|That|These|Under|Per|See|Of|In|And|By|From|For|To|With|As|At|On|Only|Also|If|When|Where|Section|Sections|Article|Articles|Art|Arts|Schedule|Part|Chapter|Table|Rule|Rules|Note|Notes|Source|Canon|Lean|Tax|Kernel|Year|Any|Each|Every|Not|But|Or|Is|Are|Be|Was|Were|Has|Have|Had|Which|That|Then|Than|It|Its|No|Yes|Cf|Ie|Eg|Etc|Via|Such|Same|Other|Another|Both|Either|Neither|All|Some|One|Two|Three|Four|Five|Six)\b\s*)+', re.I)
 
@@ -104,9 +104,9 @@ def merge_cited(cnt):
     for k, n in cnt.items():
         if '_' in k or '.md' in k or '/' in k and not re.search(r'\d', k):
             continue
-        k2 = re.sub(r'nos?\.?\s*', '', k)
-        k2 = re.sub(r'(\d+)\s+of\s+((?:19|20)\d\d)', r'/', k2)
-        k2 = re.sub(r'(\d+),?\s+((?:19|20)\d\d)$', r'/', k2)
+        k2 = re.sub(r'\bnos?\.?\s*', '', k)
+        k2 = re.sub(r'(\d+)\s+of\s+((?:19|20)\d\d)', r'\1/\2', k2)
+        k2 = re.sub(r'(\d+),?\s+((?:19|20)\d\d)$', r'\1/\2', k2)
         num = re.search(r'(?<![\d/])(\d{1,5}(?:[/-]\d{2,4})?)(?![\d/])', k2)
         if num:
             key = num.group(1)
@@ -127,7 +127,7 @@ def merge_cited(cnt):
     # 'law 7' and 'law 7/1999': keep the dated one
     heads = {}
     for k in list(res):
-        m = re.match(r'^(.*?\d{1,5})/((?:19|20)?\d\d)$', k)
+        m = re.match(r'^(.*?\b\d{1,5})/((?:19|20)?\d\d)$', k)
         if m:
             heads[m.group(1)] = k
     for k in list(res):
@@ -168,7 +168,8 @@ def scan_model(cc):
             continue
         res['cited'][k] += 1
     for m in CITE2.finditer(text):
-        k = nrm('%s %s' % (m.group(1), m.group(2)))
+        yr = next((g for g in m.groups()[2:] if g), None)      # 3 Dec 2026: keep the year ('167(I)/2002' -> 167/2002)
+        k = nrm('%s %s' % (m.group(1), m.group(2) + ('/' + yr if yr else '')))
         res['cited'][k] += 1
     res['cited'] = merge_cited(res['cited'])
     return res
@@ -218,9 +219,11 @@ def main():
                              provisions=a.get('files', 0), kind='statute', repo=repo))
             corpus_acts[cc_base(code)] += 1
     seen_corpus = {(x['repo'], x['local'].split('/', 2)[2]) for x in acts}
+    # 3 Dec 2026: the fetch stores the real folder (zbo/2024/37799), the inventory a slug of the title; match those by repo + title too
+    seen_title = {(x['repo'], (x['title'] or '')[:90]) for x in acts if x['title']}
     for r in inv:      # git-law repos holding history, whose tax acts are not in corpus/
         for a in r.get('tax_acts_list', []):
-            if (r['repo'], a['path']) in seen_corpus:
+            if (r['repo'], a['path']) in seen_corpus or (a.get('title') and (r['repo'], (a.get('title') or '')[:90]) in seen_title):
                 continue
             gcode, gsub = repo_cc(r['repo'], r['code'])
             acts.append(dict(cc=gcode, subnational=gsub, base=cc_base(gcode), title=a.get('title', ''), source='gitlaw', url=r['url'],
@@ -415,6 +418,20 @@ def main():
              'cited_by_model', 'lang', 'source_date', 'tags', 'reason']
     def tt(s):
         return re.sub(r'[\t\r\n]+', ' ', str(s))[:300]
+    # 3 Dec 2026: a corpus act folder holding only README.md (and record.json) has no text: listed, not held
+    for x in acts:
+        if x.get('state') == 'held_unparsed' and x.get('source', '').startswith('corpus'):
+            _d = os.path.join(DETDIR, x['local'])
+            try:
+                _fs = set(os.listdir(_d)) if os.path.isdir(_d) else None
+            except OSError:
+                _fs = None
+            if _fs is not None and _fs <= {'README.md', 'record.json'}:
+                x['state'] = 'known_not_held'; x['reason'] = 'act folder holds only a README: the repository has no text of it'
+    # 3 Dec 2026: not law text -> state 'not_law' (kept in acts.tsv, left out of the law counts like decisions)
+    for x in acts:
+        if x.get('state') in ('held_unparsed', 'parsed') and (x.get('kind') in ('not_tax', 'no_text', 'data', 'guidance') or 'lean-proofs' in str(x.get('local') or '') or re.search(r'(^|[/_.-])(pwc|kpmg|deloitte)[/_.-]|[/_.-]faq[/_.-]', str(x.get('local') or ''), re.I)):
+            x['state'] = 'not_law'
     with open(COV + '/acts.tsv', 'w', encoding='utf-8') as f:
         f.write('\t'.join(acols) + '\n')
         for x in sorted(acts, key=lambda x: (str(x['cc'] or ''), x['source'], str(x['title'] or ''))):

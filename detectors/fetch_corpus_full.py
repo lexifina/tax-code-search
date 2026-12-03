@@ -16,13 +16,11 @@ def _tcs_expand(p):
 import os, sys, re, json, time, shutil, subprocess
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from draftlib import *
-FLOOR_GB = float(_os.environ.get('TCS_FLOOR_GB', '5'))   # stop when less free disk than this (GB)
-try:
-    STAMP = open(_tcs_expand('~/laws/INV_STAMP')).read().strip()
-except Exception:
-    STAMP = None
+FLOOR_GB = int(os.environ.get('FETCH_FLOOR_GB', '140'))
+MINF = int(os.environ.get('FETCH_MINF', '5'))
+PREV = _tcs_expand('~/detectors/corpus_prev')
 CORPUS = DETDIR + '/corpus'
-TMP = TCS_TMP + '/draft2/clone'
+TMP = TCS_TMP + '/draft2/clone_full'
 PRIO = {'INC': 1.0, 'VAT': 1.0, 'SSC': 0.9, 'INH': 0.8, 'WEALTH': 0.6, 'PROP': 0.6, 'TRANS': 0.6, 'SALES': 0.8, 'EXC': 0.5}
 PROC = re.compile(r'(tax|fiscal|revenue|imp[oô]t|steuer|abgaben|impuesto|imposta|belasting|skat|vero|porez|налог|vergi|podat|adó|dan[ií]|daň)', re.I)
 PROC2 = re.compile(r'(procedure|procedur|code|codice|c[oó]digo|kodeks|kodex|administration|abgabenordnung|procedimiento|procédure)', re.I)
@@ -30,19 +28,37 @@ last = [0.0]
 EST = 6000  # bytes per provision file, estimate
 
 
-def net(args, **kw):
+def net(args, tmo=170, **kw):
     w = 2.0 - (time.time() - last[0])
     if w > 0:
         time.sleep(w)
     env = dict(os.environ, GIT_TERMINAL_PROMPT='0')
     try:
-        p = subprocess.run(['git', '-c', 'gc.auto=0', '-c', 'credential.helper='] + args, capture_output=True, env=env, timeout=5400, **kw)
-    except subprocess.TimeoutExpired as e:      # a very large repository: report as failed, do not stop the worker
-        class _F: returncode = 124; stderr = b'timeout'; stdout = b''
-        p = _F()
+        p = subprocess.run(['git', '-c', 'gc.auto=0', '-c', 'credential.helper='] + args, capture_output=True, env=env, timeout=tmo, **kw)
     finally:
         last[0] = time.time()
     return p
+
+
+def _esc(seg):
+    return ''.join('\\' + c if c in '*?[\\' else c for c in seg)
+
+
+def cone_patterns(paths):
+    """cone-mode sparse-checkout file for these directories (each taken whole)"""
+    leaves = sorted({x.strip('/') for x in paths if x.strip('/')})
+    def under_leaf(d):
+        parts = d.split('/')
+        return any('/'.join(parts[:i]) in lset for i in range(1, len(parts)))
+    lset = set(leaves)
+    leaves = [d for d in leaves if not under_leaf(d)]
+    lset = set(leaves)
+    parents = sorted({'/'.join(d.split('/')[:i]) for d in leaves for i in range(1, len(d.split('/')))} - lset)
+    out = ['/*', '!/*/']
+    for q in parents:
+        out += ['/%s/' % _esc(q), '!/%s/*/' % _esc(q)]
+    out += ['/%s/' % _esc(d) for d in leaves]
+    return '\n'.join(out) + '\n'
 
 
 def free_gb():
@@ -70,8 +86,10 @@ def pick(r, files, per_repo):
         pr = max([PRIO.get(t, 0) for t in tags] + [0])
         if not pr and 'GEN' in tags and PROC.search(a.get('title') or '') and PROC2.search(a.get('title') or ''):
             pr = 0.4
+        if not pr and os.environ.get('FETCH_ALL') == '1':
+            pr = 0.1
         if not pr:
-            pr = 0.2      # full fetch: every inventory tax act
+            continue
         cand.append((pr, a))
     tw = taxwords()
     if tw and len(cand) < 3:
@@ -120,11 +138,11 @@ def pick(r, files, per_repo):
         k = match.get(ap) or (match.get(pmap[ap].strip('/')) if ap in pmap else None)
         if not k:
             for f_ in forms(a['path'].strip('/').rsplit('/', 1)[-1]):
-                ds = [d for d in last.get(f_, []) if dirs[d][0] >= 5]
+                ds = [d for d in last.get(f_, []) if dirs[d][0] >= MINF]
                 if ds:
                     k = max(ds, key=lambda d: dirs[d][0])
                     break
-        if not k or dirs[k][0] < 1:
+        if not k or dirs[k][0] < MINF:
             continue
         res.append((pr, dirs[k][0], k, a.get('tags') or [], (a.get('title') or '')[:90], dirs[k][1]))
     if not res:
@@ -202,7 +220,7 @@ def main():
     for r in inv:
         repo = r['repo']
         dst = '%s/%s' % (CORPUS, repo)
-        if os.path.exists(dst + '/META.json') and json.load(open(dst + '/META.json')).get('full') and json.load(open(dst + '/META.json')).get('inv_stamp') == STAMP:
+        if os.path.exists(dst + '/META.json') and ('--refetch' not in a or json.load(open(dst + '/META.json')).get('full_fetch')):
             total += json.load(open(dst + '/META.json')).get('bytes', 0)
             continue
         if free_gb() < FLOOR_GB + 1.0:
@@ -217,7 +235,7 @@ def main():
             shutil.rmtree(cl, ignore_errors=True)
             continue
         g = ['git', '-c', 'gc.auto=0', '--git-dir=' + cl + '/.git']
-        out = subprocess.run(g + ['ls-tree', '-r', 'HEAD'], capture_output=True, timeout=900).stdout.decode('utf-8', 'replace')
+        out = subprocess.run(g + ['ls-tree', '-r', 'HEAD'], capture_output=True, timeout=170).stdout.decode('utf-8', 'replace')
         files = {}
         for l in out.splitlines():
             m, _, fn = l.partition('\t')
@@ -231,9 +249,8 @@ def main():
         if not sel:
             print('NONE %s: %d md files, no tax act selected' % (repo, len(files)), flush=True)
             shutil.rmtree(cl, ignore_errors=True)
-            if not os.path.exists(dst + '/META.json'):
-                os.makedirs(dst, exist_ok=True)
-                json.dump({'repo': repo, 'bytes': 0, 'acts': [], 'head': head, 'url': url}, open(dst + '/META.json', 'w'))
+            os.makedirs(dst, exist_ok=True)
+            json.dump({'repo': repo, 'bytes': 0, 'acts': [], 'head': head, 'url': url}, open(dst + '/META.json', 'w'))
             continue
         while nb > cap and len(sel) > 1:
             sel.pop()
@@ -242,24 +259,31 @@ def main():
             print('STOP: %s needs ~%.0f MB, free %.1f GB, floor %d' % (repo, nb * 2.2 / 1e6, free_gb(), FLOOR_GB), flush=True)
             shutil.rmtree(cl, ignore_errors=True)
             break
-        pats = ''.join('/%s/\n' % s[0].strip('/') for s in sel)
+        pats = cone_patterns([s[0] for s in sel])
         subprocess.run(g + ['config', 'core.sparseCheckout', 'true'])
+        subprocess.run(g + ['config', 'core.sparseCheckoutCone', 'true'])
         os.makedirs(cl + '/.git/info', exist_ok=True)
         open(cl + '/.git/info/sparse-checkout', 'w').write(pats)
-        p = net(['--git-dir=' + cl + '/.git', '--work-tree=' + cl, 'checkout', '-q', 'HEAD'])
+        try:
+            p = net(['--git-dir=' + cl + '/.git', '--work-tree=' + cl, 'checkout', '-q', 'HEAD'], tmo=3600)
+        except Exception as e:
+            print('SKIP %s: checkout error %s' % (repo, str(e)[:120]), flush=True)
+            shutil.rmtree(cl, ignore_errors=True)
+            continue
         if p.returncode:
             print('SKIP %s: checkout failed %s' % (repo, p.stderr.decode()[-120:].strip()), flush=True)
             shutil.rmtree(cl, ignore_errors=True)
             continue
         shutil.rmtree(cl + '/.git', ignore_errors=True)
-        if os.path.exists(dst):
-            os.makedirs(DETDIR + '/corpus_prev', exist_ok=True)
-            shutil.move(dst, '%s/corpus_prev/%s_%d' % (DETDIR, repo, int(time.time())))
+        if os.path.isdir(dst):
+            os.makedirs(PREV, exist_ok=True)
+            shutil.rmtree(PREV + '/' + repo, ignore_errors=True)
+            shutil.move(dst, PREV + '/' + repo)
         shutil.move(cl, dst)
         b = du(dst)
         total += b
-        json.dump({'repo': repo, 'full': True, 'inv_stamp': STAMP, 'code': r.get('code'), 'level': r.get('level'), 'url': url, 'public': True, 'head': head, 'bytes': b, 'selected_bytes': nb,
-                   'treeclone_bytes': treebytes, 'fetched': time.strftime('%F'), 'latest_version': r.get('latest_version'),
+        json.dump({'repo': repo, 'code': r.get('code'), 'level': r.get('level'), 'url': url, 'public': True, 'head': head, 'bytes': b, 'selected_bytes': nb,
+                   'treeclone_bytes': treebytes, 'fetched': time.strftime('%F'), 'full_fetch': time.strftime('%F'), 'latest_version': r.get('latest_version'),
                    'acts': [{'path': s[0], 'tags': s[1], 'title': s[2], 'files': s[3], 'bytes': s[4]} for s in sel]},
                   open(dst + '/META.json', 'w'), ensure_ascii=False)
         print('OK %s %s: %d acts, %d bytes (tree clone %d), total %d, free %.1f GB' % (repo, r.get('code'), len(sel), b, treebytes, total, free_gb()), flush=True)

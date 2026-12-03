@@ -32,25 +32,25 @@ Counts as of 2026-12-03 (UTC), written by the export:
 
 | What | Count |
 |---|---|
-| Issues (`findings/issues.jsonl`) | 7,833 |
-| &nbsp;&nbsp;confirmed | 1,515 |
-| &nbsp;&nbsp;second-checked | 5,511 |
-| &nbsp;&nbsp;raw | 394 |
-| &nbsp;&nbsp;withdrawn | 413 |
-| Jurisdictions with at least one issue | 258 |
+| Issues (`findings/issues.jsonl`) | 9,735 |
+| &nbsp;&nbsp;confirmed | 1,426 |
+| &nbsp;&nbsp;second-checked | 7,640 |
+| &nbsp;&nbsp;raw | 219 |
+| &nbsp;&nbsp;withdrawn | 450 |
+| Jurisdictions with at least one issue | 263 |
 | Law repositories inventoried (`laws/INVENTORY.json`) | 777 |
 | &nbsp;&nbsp;with at least one tax-relevant act | 434 |
-| Tax laws listed (`laws/acts.tsv`) | 80,718 |
+| Tax laws listed (`laws/acts.tsv`) | 65,419 |
 | Jurisdictions listed (`laws/jurisdictions.tsv`) | 202 |
 | Repositories whose texts were fetched (`laws/fetched/`) | 434 |
-| Detector candidates (`findings/candidates/`) | 18,768 |
-| Patterns (`findings/patterns.jsonl`) | 4,341 |
-| First rulings (`findings/verdicts/`) | 12,053 |
-| Second-check records (`findings/second_checks/`) | 7,361 |
-| Quote checks, latest per issue (`findings/quote_checks.jsonl`) | 7,537 |
+| Detector candidates (`findings/candidates/`) | 25,215 |
+| Patterns (`findings/patterns.jsonl`) | 5,726 |
+| First rulings (`findings/verdicts/`) | 15,426 |
+| Second-check records (`findings/second_checks/`) | 9,459 |
+| Quote checks, latest per issue (`findings/quote_checks.jsonl`) | 9,494 |
 | Money-effect assessments (`findings/effects/assessments.jsonl`) | 1,424 |
 
-Candidates per detector: `amend` 14, `bands` 19, `collide` 96, `defs` 784, `lang` 14, `marginal` 769, `numbers` 22, `referred` 2, `repealcite` 612, `search_cliffs` 323, `xref` 16,113.
+Candidates per detector: `amend` 14, `bands` 19, `collide` 96, `defs` 1,102, `lang` 14, `marginal` 769, `numbers` 22, `referred` 2, `repealcite` 612, `search_cliffs` 323, `xref` 22,242.
 
 ## Status of an issue
 
@@ -91,8 +91,8 @@ second-checked, or was rejected.
 | `aliases` | Earlier ids of the same issue. |
 
 Reviewers are named by neutral ids (`R001`, `R002`, ...); the same id is the same reviewer in every file.
-In file fields, `fetched/...` is a copy of an official page fetched for a check and `unpublished/...` is a working file
-that is not in this repository. "Model" in the data means the reference tax calculator: a separate program that computes
+Copies of official pages saved for a check are not in this repository; a text that names one says "a saved copy", and
+the official address is in the `url` fields. "Model" in the data means the reference tax calculator: a separate program that computes
 tax from the law, used by some detectors to find figures that do not follow from the text.
 
 ### Key to id prefixes
