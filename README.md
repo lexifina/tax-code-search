@@ -6,7 +6,7 @@ conflicts with the act it must follow. Every issue quotes the law's own words an
 
 This repository holds the list of tax laws searched, the detectors, and every finding with its checks. It is updated once a day.
 
-The formal model of the US Internal Revenue Code, with machine-checked certificates for the confirmed drafting faults, is in [global-law/lean-proofs/TaxCode](https://github.com/lexifina/global-law/tree/main/lean-proofs/TaxCode).
+The formal model of the US Internal Revenue Code, with machine-checked certificates for the confirmed drafting faults, is in [global-law/lean-proofs/tax/us-code/TaxCode](https://github.com/lexifina/global-law/tree/main/lean-proofs/tax/us-code/TaxCode).
 
 Licence: [CC0 1.0 Universal](LICENSE). The contents are dedicated to the public domain.
 
