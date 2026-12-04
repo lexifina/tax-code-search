@@ -28,5 +28,11 @@
   "env": null,
   "since": "2026-12-03",
   "why": "A reference counts as pointing at a missing provision only if the law holds at least 3 provision ids. A law held as one or two files is not split, so its own headings read as dead references."
+ },
+ "li_min_provisions": {
+  "value": 1,
+  "env": "LI_MIN_PROV",
+  "since": "2026-12-03",
+  "why": "Indexed official texts are read whatever their number of provisions (old floor: 15)."
  }
 }
