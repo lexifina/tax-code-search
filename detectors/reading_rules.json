@@ -34,5 +34,11 @@
   "env": "LI_MIN_PROV",
   "since": "2026-12-03",
   "why": "Indexed official texts are read whatever their number of provisions (old floor: 15)."
+ },
+ "li_excerpt": {
+  "value": true,
+  "env": "LI_EXCERPT",
+  "since": "2026-12-03",
+  "why": "An indexed text that holds only some articles of a law (an excerpt) is read as an excerpt: missing numbers in its gaps are not counted as faults."
  }
 }
