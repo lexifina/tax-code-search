@@ -18,6 +18,9 @@ end, a word split across two lines), still a contiguous substring, marked matche
 fetched page lacks the quote, a held copy under ~/unpublished/exchange/law/ counts only if ~/unpublished/exchange/LAW_INDEX.tsv lists that file for the
 same official url (scheme, case, trailing slash and fragment ignored): source via "law_index"; (4) a file under $TCS_TMP/opNN is never a
 confirming source: it only locates the passage (locate() still returns only DETDIR/corpus files), so confirmation needs the url or law_index.
+conf3: a quote also matches by its quoted parts (see parts()): a citation label before the quote
+is dropped, and the quote is split at omission marks ("...", "(...)", "[...]"), " | " and " vs "; every part of 25+ non-space
+characters must then be verbatim in the text (the same folds, whitespace removed), marked matched=parts.
 conf2b: a fetch times out after 25 s; a host that times out or yields nothing once is skipped for the rest of the run (its urls count as unreachable), as is any host in unpublished/calculator/quality/skip_hosts.tsv."""
 import os as _os
 TCS_ROOT = _os.environ.get('TCS_ROOT') or _os.path.abspath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..'))   # repository root
@@ -78,7 +81,27 @@ def find_quote(q, t):
     sts = [sq.sub('', b) for b in ts]
     if any(len(a) >= 12 and any(a in b for b in sts) for a in qq):
         return 'tolerant'
+    ps = parts(q)                                    # conf3: every quoted part verbatim (label dropped, split at omissions)
+    if ps and all(any(sq.sub('', fold(p)) in b for b in sts) for p in ps):
+        return 'parts'
     return None
+
+
+_QCH = '"\'\u201c\u201d\u2018\u2019\u00ab\u00bb\u201e\u201a'
+PART_MIN = 25
+
+
+def parts(q):
+    """conf3: the quoted parts of an evidence quote: a leading citation label ("Section 3(a): '...") dropped; split at omission
+    marks, ' | ' and ' vs '; outer quote marks stripped; parts under PART_MIN non-space characters ignored. [] when none is long enough."""
+    out = []
+    for p in re.split(r'\s+\|\s+|\s+vs\.?\s+', (q or '').strip()):
+        p = re.sub(r'^[^' + _QCH + r']{2,140}?:\s*(?=[' + _QCH + r'])', '', p.strip())
+        for x in re.split(r'\s*(?:[\(\[]\s*(?:\.\.\.|\u2026)\s*[\)\]]|\.\.\.+|\u2026)\s*', p):
+            x = x.strip().strip(_QCH + ' ;,').strip()
+            if len(re.sub(r'\s', '', x)) >= PART_MIN:
+                out.append(x)
+    return out
 
 
 def clean_url(u):
@@ -93,7 +116,8 @@ BULK = re.compile(r'(OPENDATA|Freemium|\.(tar|tgz|gz|zip|7z|bz2)(\?|$))', re.I)
 
 
 def disk_ok():
-    st = os.statvfs('/'); return st.f_bavail * st.f_frsize / 1e9 >= 112   # 30 Nov: one official page per fetch (BULK guard above); the server keeps 106 GB
+    st = os.statvfs('/'); return st.f_bavail * st.f_frsize / 1e9 >= 40    # conf3b (4 Dec 2026): 40 GB floor for a NEW fetch (was 112;
+    # the server has had ~50 GB since 1 Dec, so nothing was fetched or even read from the cache); pages are small (BULK guard above)
 
 
 BLOCKED = _tcs_expand('~/unpublished/calculator/quality/skip_hosts.tsv')
@@ -122,11 +146,13 @@ def blocked_hosts():
 
 
 def fetch(url):
-    if BULK.search(url) or not disk_ok():
+    if BULK.search(url):
         return None
     h = hashlib.sha1(url.encode()).hexdigest()[:16]; out = os.path.join(CACHE, h)
     host = host_of(url)
     cached = any(os.path.exists(q) and os.path.getsize(q) > 200 for q in (out, out + '.txt'))
+    if not cached and not disk_ok():                 # conf3b: the disk guard gates only a new fetch, never reading the cache
+        return None
     if not cached:
         if host in _bad_hosts or host in blocked_hosts():
             return None                                  # timed out / refused earlier in this run, or listed as blocked: unreachable
@@ -383,9 +409,12 @@ def main():
         full = d.get('evidence_checked') and d.get('quote_found') == d.get('evidence_checked') and not d.get('unreachable')
         if full or not redo:
             done.add(i)
+    recs = []
     for l in open(LEDGER, encoding='utf-8'):
-        try: r = json.loads(l)
+        try: recs.append(json.loads(l))
         except Exception: continue
+    recs.sort(key=lambda r: (last.get(r.get('id')) or {}).get('checked_utc') or '')   # conf3c: never checked first, then oldest check
+    for r in recs:
         if ids is not None:
             if r.get('id') not in ids:
                 continue
@@ -399,8 +428,8 @@ def main():
                 unreach += 1; continue
             found += ok
             s = {'url': clean_url(e.get('url'))[:200], 'found': ok, 'via': how, 'corpus_file': cf}
-            if ok and kind == 'tolerant':
-                s['matched'] = 'tolerant'
+            if ok and kind in ('tolerant', 'parts'):
+                s['matched'] = kind
             src.append(s)
         rec = {'id': r.get('id'), 'status': r.get('status'), 'evidence_checked': len(ev), 'quote_found': found,
                'unreachable': unreach, 'sources': src, 'checked_utc': time.strftime('%Y-%m-%dT%H:%MZ', time.gmtime())}
