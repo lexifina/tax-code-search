@@ -10,5 +10,11 @@
   "env": "XREF_MIN_FILES",
   "since": "2026-12-03",
   "why": "The cross-reference check also runs on laws held as a single file (old floor: 8 files)."
+ },
+ "split_whole_files": {
+  "value": true,
+  "env": "DRAFT_SPLIT_WHOLE",
+  "since": "2026-12-03",
+  "why": "A law held as one whole-text file is split at its own article headings; with no headings the whole text is one provision. Folders named section/ or article/ are read too."
  }
 }
