@@ -16,5 +16,11 @@
   "env": "DRAFT_SPLIT_WHOLE",
   "since": "2026-12-03",
   "why": "A law held as one whole-text file is split at its own article headings; with no headings the whole text is one provision. Folders named section/ or article/ are read too."
+ },
+ "heading_remap_keep_first": {
+  "value": true,
+  "env": "DRAFT_REMAP_COLL",
+  "since": "2026-12-03",
+  "why": "When an annexed instrument repeats the article numbers (for example a Verordnung with a Satzung annexed), the first numbering is kept instead of dropping the remap."
  }
 }
