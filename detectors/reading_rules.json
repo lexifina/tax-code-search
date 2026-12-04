@@ -1,0 +1,8 @@
+{
+ "min_files": {
+  "value": 1,
+  "env": "DRAFT_MIN_FILES",
+  "since": "2026-12-03",
+  "why": "Read every law, including one held as a single file. The old floor of 5 files left about 26,000 held laws unread."
+ }
+}
