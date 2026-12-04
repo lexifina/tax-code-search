@@ -1,0 +1,5 @@
+{
+ "composite_numbering": false,
+ "since": "2026-12-03",
+ "why": "Composite reading is off for the Code of Federal Regulations: on 26 CFR it ran about 50 times slower and added no real faults."
+}
