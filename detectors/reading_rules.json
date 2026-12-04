@@ -22,5 +22,11 @@
   "env": "DRAFT_REMAP_COLL",
   "since": "2026-12-03",
   "why": "When an annexed instrument repeats the article numbers (for example a Verordnung with a Satzung annexed), the first numbering is kept instead of dropping the remap."
+ },
+ "absent_needs_ids": {
+  "value": 3,
+  "env": null,
+  "since": "2026-12-03",
+  "why": "A reference counts as pointing at a missing provision only if the law holds at least 3 provision ids. A law held as one or two files is not split, so its own headings read as dead references."
  }
 }
