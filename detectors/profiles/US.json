@@ -1,0 +1,5 @@
+{
+ "composite_numbering": true,
+ "since": "2026-12-03",
+ "why": "US codes number sections like 401(k) or 1.401(k)-1. A reference is present when it is part of any such number."
+}
