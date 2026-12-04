@@ -1,0 +1,5 @@
+{
+ "composite_numbering": true,
+ "since": "2026-12-03",
+ "why": "Dutch laws number articles like 5.2a or 3:12. A reference to 5 or 5.2 is present when it is part of any such number; a trial counted these as absent."
+}
