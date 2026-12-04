@@ -428,6 +428,35 @@ def main():
                 _fs = None
             if _fs is not None and _fs <= {'README.md', 'record.json'}:
                 x['state'] = 'known_not_held'; x['reason'] = 'act folder holds only a README: the repository has no text of it'
+    # 4 Dec 2026: a held law the first full read has read in full (every chunk answered, sweep/full/out/read.jsonl) counts as read
+    # in full: state 'parsed', detector 'fces_read'. Matched on the worklist's source_path / read_path = this row's local path.
+    _fr, _fw = DETDIR + '/sweep/full/out/read.jsonl', DETDIR + '/sweep/stage0/worklist.tsv'
+    if os.path.exists(_fr) and os.path.exists(_fw):
+        _got, _need = collections.defaultdict(set), {}
+        for _l in open(_fr, encoding='utf-8', errors='replace'):
+            try:
+                _d = json.loads(_l)
+            except Exception:
+                continue
+            if not _d.get('answered'):
+                continue
+            _c = _d.get('chunk') or [1, 1]
+            _got[_d.get('id')].add(int(_c[0])); _need[_d.get('id')] = int(_c[1])
+        _full = {i for i, k in _got.items() if len(k) >= _need.get(i, 1)}
+        _paths = set()
+        csv.field_size_limit(10 ** 9)
+        for _r in csv.DictReader(open(_fw, encoding='utf-8'), delimiter='\t'):
+            if _r.get('id') in _full:
+                for _k in ('source_path', 'read_path'):
+                    _p = (_r.get(_k) or '').strip().rstrip('/')
+                    if _p:
+                        _paths.add(_p.replace(TCS_ROOT, '~'))
+        _n = 0
+        for x in acts:
+            if x.get('state') == 'held_unparsed' and (x.get('local') or '').rstrip('/').replace(TCS_ROOT, '~') in _paths:
+                x['state'] = 'parsed'; x['detectors'] = ','.join(filter(None, [x.get('detectors'), 'fces_read'])); x['reason'] = ''
+                _n += 1
+        print('fces_read: %d laws read in full by the first full read, %d of them had no detector' % (len(_full), _n))
     # 3 Dec 2026: not law text -> state 'not_law' (kept in acts.tsv, left out of the law counts like decisions)
     for x in acts:
         if x.get('state') in ('held_unparsed', 'parsed') and (x.get('kind') in ('not_tax', 'no_text', 'data', 'guidance') or 'lean-proofs' in str(x.get('local') or '') or re.search(r'(^|[/_.-])(pwc|kpmg|deloitte)[/_.-]|[/_.-]faq[/_.-]', str(x.get('local') or ''), re.I)):
@@ -467,7 +496,7 @@ def main():
     cov = collections.OrderedDict()
     cov['built_utc'] = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     cov['definitions'] = {'known_not_held': 'listed in the git-law inventory (INVENTORY.json), no text on disk: a fourth state beside the three above',
-                          'parsed': 'a text detector (xref/defs) ran on the act (detector log line or coverage/li_parsed.tsv)',
+                          'parsed': 'read in full: a text detector (xref/defs) ran on the act (detector log line or coverage/li_parsed.tsv), or the first full read read every chunk (fces_read)',
                           'held_unparsed': 'text is on disk, no detector ran on it (reason column in acts.tsv)',
                           'cited_only': 'cited by a model, no held text matched (heuristic: act number or title tokens)',
                           'parsed_before': 'jurisdictions with at least one corpus/git-law act read by xref or defs (before the LAW_INDEX conversion)',
