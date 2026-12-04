@@ -175,7 +175,7 @@ def run(repos, maxacts, out):
     for repo, cc, lang, path, title in work(repos, maxacts):
         if True:
             provs, st = load_act(repo, path)
-            if st['n_files'] < int(__import__('os').environ.get('XREF_MIN_FILES', '1')) or st['n_missing'] > 0.05 * st['n_files']:
+            if st['n_files'] < int(rule('xref_min_files')) or st['n_missing'] > 0.05 * st['n_files']:
                 rep.append((cc, path, 'skipped: %d files, %d blobs missing' % (st['n_files'], st['n_missing'])))
                 continue
             if AMEND.search(title or ''):
@@ -185,13 +185,13 @@ def run(repos, maxacts, out):
             if pat(lang).get('composite_ok') and sum(len(i) > 20 for i in ids) > 0.2 * len(ids):
                 rep.append((cc, path, 'skipped: unreadable composite ids (draft4)'))
                 continue
-            if sum('-' in i for i in ids) > 0.3 * len(ids) and not (pat(lang).get('composite_ok') or __import__('os').environ.get('XREF_COMPOSITE_OK') == '1' or (cc.split('-')[0] in __import__('os').environ.get('XREF_COMPOSITE_CC', 'NL,US').split(',') and not cc.startswith('US-CFR'))):   # 3 Dec 2026: override for the coverage push trial   # draft4: composite ids are the scheme of no/sv
+            if sum('-' in i for i in ids) > 0.3 * len(ids) and not (pat(lang).get('composite_ok') or __import__('os').environ.get('XREF_COMPOSITE_OK') == '1' or composite_on(cc)):   # 3 Dec 2026: override for the coverage push trial   # draft4: composite ids are the scheme of no/sv
                 rep.append((cc, path, 'skipped: composite numbering (%d of %d ids hold a hyphen)' % (sum('-' in i for i in ids), len(ids))))
                 continue
             # 3 Dec 2026: in a composite-numbered act read under XREF_COMPOSITE_OK, a reference is present when its number is any
             # part of any id (5 matches 5-1 and 2-5): no mismatch noise, references to numbers the act lacks are still caught
             nums_all = sorted(int(re.match(r'\d+', i).group(0)) for i in ids if re.match(r'\d+', i))   # 3 Dec 2026: once per act, not once per reference
-            parts = {q for i in ids for q in i.split('-')} if ((__import__('os').environ.get('XREF_COMPOSITE_OK') == '1' or (cc.split('-')[0] in __import__('os').environ.get('XREF_COMPOSITE_CC', 'NL,US').split(',') and not cc.startswith('US-CFR'))) and not pat(lang).get('composite_ok') and sum('-' in i for i in ids) > 0.3 * len(ids)) else set()
+            parts = {q for i in ids for q in i.split('-')} if ((__import__('os').environ.get('XREF_COMPOSITE_OK') == '1' or composite_on(cc)) and not pat(lang).get('composite_ok') and sum('-' in i for i in ids) > 0.3 * len(ids)) else set()
             deleted = None
             n = 0
             seen = set()
@@ -223,7 +223,7 @@ def run(repos, maxacts, out):
                         info = provs[tgt]['text'][:120].replace('\n', ' ')
                     if not kind:
                         continue
-                    if kind == 'absent' and len(ids) < 3:
+                    if kind == 'absent' and len(ids) < int(rule('absent_needs_ids')):
                         continue      # 3 Dec 2026: a law held as one or two files is not split; its own article headings read as dead references
                     if kind == 'absent' and info.startswith('beyond') and conf == 'bare':
                         continue      # past the last provision, naming no act: almost always another act's provision

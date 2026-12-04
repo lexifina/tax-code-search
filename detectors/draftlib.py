@@ -243,7 +243,7 @@ def acts_for(repo, maxacts=10, minprov=15, budget_s=240):
         if repo[7:] in JURIS and os.path.exists(cf):
             try: own = {x[0] for x in json.load(open(cf))}
             except Exception: own = set()
-        return [(a['path'], a['title'], a['files']) for a in sorted(m['acts'], key=lambda a: -a['files']) if a['files'] >= int(os.environ.get('DRAFT_MIN_FILES', '1')) and a['path'] not in own and not re.search(r'(^|/)(jurisprudencia|jurisprudence|case-law|caselaw|judgments|court-decisions)/', a['path'], re.I)][:maxacts]
+        return [(a['path'], a['title'], a['files']) for a in sorted(m['acts'], key=lambda a: -a['files']) if a['files'] >= int(rule('min_files')) and a['path'] not in own and not re.search(r'(^|/)(jurisprudencia|jurisprudence|case-law|caselaw|judgments|court-decisions)/', a['path'], re.I)][:maxacts]
     return _acts_for(repo, maxacts, minprov, budget_s)
 
 
@@ -342,7 +342,7 @@ def load_corpus_act(repo, path, maxbytes=1000000):
                 provs.setdefault(pid, {'id': pid, 'file': sd + '/' + fn, 'blob': '', 'text': fh.read(maxbytes)})
     # 3 Dec 2026 (coverage push, switch DRAFT_SPLIT_WHOLE=1): a law held as ONE whole-text file (text.md, texto.md, tekst.md ...)
     # has no provision files; split that file at its article markers (li_convert.split_provisions: 5+ markers of one style)
-    if n == 0 and os.environ.get('DRAFT_SPLIT_WHOLE', '1') == '1' and os.path.isdir(base):
+    if n == 0 and rule_on('split_whole_files') and os.path.isdir(base):
         whole = [f for f in os.listdir(base) if f.endswith('.md') and f.lower() != 'readme.md' and not prov_id(f)]
         if whole:
             fn = max(whole, key=lambda f: os.path.getsize(os.path.join(base, f)))
@@ -361,7 +361,7 @@ def load_corpus_act(repo, path, maxbytes=1000000):
                     provs['1'] = {'id': '1', 'file': 'art-1.md', 'blob': '', 'text': '# 1\n' + fh.read(maxbytes)}
             n = len(provs)
     # 3 Dec 2026: UK/US layouts README.md + section/ (+ schedule/): provisions in a section|article|paragraph subfolder
-    if n == 0 and os.environ.get('DRAFT_SPLIT_WHOLE', '1') == '1' and os.path.isdir(base):
+    if n == 0 and rule_on('split_whole_files') and os.path.isdir(base):
         for sd in sorted(os.listdir(base)):
             if not re.fullmatch(r'(sections?|articles?|art|paragraphs?|regulations?|rules?|clauses?)', sd, re.I) or not os.path.isdir(os.path.join(base, sd)):
                 continue
@@ -526,4 +526,56 @@ def heading_remap(provs):
             continue
         out[i] = dict(p, id=i)
     # 3 Dec 2026: DRAFT_REMAP_COLL=1 keeps the first numbering when an annexed instrument repeats the numbers (Hamburg Verordnung + Satzung)
-    return out if (len(out) >= 3 and (coll <= 0.1 * len(provs) or os.environ.get('DRAFT_REMAP_COLL', '1') == '1')) else provs
+    return out if (len(out) >= 3 and (coll <= 0.1 * len(provs) or rule_on('heading_remap_keep_first'))) else provs
+
+
+# ---- 4 Dec 2026: reading rules are data, not code. Country rules: profiles/<CC>.json (the most specific file wins: US-CFR over
+# US). General rules: reading_rules.json, one named entry each, with its value and the reason it was set. An environment variable
+# named in the entry still overrides it, as before.
+_RULES = None
+_PROFILES = None
+
+
+def rule(name, env=None):
+    global _RULES
+    if _RULES is None:
+        try:
+            _RULES = json.load(open(os.path.join(DETDIR, 'reading_rules.json'), encoding='utf-8'))
+        except Exception:
+            _RULES = {}
+    r = _RULES.get(name) or {}
+    e = env or r.get('env')
+    if e and os.environ.get(e) is not None:
+        return os.environ.get(e)
+    return r.get('value')
+
+
+def rule_on(name, env=None):
+    v = rule(name, env)
+    return v == '1' if isinstance(v, str) else bool(v)
+
+
+def profile(cc):
+    """the merged country profile for a jurisdiction code: profiles/NL.json for NL and NL-NH; US-CFR.json overrides US.json"""
+    global _PROFILES
+    if _PROFILES is None:
+        _PROFILES = {}
+        pd = os.path.join(DETDIR, 'profiles')
+        for f in (os.listdir(pd) if os.path.isdir(pd) else []):
+            if f.endswith('.json'):
+                try:
+                    _PROFILES[f[:-5]] = json.load(open(os.path.join(pd, f), encoding='utf-8'))
+                except Exception:
+                    pass
+    cc = (cc or '').upper(); out = {}
+    for name in sorted(_PROFILES, key=len):
+        if cc == name or cc.startswith(name + '-') or ('-' in name and cc.startswith(name)):
+            out.update({k: v for k, v in _PROFILES[name].items() if k not in ('why', 'since')})
+    return out
+
+
+def composite_on(cc):
+    """read composite numbering (5.2a, 401(k)) as parts: XREF_COMPOSITE_CC when set (the old switch), else the country profile"""
+    if os.environ.get('XREF_COMPOSITE_CC') is not None:
+        return cc.split('-')[0] in os.environ['XREF_COMPOSITE_CC'].split(',') and not cc.startswith('US-CFR')
+    return bool(profile(cc).get('composite_numbering'))

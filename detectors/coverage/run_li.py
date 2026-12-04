@@ -116,14 +116,14 @@ def run_act(cc, rec, fx, fd, tmpl):
         return row
     provs = read_provs(cc, slug)
     ids = set(provs)
-    if len(ids) < int(os.environ.get('LI_MIN_PROV', '1')):   # 3 Dec 2026: floor from LI_MIN_PROV (default 15 = unchanged)
-        row['note'] = 'fewer than %s provisions (%d)' % (os.environ.get('LI_MIN_PROV', '1'), len(ids)); return row
+    if len(ids) < int(rule('li_min_provisions')):   # 3 Dec 2026: floor from LI_MIN_PROV (default 15 = unchanged)
+        row['note'] = 'fewer than %s provisions (%d)' % (rule('li_min_provisions'), len(ids)); return row
     if xref.AMEND.search(title or ''):
         row['note'] = 'amending act'; return row
     if sum('-' in i for i in ids) > 0.3 * len(ids):
         row['note'] = 'composite numbering'; return row
     nums0 = sorted({int(re.match(r'\d+', i).group(0)) for i in ids if re.match(r'\d+', i)})
-    excerpt = bool(nums0) and len(nums0) < 0.6 * nums0[-1] and os.environ.get('LI_EXCERPT', '1') == '1'
+    excerpt = bool(nums0) and len(nums0) < 0.6 * nums0[-1] and rule_on('li_excerpt')
     if not nums0 or (len(nums0) < 0.6 * nums0[-1] and not excerpt):
         row['note'] = 'split incomplete: %d numbers up to %d (a missing provision would read as a dead reference)' % (len(nums0), nums0[-1] if nums0 else 0); return row
     if BADDOC.search(title + ' ' + rec['url']):
