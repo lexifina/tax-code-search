@@ -17,7 +17,7 @@ Three repositories share one set of formal tax models and one source of law.
 | Repository | What it holds |
 |---|---|
 | [lean-tax-models](https://github.com/lexifina/lean-tax-models) | Lean 4 models of 202 tax systems and their shared kernel |
-| [tax-calculator-search](https://github.com/lexifina/tax-calculator-search) | official tax calculators run against those models, and the calculator mistakes found |
+| [tax-calculator-search](https://github.com/lexifina/tax-calculator-search) | official tax calculators run against those models, and the calculator mistakes found (private for now) |
 | **tax-code-search** (this repository) | drafting faults in the text of tax laws |
 
 The laws searched come from [Global law](https://github.com/lexifina/global-law).
