@@ -30,26 +30,26 @@ The laws searched come from [Global law](https://github.com/lexifina/global-law)
 | `detectors/` | The detectors (`xref.py`, `defs.py` and the others listed below), one pattern file per language (`patterns/`), the shared library (`draftlib.py`), clustering (`cluster.py`), evidence packs (`pack.py`), the quote checker (`ledger_verify.py`), the fetch script (`fetch_corpus_full.py`) and the run scripts. |
 | `findings/` | `issues.jsonl`: the final list, one issue per line. `candidates/<detector>.jsonl`: raw detector output, one file per detector. `patterns.jsonl`, `queue.tsv`: candidates grouped into patterns. `verdicts/<detector>.jsonl`: the first ruling on each pattern or direct finding. `second_checks/<reviewer>.jsonl`: the independent re-check of each finding. `quote_checks.jsonl`: the latest check of whether each quote was found word for word in the official text. `effects/`: money-effect assessments. |
 
-Counts as of 2026-12-03 (UTC), written by the export:
+Counts as of 2026-12-05 (UTC), written by the export:
 
 | What | Count |
 |---|---|
-| Issues (`findings/issues.jsonl`) | 9,735 |
-| &nbsp;&nbsp;confirmed | 1,426 |
-| &nbsp;&nbsp;second-checked | 7,640 |
-| &nbsp;&nbsp;raw | 219 |
-| &nbsp;&nbsp;withdrawn | 450 |
-| Jurisdictions with at least one issue | 263 |
+| Issues (`findings/issues.jsonl`) | 18,644 |
+| &nbsp;&nbsp;confirmed | 8,650 |
+| &nbsp;&nbsp;second-checked | 7,527 |
+| &nbsp;&nbsp;raw | 250 |
+| &nbsp;&nbsp;withdrawn | 2,217 |
+| Jurisdictions with at least one issue | 449 |
 | Law repositories inventoried (`laws/INVENTORY.json`) | 777 |
 | &nbsp;&nbsp;with at least one tax-relevant act | 434 |
-| Tax laws listed (`laws/acts.tsv`) | 65,419 |
+| Tax laws listed (`laws/acts.tsv`) | 65,418 |
 | Jurisdictions listed (`laws/jurisdictions.tsv`) | 202 |
 | Repositories whose texts were fetched (`laws/fetched/`) | 434 |
 | Detector candidates (`findings/candidates/`) | 25,215 |
 | Patterns (`findings/patterns.jsonl`) | 5,726 |
-| First rulings (`findings/verdicts/`) | 15,426 |
-| Second-check records (`findings/second_checks/`) | 9,459 |
-| Quote checks, latest per issue (`findings/quote_checks.jsonl`) | 9,494 |
+| First rulings (`findings/verdicts/`) | 25,267 |
+| Second-check records (`findings/second_checks/`) | 18,409 |
+| Quote checks, latest per issue (`findings/quote_checks.jsonl`) | 16,871 |
 | Money-effect assessments (`findings/effects/assessments.jsonl`) | 1,424 |
 
 Candidates per detector: `amend` 14, `bands` 19, `collide` 96, `defs` 1,102, `lang` 14, `marginal` 769, `numbers` 22, `referred` 2, `repealcite` 612, `search_cliffs` 323, `xref` 22,242.

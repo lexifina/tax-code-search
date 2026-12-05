@@ -1,8 +1,8 @@
 {
- "built_utc": "2026-12-03T16:19:19Z",
+ "built_utc": "2026-12-04T12:02:51Z",
  "definitions": {
   "known_not_held": "listed in the git-law inventory (INVENTORY.json), no text on disk: a fourth state beside the three above",
-  "parsed": "a text detector (xref/defs) ran on the act (detector log line or coverage/li_parsed.tsv)",
+  "parsed": "read in full: a text detector (xref/defs) ran on the act (detector log line or coverage/li_parsed.tsv), or the FCES-1 first read read every chunk (fces_read)",
   "held_unparsed": "text is on disk, no detector ran on it (reason column in acts.tsv)",
   "cited_only": "cited by a model, no held text matched (heuristic: act number or title tokens)",
   "parsed_before": "jurisdictions with at least one corpus/git-law act read by xref or defs (before the LAW_INDEX conversion)",
@@ -16,7 +16,7 @@
   "law_index_present": 3656,
   "corpus_acts": 57663,
   "gitlaw_acts_listed_not_in_corpus": 320,
-  "acts_total": 65419,
+  "acts_total": 65418,
   "jurisdictions_with_text_held": 175,
   "jurisdictions_parsed_before": 94,
   "jurisdictions_parsed_law_index": 167,
@@ -281,23 +281,23 @@
   ]
  },
  "acts_by_state": {
-  "parsed": 44405,
-  "held_unparsed": 5090,
+  "parsed": 47093,
+  "held_unparsed": 2402,
   "not_law": 2383,
   "known_not_held": 353,
   "decision": 11080,
-  "cited_only": 2108,
+  "cited_only": 2107,
   "by_source": {
    "corpus": {
-    "parsed": 42306,
-    "held_unparsed": 3652,
+    "parsed": 44110,
+    "held_unparsed": 1847,
     "not_law": 409,
     "known_not_held": 33,
     "decision": 11077
    },
    "corpus+cited": {
-    "parsed": 172,
-    "held_unparsed": 11,
+    "parsed": 181,
+    "held_unparsed": 3,
     "decision": 3
    },
    "gitlaw": {
@@ -307,17 +307,17 @@
     "known_not_held": 7
    },
    "law_index": {
-    "held_unparsed": 1341,
-    "parsed": 1793,
-    "not_law": 1882
+    "parsed": 2620,
+    "not_law": 1882,
+    "held_unparsed": 514
    },
    "law_index+cited": {
-    "held_unparsed": 86,
-    "parsed": 134,
+    "parsed": 182,
+    "held_unparsed": 38,
     "not_law": 92
    },
    "cited": {
-    "cited_only": 2108
+    "cited_only": 2107
    }
   }
  },
@@ -353,9 +353,9 @@
  },
  "acts_by_tax_type": {
   "social_contributions": 8548,
-  "property_transfer": 10585,
+  "property_transfer": 10586,
   "other": 1236,
-  "unclassified": 40702,
+  "unclassified": 40700,
   "corporate": 349,
   "income_personal": 1920,
   "vat_gst": 834,

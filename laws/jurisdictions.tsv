@@ -39,7 +39,7 @@ CN	China	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,pro
 CNHK	Hong Kong SAR	Asia-Pacific		0	0	0	0	0	marginal	0	0	0	0	0	0	0	0
 CNMO	Macao SAR	Asia-Pacific		0	0	0	4	0	marginal	0	0	0	0	0	0	0	0
 CO	Colombia	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	26	19	19	269	0	bands,defs,marginal,xref	1	1	1	207	58	40	6	1
-CR	Costa Rica	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	30	0	0	1195	0	bands,defs,marginal,xref	1	1	1	108	23	17	3	0
+CR	Costa Rica	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	28	0	0	1195	0	bands,defs,marginal,xref	1	1	1	108	23	17	3	0
 CU	Cuba	Americas	income_personal,corporate,vat_gst,social_contributions,other	6	5	5	0	0	bands,defs,marginal,xref	0	1	1	1	1	1	0	0
 CV	Cabo Verde	Sub-Saharan Africa	corporate,vat_gst,social_contributions,property_transfer,other	4	8	8	0	0	bands,defs,marginal,xref	0	1	1	1	1	1	0	1
 CY	Cyprus	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	49	1	1	0	2	bands,marginal	0	0	0	20	12	7	0	0
@@ -96,7 +96,7 @@ KI	Kiribati	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,
 KM	Comoros	Sub-Saharan Africa	corporate,vat_gst,social_contributions,property_transfer,other	3	0	0	0	0	bands,defs,marginal,xref	0	1	1	6	1	1	0	0
 KN	Saint Kitts and Nevis	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	22	5	5	0	0	bands,defs,marginal,xref	0	1	1	2	2	1	0	0
 KP	North Korea	Asia-Pacific	income_personal,corporate,vat_gst,other	1	0	0	0	0	bands,marginal,xref	0	1	1	0	0	0	0	0
-KR	South Korea	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	11	9	9	0	13	bands,defs,marginal,xref	0	1	1	64	28	20	8	0
+KR	South Korea	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	12	9	9	0	13	bands,defs,marginal,xref	0	1	1	64	28	20	8	0
 KW	Kuwait	Middle East & North Africa	income_personal,corporate,vat_gst,social_contributions,other	23	4	4	0	0	bands,marginal,xref	0	1	1	10	3	2	0	0
 KZ	Kazakhstan	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	16	3	3	0	0	bands,marginal,xref	0	1	1	16	6	3	1	0
 LA	Laos	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	4	0	0	2	0	bands,defs,marginal	1	0	1	20	6	4	3	0
@@ -131,10 +131,10 @@ MZ	Mozambique	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contri
 NA	Namibia	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	59	12	12	11	3	bands,defs,marginal,xref	1	1	1	20	11	8	3	0
 NE	Niger	Sub-Saharan Africa	corporate,vat_gst,social_contributions,property_transfer,other	1	2	2	0	0	bands,marginal,xref	0	1	1	7	4	3	0	1
 NG	Nigeria	Sub-Saharan Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	42	6	6	7	0	bands,defs,marginal,xref	1	1	1	35	10	9	3	0
-NI	Nicaragua	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	6	5	5	0	0	bands,defs,marginal,xref	0	1	1	1	1	1	0	0
+NI	Nicaragua	Americas	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	5	5	5	0	0	bands,defs,marginal,xref	0	1	1	1	1	1	0	0
 NL	Netherlands	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	0	77	77	3851	0	bands,defs,marginal,xref	1	1	1	587	261	151	3	0
 NO	Norway	Europe	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	0	33	33	170	0	bands,defs,marginal,xref	1	1	1	88	22	18	1	0
-NP	Nepal	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,other	23	5	5	14	0	bands,defs,marginal,xref	1	0	1	5	5	4	0	0
+NP	Nepal	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,other	26	5	5	14	0	bands,defs,marginal,xref	1	0	1	5	5	4	0	0
 NR	Nauru	Asia-Pacific	income_personal,corporate,vat_gst,social_contributions,other	19	0	0	59	0	bands,defs,marginal,xref	1	0	1	0	0	0	0	0
 NZ	New Zealand	Asia-Pacific	income_personal,corporate,vat_gst,other	26	11	11	2	0	bands,collide,defs,marginal,xref	1	1	1	456	23	9	0	0
 OM	Oman	Middle East & North Africa	income_personal,corporate,vat_gst,social_contributions,property_transfer,other	20	16	16	0	12	bands,defs,marginal,xref	0	1	1	5	1	1	0	0

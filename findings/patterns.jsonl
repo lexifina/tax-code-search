@@ -775,6 +775,7 @@
 {"detector": "marginal", "key": "mw|cliff-small|EG|wages|1100", "members": ["4b8aafdc02e7", "c1c2833c7335", "49334d6395e4", "7a204180cd65", "d6b7f154181e"], "pattern": "marginal-9eb0548cc2e3", "size": 5}
 {"detector": "marginal", "key": "mw|cliff|PT|selfEmployment|1100", "members": ["16569e3d3f67"], "pattern": "marginal-9faa2c3820a5", "size": 1}
 {"detector": "marginal", "key": "mw|cliff-small|FR|wages|1100", "members": ["f1ea5b21c3ed"], "pattern": "marginal-9fc6f9739e39", "size": 1}
+{"detector": "marginal", "key": "mw|zero-income-charge|SI|selfEmployment|2100", "members": ["713f653cb606"], "pattern": "marginal-R463", "size": 1}
 {"detector": "marginal", "key": "cliff|AT", "members": ["e660be86f72b"], "pattern": "marginal-a04851f79643", "size": 1}
 {"detector": "marginal", "key": "mw|cliff|SI|rentalIncome|1100", "members": ["d2f9eedba352", "e2f7d3e4d7aa", "181d04d498e1"], "pattern": "marginal-a04dc451c58e", "size": 3}
 {"detector": "marginal", "key": "mw|cliff-small|PL|selfEmployment,wages|1100,2100", "members": ["3b99fe6bf7a3"], "pattern": "marginal-a164cf78839b", "size": 1}
@@ -928,7 +929,6 @@
 {"detector": "marginal", "key": "mw|zero-income-charge|KZ|selfEmployment|2300,3000", "members": ["e604c9866b60"], "pattern": "marginal-fb5d9c3371be", "size": 1}
 {"detector": "marginal", "key": "mw|cliff|IE|interest|1100,2100", "members": ["33345e4edbec"], "pattern": "marginal-fba7d9f23195", "size": 1}
 {"detector": "marginal", "key": "mw|slope-over-100|FR|selfEmployment|1100", "members": ["22c607d3216a", "c5fa97d17ae7"], "pattern": "marginal-fcb97d7f7b21", "size": 2}
-{"detector": "marginal", "key": "mw|zero-income-charge|SI|selfEmployment|2100", "members": ["713f653cb606"], "pattern": "marginal-fcc603790927", "size": 1}
 {"detector": "marginal", "key": "mw|zero-income-charge|KH|selfEmployment|1100", "members": ["3d49ebe113cf"], "pattern": "marginal-fccf9cb3d8aa", "size": 1}
 {"detector": "marginal", "key": "mw|zero-income-charge|TH|rentalIncome|1100", "members": ["2dbc474a9aff"], "pattern": "marginal-fd293c315b0f", "size": 1}
 {"detector": "marginal", "key": "mw|cliff-small|SI|rentalIncome|", "members": ["d04a0f5ada58", "8eb0d5e48b79", "269e1e731409", "7af036e23936", "32bda1db58ef", "8be2769ca0e9", "8efcbefcd4a6"], "pattern": "marginal-fd3bd33aea3d", "size": 7}
