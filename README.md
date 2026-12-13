@@ -54,6 +54,8 @@ Counts as of 2026-12-05 (UTC), written by the export:
 
 Candidates per detector: `amend` 14, `bands` 19, `collide` 96, `defs` 1,102, `lang` 14, `marginal` 769, `numbers` 22, `referred` 2, `repealcite` 612, `search_cliffs` 323, `xref` 22,242.
 
+Open faults by family, kind and basis (the awesome-formal-law STANDARDS shape, from the site build of 2026-12-04): [findings/summary.json](findings/summary.json).
+
 ## Status of an issue
 
 - **raw**: found, not yet re-checked.

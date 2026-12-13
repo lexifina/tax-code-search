@@ -1,0 +1,291 @@
+{
+ "standard": "awesome-formal-law STANDARDS draft 0.1, section 4 (results/summary.json: counts by family, kind and basis)",
+ "counts": "open faults (every state except withdrawn)",
+ "source": "the open tax-code faults published in Lexifina's tax-loopholes post (lexifina.com/blog/detecting-novel-tax-loopholes-using-formal-methods), registry build 2026-12-04T23:20Z",
+ "vocabulary": {
+  "families": "reference, numbering, wording, logic, outdated (STANDARDS section 2); toBeRead: rows the mapping rules cannot yet place",
+  "kinds_beyond_standard": "conflictsWithHigherLaw (logic), cliff (logic), languageMismatch (wording), unusedDefinition (wording), undefinedTerm (reference)",
+  "basis": "proved, mechanical, reading (STANDARDS section 3); toBeRead: basis not recorded"
+ },
+ "total": 16096,
+ "by_family": {
+  "reference": 6528,
+  "toBeRead": 4403,
+  "logic": 3361,
+  "wording": 1720,
+  "outdated": 84
+ },
+ "by_basis": {
+  "reading": 11478,
+  "mechanical": 4468,
+  "toBeRead": 150
+ },
+ "by_family_and_basis": {
+  "reference": {
+   "reading": 3516,
+   "mechanical": 2975,
+   "toBeRead": 37
+  },
+  "toBeRead": {
+   "reading": 3787,
+   "mechanical": 554,
+   "toBeRead": 62
+  },
+  "logic": {
+   "reading": 3131,
+   "mechanical": 199,
+   "toBeRead": 31
+  },
+  "wording": {
+   "reading": 962,
+   "mechanical": 738,
+   "toBeRead": 20
+  },
+  "outdated": {
+   "reading": 82,
+   "mechanical": 2
+  }
+ },
+ "rows": [
+  {
+   "family": "toBeRead",
+   "kind": "toBeRead",
+   "basis": "reading",
+   "count": 3787
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "mechanical",
+   "count": 2549
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "reading",
+   "count": 2132
+  },
+  {
+   "family": "logic",
+   "kind": "conflictsWithHigherLaw",
+   "basis": "reading",
+   "count": 1875
+  },
+  {
+   "family": "logic",
+   "kind": "contradiction",
+   "basis": "reading",
+   "count": 1240
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "reading",
+   "count": 761
+  },
+  {
+   "family": "wording",
+   "kind": "figureSlip",
+   "basis": "reading",
+   "count": 733
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "reading",
+   "count": 622
+  },
+  {
+   "family": "toBeRead",
+   "kind": "toBeRead",
+   "basis": "mechanical",
+   "count": 554
+  },
+  {
+   "family": "wording",
+   "kind": "figureSlip",
+   "basis": "mechanical",
+   "count": 364
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "mechanical",
+   "count": 363
+  },
+  {
+   "family": "wording",
+   "kind": "unusedDefinition",
+   "basis": "mechanical",
+   "count": 287
+  },
+  {
+   "family": "logic",
+   "kind": "contradiction",
+   "basis": "mechanical",
+   "count": 180
+  },
+  {
+   "family": "wording",
+   "kind": "languageMismatch",
+   "basis": "reading",
+   "count": 97
+  },
+  {
+   "family": "wording",
+   "kind": "languageMismatch",
+   "basis": "mechanical",
+   "count": 79
+  },
+  {
+   "family": "outdated",
+   "kind": "expired",
+   "basis": "reading",
+   "count": 72
+  },
+  {
+   "family": "wording",
+   "kind": "wrongWord",
+   "basis": "reading",
+   "count": 63
+  },
+  {
+   "family": "toBeRead",
+   "kind": "toBeRead",
+   "basis": "toBeRead",
+   "count": 62
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "mechanical",
+   "count": 59
+  },
+  {
+   "family": "wording",
+   "kind": "unusedDefinition",
+   "basis": "reading",
+   "count": 39
+  },
+  {
+   "family": "wording",
+   "kind": "punctuation",
+   "basis": "reading",
+   "count": 30
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "toBeRead",
+   "count": 22
+  },
+  {
+   "family": "logic",
+   "kind": "contradiction",
+   "basis": "toBeRead",
+   "count": 16
+  },
+  {
+   "family": "logic",
+   "kind": "conflictsWithHigherLaw",
+   "basis": "toBeRead",
+   "count": 15
+  },
+  {
+   "family": "logic",
+   "kind": "circular",
+   "basis": "mechanical",
+   "count": 14
+  },
+  {
+   "family": "wording",
+   "kind": "figureSlip",
+   "basis": "toBeRead",
+   "count": 13
+  },
+  {
+   "family": "logic",
+   "kind": "cliff",
+   "basis": "reading",
+   "count": 10
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "toBeRead",
+   "count": 9
+  },
+  {
+   "family": "outdated",
+   "kind": "heldUnconstitutional",
+   "basis": "reading",
+   "count": 7
+  },
+  {
+   "family": "logic",
+   "kind": "circular",
+   "basis": "reading",
+   "count": 6
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "toBeRead",
+   "count": 6
+  },
+  {
+   "family": "logic",
+   "kind": "conflictsWithHigherLaw",
+   "basis": "mechanical",
+   "count": 5
+  },
+  {
+   "family": "wording",
+   "kind": "wrongWord",
+   "basis": "mechanical",
+   "count": 5
+  },
+  {
+   "family": "reference",
+   "kind": "undefinedTerm",
+   "basis": "mechanical",
+   "count": 4
+  },
+  {
+   "family": "wording",
+   "kind": "punctuation",
+   "basis": "toBeRead",
+   "count": 4
+  },
+  {
+   "family": "outdated",
+   "kind": "staleName",
+   "basis": "reading",
+   "count": 3
+  },
+  {
+   "family": "wording",
+   "kind": "languageMismatch",
+   "basis": "toBeRead",
+   "count": 3
+  },
+  {
+   "family": "wording",
+   "kind": "punctuation",
+   "basis": "mechanical",
+   "count": 3
+  },
+  {
+   "family": "outdated",
+   "kind": "staleName",
+   "basis": "mechanical",
+   "count": 2
+  },
+  {
+   "family": "reference",
+   "kind": "undefinedTerm",
+   "basis": "reading",
+   "count": 1
+  }
+ ]
+}
